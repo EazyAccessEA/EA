@@ -85,11 +85,11 @@ function schema(m, body, path) {
   const org = {
     "@type": "Organization", "@id": ORG_ID, name: "eazy/access", alternateName: ["eazy access", "Eazy Access", "eazyaccess.org"], url: `${ORIGIN}/`, logo: `${ORIGIN}/apple-touch-icon.png`,
     description: "A small UK studio that designs and builds websites, shops and tools.", areaServed: "GB",
-    knowsAbout: ["Web design", "Web development", "Online shops", "Web apps"], sameAs: [...SOCIAL.map(([, u]) => u), "https://gravatar.com/info40229c379a8"],
+    knowsAbout: ["Web design", "Web development", "Online shops", "Web apps"], sameAs: [...SOCIAL.map(([, u]) => u), "https://gravatar.com/info40229c379a8", "https://www.sortlist.co.uk/agency/eazy-access"],
   };
   if (m.main === "legal") Object.assign(org, {
     legalName: "EAZY ACCESS LTD",
-    sameAs: [...SOCIAL.map(([, u]) => u), "https://gravatar.com/info40229c379a8", "https://find-and-update.company-information.service.gov.uk/company/13205428"],
+    sameAs: [...SOCIAL.map(([, u]) => u), "https://gravatar.com/info40229c379a8", "https://www.sortlist.co.uk/agency/eazy-access", "https://find-and-update.company-information.service.gov.uk/company/13205428"],
     identifier: { "@type": "PropertyValue", propertyID: "Companies House company number", value: "13205428" },
     address: { "@type": "PostalAddress", streetAddress: "71–75 Shelton Street, Covent Garden", addressLocality: "London", postalCode: "WC2H 9JQ", addressCountry: "GB" },
   });
