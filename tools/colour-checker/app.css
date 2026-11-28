@@ -2,8 +2,8 @@
 .tool-mount{padding-inline:max(20px,var(--gut));min-height:460px} /* side gutter as .page-head; min-height = the empty state, so nothing moves when React mounts */
 .cc{display:grid;gap:24px;color:var(--ink);font-family:var(--body)}
 @media (min-width:1024px){
-  .cc{grid-template-columns:480px 1fr;grid-template-areas:"in prev" "res prev";align-items:start;column-gap:40px}
-  .cc-inputs{grid-area:in}.cc-results{grid-area:res}
+  .cc{grid-template-columns:480px 1fr;grid-template-areas:"in prev" "res prev" "all prev";grid-template-rows:auto auto 1fr;align-items:start;column-gap:40px}
+  .cc-inputs{grid-area:in}.cc-results{grid-area:res}.cc-all{grid-area:all}
   .cc-preview{grid-area:prev;position:sticky;top:96px}
 }
 .cc-chips{list-style:none;margin:0;padding:0;display:grid;gap:8px}
@@ -13,7 +13,7 @@
 .cc-swatch::-webkit-color-swatch-wrapper{padding:0}
 .cc-swatch::-webkit-color-swatch{border:1px solid var(--rule);border-radius:999px}
 .cc-swatch::-moz-color-swatch{border:1px solid var(--rule);border-radius:999px}
-.cc-hex{inline-size:88px;flex:none;min-height:36px;border:0;background:none;font:15px/1 ui-monospace,"Geist Mono",monospace;color:var(--ink);text-transform:uppercase}
+.cc-hex{inline-size:calc(7ch + 12px);padding:0 4px;flex:none;min-height:36px;border:0;background:none;font:15px/1 ui-monospace,"Geist Mono",monospace;color:var(--ink);text-transform:uppercase}
 .cc-role{flex:1;min-width:0;min-height:36px;padding:0 12px;border:0;border-radius:999px;background:var(--ground);font:500 15px var(--body);color:var(--ink)}
 .cc-remove{inline-size:36px;block-size:36px;flex:none;border:0;border-radius:999px;background:none;font-size:20px;color:var(--text-3);cursor:pointer}
 .cc-remove:hover{background:var(--ground);color:var(--ink)}
@@ -41,19 +41,35 @@
 .cc-slash{color:var(--orange-text)}
 .cc-row-grade{margin:4px 0 0;font-size:15px;line-height:22px;color:var(--text-2)}
 .cc-row.is-fail .cc-row-top,.cc-row.is-fail .cc-row-grade{color:#B3261E}
-.cc-fix{display:flex;align-items:center;gap:10px;margin:8px 0 0;padding:10px 12px;border-radius:14px;background:var(--white);font-size:15px;line-height:21px}
+.cc-fix{display:grid;gap:10px;justify-items:start;margin:8px 0 0;padding:12px;border-radius:14px;background:var(--white);font-size:15px;line-height:21px}
+.cc-fix p{position:relative;margin:0;padding-left:34px;min-height:24px}
+.cc-fix p>.cc-fix-dot{position:absolute;left:0;top:-1px}
+.cc-use{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border:1.5px solid var(--ink);border-radius:999px;background:none;font:500 15px var(--body);color:var(--ink);cursor:pointer}
+.cc-use .cc-fix-dot{inline-size:14px;block-size:14px}
+.cc-use:hover{background:var(--ground)}
+.cc-applied{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 12px;padding:10px 12px 10px 14px;border-radius:14px;background:var(--white);font-size:15px;line-height:21px}
+.cc-undo{min-height:36px;padding:0 14px;border:0;border-radius:999px;background:var(--ground);font:500 15px var(--body);color:var(--ink);cursor:pointer}
+.cc-sr{position:absolute;inline-size:1px;block-size:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;margin:0}
 .cc-fix-dot{inline-size:24px;block-size:24px;flex:none;border-radius:999px}
 .cc-fix code{font-family:ui-monospace,"Geist Mono",monospace}
 .cc-one{display:grid;gap:8px;padding-bottom:14px}
 .cc-one p{margin:0;font-size:15px}
 .cc-one-row{display:flex;justify-content:space-between;padding:10px 14px;border-radius:12px;font-weight:600}
 .cc-fail-on{color:#B3261E}
-.cc-all{padding:14px 0;border-top:1px solid var(--rule)}
+.cc-all{padding:0 0 14px}
 .cc-all-btn{font-weight:500;font-size:15px}
 .cc-pairs{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:6px}
 .cc-pairs li{display:flex;align-items:center;gap:12px;padding:8px 14px 8px 8px;border-radius:12px;border:1px solid var(--rule);background:var(--white);font-size:15px}
+.cc-pair-score{display:grid;justify-items:end}
+.cc-verdict{font-size:13px;font-weight:600;color:var(--text-2)}
+.cc-verdict.is-fail{color:#B3261E}
+.cc-pairs .cc-ratio{font-size:18px}
 .cc-pair-label{flex:1;font-family:ui-monospace,"Geist Mono",monospace;font-size:14px}
 /* The sample shows the pair as it really looks, failing or not; the label and ratio beside it carry the information. */
 .cc-sample{inline-size:40px;block-size:40px;flex:none;display:grid;place-items:center;border-radius:10px;border:1px solid var(--rule);font-family:var(--display);font-weight:600;font-size:18px}
 .cc-contact{margin:8px 0 0;padding-top:10px;border-top:2px solid var(--ink);font-size:17px;line-height:25px}
 .cc-contact a{font-weight:500;color:var(--ink)}
+.cc-contact.is-fail{display:grid;gap:12px;justify-items:start;margin-top:16px;padding:18px 16px;border:0;border-radius:20px;background:var(--pill);color:var(--white)}
+.cc-contact.is-fail p{margin:0}
+.cc-contact-btn{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:999px;background:var(--orange);color:var(--ink)!important;font-weight:600;font-size:16px;text-decoration:none}
+.cc-contact.is-fail :focus-visible{outline-color:var(--white)}
