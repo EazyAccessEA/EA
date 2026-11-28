@@ -75,9 +75,10 @@ export default function App() {
   const pick = (role) => colours.find((c) => c.role === role)?.hex;
   const bg = pick("bg"), text = pick("text"), link = pick("link");
   // Each row names the colour a fix would change ("adjust") and what it is checked against.
+  // One check per colour: a colour checked against two surfaces could be pushed lighter by one
+  // fix and darker by the next, with no shade that passes both.
   const rows = [
     bg && text && { label: "Text on background", fg: text, bg, adjust: "text", against: bg },
-    text && { label: "White on your text colour", fg: WHITE, bg: text, adjust: "text", against: WHITE },
     link && { label: "Links on white", fg: link, bg: WHITE, adjust: "link", against: WHITE },
   ].filter(Boolean).map((row) => ({ ...row, r: ratio(row.fg, row.bg) }));
   const fails = rows.filter((row) => row.r < 4.5);
@@ -151,7 +152,7 @@ export default function App() {
       <div className="cc-preview" aria-hidden="true">
         {bg && text ? (
           <>
-            <div className="cc-p-head" style={{ background: text, color: WHITE }}><b>Your business</b><span>Menu</span></div>
+            <div className="cc-p-head" style={{ background: text, color: bg }}><b>Your business</b><span>Menu</span></div>
             <div className="cc-p-hero" style={{ background: bg, color: text }}>
               <b className="cc-p-h">A heading in your colours</b>
               <span>A paragraph, so you can judge body text as well as big type.</span>
