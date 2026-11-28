@@ -45,6 +45,13 @@ test("happy path: enquiry to inbox with reply-to, then auto-reply", async () => 
   assert.doesNotMatch(e.sent[1].text + e.sent[1].html, /working day/i);
 });
 
+test("both form emails are marked as machine mail, so Gmail's vacation responder skips them (RFC 3834)", async () => {
+  const e = env();
+  await handleContact(post({}), e, turnstile(true));
+  assert.equal(e.sent[0].headers?.["Auto-Submitted"], "auto-generated");
+  assert.equal(e.sent[1].headers?.["Auto-Submitted"], "auto-replied");
+});
+
 test("gate A: missing or failed Turnstile -> 403, nothing sent", async () => {
   for (const [fields, ok] of [[{ "cf-turnstile-response": undefined }, true], [{}, false]]) {
     const e = env();
