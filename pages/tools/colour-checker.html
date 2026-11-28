@@ -1,0 +1,25 @@
+<!--{"title":"Brand colour contrast checker","description":"Check whether your brand colours are readable on a web page. Add your colours, say what each is for, and see the WCAG contrast for body text, headings and links.","nav":"how"}-->
+<article class="service tool-page">
+  <header class="page-head">
+    <div class="page-head-text">
+      <p class="crumb"><a href="/services/web-tools">Web tools</a> / Colour checker</p>
+      <h1>Will your colours <em>read?</em></h1>
+      <p class="lede">Add your brand colours, say what each one is for, and see them on a page. Nothing you type leaves your browser.</p>
+    </div>
+  </header>
+
+  <link rel="stylesheet" href="/tools/colour-checker/app.css">
+  <div id="colour-checker" class="tool-mount">
+    <noscript><p>The checker needs JavaScript. You can still <a href="/contact">send us your colours</a> and we'll check them for you.</p></noscript>
+  </div>
+  <script type="module" src="/tools/colour-checker/loader.js"></script>
+
+  <section class="story">
+    <div class="story-head"><h2>How it <em>judges</em></h2></div>
+    <div class="story-body">
+      <p>The checker uses the contrast formula from the Web Content Accessibility Guidelines (WCAG). Body text needs a ratio of at least 4.5 to 1 to pass AA, and 7 to 1 for AAA. Large headings need 3 to 1 for AA and 4.5 to 1 for AAA.</p>
+      <p>When a pair fails, it suggests the nearest lighter or darker shade of your colour that passes AA, so the fix stays close to the colour you chose.</p>
+      <p>We use the same maths when we build a site: every brand-coloured tile on our home page picks ink or white text with it.</p>
+    </div>
+  </section>
+</article>

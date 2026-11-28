@@ -5,6 +5,7 @@ import { readdirSync, readFileSync, writeFileSync, mkdirSync, statSync } from "n
 import { join, dirname, relative } from "node:path";
 import { createHash } from "node:crypto";
 import { execFileSync } from "node:child_process";
+import { textOn } from "./lib/contrast.mjs"; // WCAG: ink or white text on each tool tile's brand colour
 
 const SRC = "pages", OUT = "public", ORIGIN = "https://eazyaccess.org";
 const files = (d) => readdirSync(d).flatMap((f) => (statSync(join(d, f)).isDirectory() ? files(join(d, f)) : f.endsWith(".html") ? [join(d, f)] : []));
@@ -34,16 +35,6 @@ const SITES = {
   flintmere: ["Flintmere", "#F2C230", "#141416"], deeper: ["deeper.tools", "#D52B1E", "#FFFFFF"],
   pageperfect: ["PagePerfect", "#F3F3F1", "#141416"], callandconsequence: ["Call and Consequence", "#E9DFCB", "#1C1A16"],
 };
-// WCAG contrast: pick ink or white text, whichever reads better on every stop of the brand colour.
-const lum = (hex) => {
-  const c = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255).map((v) => (v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4));
-  return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2];
-};
-const ratio = (a, b) => (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05);
-function textOn(stops) {
-  const worst = (fg) => Math.min(...stops.map((s) => ratio(lum(s), lum(fg))));
-  return worst("#141416") >= worst("#FFFFFF") ? "#141416" : "#FFFFFF";
-}
 const fill = (stops) => (stops.length > 1 ? `linear-gradient(120deg,${stops.join(",")})` : stops[0]);
 
 function tools() {
