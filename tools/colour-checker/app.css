@@ -1,7 +1,6 @@
 /* Colour checker. Uses the site's tokens from styles.css; the visitor's colours appear only inside .cc-preview and the pair list. */
 .tool-mount{padding-inline:max(20px,var(--gut));min-height:460px} /* side gutter as .page-head; min-height = the empty state, so nothing moves when React mounts */
 .tool-page{padding-bottom:clamp(64px,7vw,96px)} /* gap between the last section and the Let's talk band */
-.tool-page .story-body p+p{margin-top:.9em} /* the site resets p margins; give the How it judges paragraphs room */
 .cc{display:grid;gap:24px;color:var(--ink);font-family:var(--body)}
 @media (min-width:1024px){
   .cc{grid-template-columns:480px 1fr;grid-template-areas:"in prev" "res prev" "all prev";grid-template-rows:auto auto 1fr;align-items:start;column-gap:40px}
