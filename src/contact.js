@@ -139,6 +139,7 @@ export async function handleContact(request, env, fetchFn = fetch, ctx) {
     await sendMail(env, fetchFn, {
       to: INBOX,
       reply_to: d.email,
+      headers: { "Auto-Submitted": "auto-generated" }, // RFC 3834: Gmail's vacation responder must not answer it
       subject: `Enquiry: ${d.name} (${d.need})`,
       text: `From: ${d.name} <${d.email}>\n${summary}`,
       html: layout({
@@ -166,6 +167,7 @@ export async function handleContact(request, env, fetchFn = fetch, ctx) {
     await sendMail(env, fetchFn, {
       to: d.email, // no visitor-chosen display name (anti-relay)
       reply_to: INBOX,
+      headers: { "Auto-Submitted": "auto-replied" }, // RFC 3834: other autoresponders must not answer it
       subject: "We've got your message",
       // Fixed text only: never echo visitor content to an address we haven't verified (anti-relay).
       text: `Thanks for getting in touch. You'll get a reply from the person who'd build your site.\n\nTo add anything, reply to this email.\n\neazy/access\n${INBOX}\n\n${COMPANY.line}`,
