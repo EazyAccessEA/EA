@@ -3,7 +3,7 @@
   "name": "eazyaccess-org",
   "account_id": "6fc4067833a60f72116ad04a55bcaf13",
   "main": "src/worker.js",
-  "build": { "command": "node build.mjs" },
+  "build": { "command": "npm run build" }, // vite builds the colour checker's React bundle, then build.mjs the pages
   "compatibility_date": "2026-11-01",
   "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": ["/", "/index.html", "/contact", "/api/*"], "not_found_handling": "404-page" },
   "ratelimits": [
