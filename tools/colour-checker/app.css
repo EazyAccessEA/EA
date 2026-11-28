@@ -1,6 +1,5 @@
 /* Colour checker. Uses the site's tokens from styles.css; the visitor's colours appear only inside .cc-preview and the pair list. */
 .tool-mount{padding-inline:max(20px,var(--gut));min-height:460px} /* side gutter as .page-head; min-height = the empty state, so nothing moves when React mounts */
-.tool-page{padding-bottom:clamp(80px,9vw,120px)} /* this page has no band before the footer, so give the last section the usual section gap */
 .cc{display:grid;gap:24px;color:var(--ink);font-family:var(--body)}
 @media (min-width:1024px){
   .cc{grid-template-columns:480px 1fr;grid-template-areas:"in prev" "res prev" "all prev";grid-template-rows:auto auto 1fr;align-items:start;column-gap:40px}
