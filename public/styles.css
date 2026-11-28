@@ -436,6 +436,7 @@ p.call>span{min-width:88px} /* contact rows: the links share one left edge */
 .story{display:grid;grid-template-columns:minmax(0,420px) minmax(0,720px);gap:64px;padding:clamp(80px,9vw,120px) var(--gut) 0}
 .story h2{font-size:clamp(36px,3.4vw,48px);line-height:1.04}
 .story .big{font:500 clamp(21px,1.8vw,26px)/1.38 var(--body);color:var(--ink);margin-bottom:20px}
+.story p+p{margin-top:20px} /* p margins are reset site-wide; space consecutive paragraphs (collapses with .big's 20px) */
 .story-body p{color:var(--text-2);font-size:19px;line-height:1.58}
 .note{color:var(--text-2);margin-top:16px}
 div.call{padding:28px 0;border-top:1px solid var(--rule)}
