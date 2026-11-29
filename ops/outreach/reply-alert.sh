@@ -19,11 +19,11 @@ done
 
 # Reply drafts: for each new REPLY, fetch it (root), have Hermes draft without tools, file the draft in Gmail (root).
 for WHO in $(cat $T/state/new-replies.txt 2>/dev/null); do
-  W=/srv/hermes/data/eazyaccess/replies; mkdir -p $W $T/state/drafts; chown 10000:10000 $W; S=$(date +%s)
+  W=/srv/hermes/data/eazyaccess/replies; [ -L $W ] && rm -f $W; mkdir -p $W $T/state/drafts; chown 10000:10000 $W; S=$(date +%s)
   docker exec -u root hermes sh -c 'mkdir -p /root/dh/.config /root/dh/bin' && docker cp -q $T/secrets hermes:/root/dh/.config/eazyaccess && docker cp -q $T/bin/gmail-draft.py hermes:/root/dh/bin/ || continue
   G() { docker exec -u root -e HOME=/root/dh hermes python3 /root/dh/bin/gmail-draft.py "$@"; }
   J=$(G fetch "$WHO") || { docker exec -u root hermes rm -rf /root/dh; continue; }
-  printf "%s" "$J" | python3 -c 'import json,sys; print(json.load(sys.stdin)["body"].replace("PROSPECT_EMAIL","").replace("<<<DRAFT","").replace("DRAFT>>>",""))' > $W/$S.txt; chown 10000:10000 $W/$S.txt
+  rm -f $W/$S.txt; printf "%s" "$J" | python3 -c 'import json,sys; print(json.load(sys.stdin)["body"].replace("PROSPECT_EMAIL","").replace("<<<DRAFT","").replace("DRAFT>>>",""))' > $W/$S.txt; chown 10000:10000 $W/$S.txt
   OUTD=$(docker exec -u hermes -e HOME=/opt/data -w /opt/data/eazyaccess hermes sh -c "P=\"\$(cat draft-prompt.md)
 
 PROSPECT_EMAIL

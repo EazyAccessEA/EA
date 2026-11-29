@@ -18,6 +18,7 @@ const from = process.env.SEND_FROM || "2026-11-29", until = process.env.SEND_UNT
 if (today < from || today > until) { console.error(`REFUSED outside window ${from}..${until}`); process.exit(3); }
 const rows = readFileSync(LOG, "utf8").trim().split("\n").slice(1).map((l) => l.split(","));
 const addr = to.trim().toLowerCase();
+if (!/^[a-z0-9._%+'-]+@[a-z0-9.-]+\.[a-z]{2,}$/.test(addr)) { console.error("REFUSED not one bare address"); process.exit(3); }
 if (rows.some((r) => (r[3] || "").toLowerCase() === addr)) { console.error(`REFUSED ${addr} already in send-log.csv`); process.exit(3); }
 const cap = Number(process.env.DAILY_CAP || 25);
 if (rows.filter((r) => r[0] === today).length >= cap) { console.error(`REFUSED daily cap ${cap} reached`); process.exit(3); }
@@ -32,11 +33,11 @@ const html = readFileSync(htmlPath, "utf8");
 const r = await fetch("https://api.resend.com/emails", {
   method: "POST",
   headers: { authorization: `Bearer ${key}`, "content-type": "application/json" },
-  body: JSON.stringify({ from: "eazy/access <info@eazyaccess.org>", reply_to: "info@eazyaccess.org", to: [to], subject, html, text }),
+  body: JSON.stringify({ from: "eazy/access <info@eazyaccess.org>", reply_to: "info@eazyaccess.org", to: [addr], subject, html, text }),
 });
 const body = await r.json().catch(() => ({}));
 if (!r.ok) { console.error(`FAILED ${r.status} ${JSON.stringify(body)}`); process.exit(1); }
 const due = new Date(Date.now() + 10 * 864e5).toLocaleDateString("en-CA", { timeZone: "Europe/London" });
 const clean = (v) => String(v).replace(/[,\n]/g, " ");
-appendFileSync(LOG, [today, clean(lead), addr.split("@")[1], addr, `resend:${body.id}`, clean(touch), due, ""].join(",") + "\n");
+appendFileSync(LOG, [today, lead, addr.split("@")[1], addr, `resend:${body.id}`, touch, due, ""].map(clean).join(",") + "\n");
 console.log(body.id);
