@@ -215,13 +215,17 @@ const guard = (html) => html.replace(
   /<a([^>]*?) href="mailto:info@eazyaccess\.org"([^>]*)>info@eazyaccess\.org<\/a>/g,
   '<a$1 href="/contact" data-u="info" data-d="eazyaccess.org"$2>info<span data-at></span>eazyaccess.org</a>');
 
+// Version the colour checker's fixed-name files (built by Vite before this script) the same way as styles.css.
+const fileV = (p) => createHash("sha256").update(readFileSync(join(OUT, p))).digest("hex").slice(0, 10);
+const versionTool = (html) => html.replace(/"\/(tools\/colour-checker\/(?:app\.css|loader\.js))"/g, (_, p) => `"/${p}?v=${fileV(p)}"`);
+
 for (const file of files(SRC)) {
   const rel = relative(SRC, file);
   const src = readFileSync(file, "utf8");
   const m = JSON.parse(src.match(/^<!--(\{.*?\})-->/s)[1]);
   const out = join(OUT, rel);
   mkdirSync(dirname(out), { recursive: true });
-  writeFileSync(out, guard(page(m, src.replace(/^<!--.*?-->/s, ""), route(rel))));
+  writeFileSync(out, versionTool(guard(page(m, src.replace(/^<!--.*?-->/s, ""), route(rel)))));
 }
 
 // Security headers (public/_headers). The CSP allows only this site, Adobe Fonts and Cloudflare Turnstile,
