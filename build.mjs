@@ -191,7 +191,7 @@ ${m.sticky === false ? "" : `<a class="sticky-talk" href="/contact">Let's talk${
       <div><a class="big-email light" href="mailto:info@eazyaccess.org">info@eazyaccess.org</a><p class="foot-phone" data-phone="44679894370" hidden><a></a></p></div>
     </div>
     <div class="foot-cols">
-      <nav aria-labelledby="foot-pages"><p class="foot-label" id="foot-pages">Pages</p><a href="/work/">Work</a><a href="/services/moving-your-shop">Shopify</a><a href="/how-we-work">How we work</a><a href="/guides/">Guides</a><a href="/contact">Contact</a></nav>
+      <nav aria-labelledby="foot-pages"><p class="foot-label" id="foot-pages">Pages</p><a href="/work/">Work</a><a href="/services/moving-your-shop">Shopify</a><a href="/how-we-work">How we work</a><a href="/guides/">Guides</a><a href="/tools/colour-checker">Colour checker</a><a href="/contact">Contact</a></nav>
       <nav aria-labelledby="foot-follow"><p class="foot-label" id="foot-follow">Follow</p>${SOCIAL.map(([n, u]) => `<a href="${u}" rel="me">${n}</a>`).join("")}<span class="foot-wa" data-phone="44679894370" data-wa hidden><a>WhatsApp</a></span></nav>
     </div>
   </div>
