@@ -19,23 +19,27 @@ done
 
 # Reply drafts: for each new REPLY, fetch it (root), have Hermes draft without tools, file the draft in Gmail (root).
 for WHO in $(cat $T/state/new-replies.txt 2>/dev/null); do
-  W=/srv/hermes/data/eazyaccess/replies; [ -L $W ] && rm -f $W; mkdir -p $W $T/state/drafts; chown 10000:10000 $W; S=$(date +%s)
-  docker exec -u root hermes sh -c 'mkdir -p /root/dh/.config /root/dh/bin' && docker cp -q $T/secrets hermes:/root/dh/.config/eazyaccess && docker cp -q $T/bin/gmail-draft.py hermes:/root/dh/bin/ || continue
+  # root never touches the agent's workspace: the prospect's text goes to Hermes on stdin, and Gmail
+  # credentials are in the container only while fetching and while saving, never while Hermes drafts.
+  mkdir -p $T/state/drafts; S=$(date +%s)
   G() { docker exec -u root -e HOME=/root/dh hermes python3 /root/dh/bin/gmail-draft.py "$@"; }
-  J=$(G fetch "$WHO") || { docker exec -u root hermes rm -rf /root/dh; continue; }
-  rm -f $W/$S.txt; printf "%s" "$J" | python3 -c 'import json,sys; print(json.load(sys.stdin)["body"].replace("PROSPECT_EMAIL","").replace("<<<DRAFT","").replace("DRAFT>>>",""))' > $W/$S.txt; chown 10000:10000 $W/$S.txt
-  OUTD=$(docker exec -u hermes -e HOME=/opt/data -w /opt/data/eazyaccess hermes sh -c "P=\"\$(cat draft-prompt.md)
+  creds_in() { docker exec -u root hermes sh -c 'mkdir -p /root/dh/.config /root/dh/bin; chmod -R go-rwx /root' && docker cp -q $T/secrets hermes:/root/dh/.config/eazyaccess && docker cp -q $T/bin/gmail-draft.py hermes:/root/dh/bin/; }
+  creds_out() { docker exec -u root hermes rm -rf /root/dh; }
+  creds_in || { creds_out; continue; }
+  J=$(G fetch "$WHO"); creds_out; [ -n "$J" ] || continue
+  OUTD=$(printf "%s" "$J" | python3 -c 'import json,sys; print(json.load(sys.stdin)["body"].replace("PROSPECT_EMAIL","").replace("<<<DRAFT","").replace("DRAFT>>>",""))' \
+    | docker exec -i -u hermes -e HOME=/opt/data -w /opt/data/eazyaccess hermes sh -c 'P="$(cat draft-prompt.md)
 
 PROSPECT_EMAIL
-\$(cat replies/$S.txt)
-PROSPECT_EMAIL\"; timeout 10m hermes --provider openai-codex -m gpt-6-astra -t clarify -z \"\$P\"" 2>&1)
+$(cat)
+PROSPECT_EMAIL"; timeout 10m hermes --provider openai-codex -m gpt-6-astra -t clarify -z "$P"' 2>&1)
   BODY=$(echo "$OUTD" | sed -n '/^<<<DRAFT$/,/^DRAFT>>>$/p' | sed '1d;$d')
   if [ -n "$BODY" ]; then
     printf "%s" "$J" | BODY="$BODY" python3 -c 'import json,os,sys; j=json.load(sys.stdin); j["body"]=os.environ["BODY"]; print(json.dumps(j))' > $T/state/drafts/$S.json
-    docker cp -q $T/state/drafts/$S.json hermes:/root/dh/d.json && G save /root/dh/d.json | grep -q DRAFT_SAVED \
+    creds_in && docker cp -q $T/state/drafts/$S.json hermes:/root/dh/d.json && G save /root/dh/d.json | grep -q DRAFT_SAVED \
       && M="Draft reply to $WHO is in Gmail Drafts. Read it, edit if needed, and send." || M="Could not save the draft for $WHO. Answer it yourself."
   else M="Could not draft a reply to $WHO. Answer it yourself."; fi
-  docker exec -u root hermes rm -rf /root/dh
+  creds_out
   docker exec -u hermes -e HOME=/opt/data hermes hermes send -t telegram -q -s "eazy/access outreach" "$M" || true
 done
 rm -f $T/state/new-replies.txt
