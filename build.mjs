@@ -8,6 +8,8 @@ import { execFileSync } from "node:child_process";
 import { textOn } from "./lib/contrast.mjs"; // WCAG: ink or white text on each tool tile's brand colour
 
 const SRC = "pages", OUT = "public", ORIGIN = "https://eazyaccess.org";
+// Version string for styles.css: changes whenever the file does, so browsers never keep an old copy after a deploy.
+const CSS_V = createHash("sha256").update(readFileSync(join(OUT, "styles.css"))).digest("hex").slice(0, 10);
 const files = (d) => readdirSync(d).flatMap((f) => (statSync(join(d, f)).isDirectory() ? files(join(d, f)) : f.endsWith(".html") ? [join(d, f)] : []));
 const route = (rel) => "/" + rel.replace(/\.html$/, "").replace(/(^|\/)index$/, "$1");
 const dot = (w = 8, h = 16) => `<span class="dot" aria-hidden="true"><svg viewBox="0 0 10 20" width="${w}" height="${h}"><path d="M8.5 1.5L1.5 18.5"/></svg></span>`;
@@ -146,7 +148,7 @@ function page(m, body, path) {
   var l=document.createElement("link");l.rel="stylesheet";l.href="https://use.typekit.net/arw2hlv.css";document.head.appendChild(l);
 </script>
 <noscript><link rel="stylesheet" href="https://use.typekit.net/arw2hlv.css"></noscript>
-<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/styles.css?v=${CSS_V}">
 ${path === "/404" ? "" : schema(m, body, path) + "\n"}${m.draw ? `<script>document.documentElement.classList.add("mark-on");try{sessionStorage.getItem("drawn")?document.documentElement.classList.add("drawn"):sessionStorage.setItem("drawn","1")}catch(e){}</script>\n` : ""}${m.turnstile ? `<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>\n` : ""}<script src="/main.js" defer></script>
 ${beacon}</head>
 <body id="top"${m.main === "legal" ? ' class="legal-page"' : ""}>
