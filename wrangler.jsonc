@@ -11,6 +11,8 @@
     { "name": "AUTOREPLY_RL", "namespace_id": "1002", "simple": { "limit": 1, "period": 60 } },
     { "name": "GLOBAL_RL", "namespace_id": "1003", "simple": { "limit": 3, "period": 60 } }
   ],
+  // Workers Analytics Engine: one point per delivered enquiry (src/contact.js countEnquiry)
+  "analytics_engine_datasets": [{ "binding": "ENQUIRIES", "dataset": "eazyaccess_enquiries" }],
   "observability": { "enabled": true },
   // Secrets: TURNSTILE_SECRET and RESEND_API_KEY via `wrangler secret put`
   // Custom domains (gate F): approved by Abu Aaliyah for the cutover, 17 Nov 2026. Cloudflare manages their

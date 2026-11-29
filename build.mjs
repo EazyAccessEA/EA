@@ -112,6 +112,10 @@ function siteList() {
     + group("Legal", legal.map((r) => all.find(([x]) => x === r)).filter(Boolean));
 }
 
+// Cloudflare Web Analytics site token (public; it appears in every page). Empty = no beacon.
+const CF_BEACON = "aa9c39b0b6ba4ba5aa95ee1c9288d844";
+const beacon = CF_BEACON ? `<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"${CF_BEACON}"}'></script>\n` : "";
+
 function page(m, body, path) {
   body = body.replace("<!--#band-->", BAND).replace("<!--#tools-->", () => tools()).replace("<!--#sitemap-->", () => siteList());
   return `<!doctype html>
@@ -144,7 +148,7 @@ function page(m, body, path) {
 <noscript><link rel="stylesheet" href="https://use.typekit.net/arw2hlv.css"></noscript>
 <link rel="stylesheet" href="/styles.css">
 ${path === "/404" ? "" : schema(m, body, path) + "\n"}${m.draw ? `<script>document.documentElement.classList.add("mark-on");try{sessionStorage.getItem("drawn")?document.documentElement.classList.add("drawn"):sessionStorage.setItem("drawn","1")}catch(e){}</script>\n` : ""}${m.turnstile ? `<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>\n` : ""}<script src="/main.js" defer></script>
-</head>
+${beacon}</head>
 <body id="top"${m.main === "legal" ? ' class="legal-page"' : ""}>
 <a class="skip" href="#main">Skip to content</a>
 

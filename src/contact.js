@@ -83,6 +83,14 @@ async function sendMail(env, fetchFn, msg) {
   if (!r.ok) throw Object.assign(new Error("resend failed"), { code: `HTTP_${r.status}` });
 }
 
+// Analytics Engine: one point per delivered enquiry. The form's page, its utm_source and the need chip only:
+// nothing the visitor typed, no IP (gate E).
+function countEnquiry(request, env, need) {
+  let path = "", source = "";
+  try { const u = new URL(request.headers.get("referer")); path = u.pathname; source = (u.searchParams.get("utm_source") || "").slice(0, 40); } catch {}
+  try { env.ENQUIRIES?.writeDataPoint({ indexes: ["enquiry"], blobs: [path, source, need], doubles: [1] }); } catch {}
+}
+
 function reply(request, status, payload) {
   const wantsJson = (request.headers.get("accept") || "").includes("application/json");
   if (wantsJson) return Response.json(payload, { status });
@@ -155,6 +163,7 @@ export async function handleContact(request, env, fetchFn = fetch, ctx) {
     alert(env, ctx, fetchFn, `enquiry send failed (${e?.code})`); // code only, never the body (gate E)
     return reply(request, 502, { ok: false, errors: { form: `It didn't send. Please email ${INBOX} directly.` } });
   }
+  countEnquiry(request, env, d.need);
 
   // The enquiry is delivered; an auto-reply failure must not report failure to the visitor,
   // but the visitor is only told "we've emailed you" when we actually did (gate C).
