@@ -244,3 +244,24 @@ test("emails always link to the real site, whichever host served the form", asyn
   await handleContact(req, e, net);
   assert.ok(e.sent.every((m) => m.html.includes(SITE) && !m.html.includes("workers.dev")));
 });
+
+test("analytics: one data point per delivered enquiry, page and source only, never enquiry content", async () => {
+  const points = [];
+  const e = env();
+  e.ENQUIRIES = { writeDataPoint: (p) => points.push(p) };
+  await handleContact(post({}, { headers: { referer: "https://eazyaccess.org/contact?utm_source=instagram&x=1" } }), e, turnstile(true));
+  assert.equal(points.length, 1);
+  assert.deepEqual(points[0], { indexes: ["enquiry"], blobs: ["/contact", "instagram", "new-site"], doubles: [1] });
+  const s = JSON.stringify(points);
+  for (const secret of ["Amina", "amina@", "bakery", "1.2.3.4"]) assert.ok(!s.includes(secret), secret);
+  // Failed sends, spam and bad input are not counted.
+  for (const [opts, ok, fields] of [[{ sendFails: true }, true, {}], [{}, false, {}], [{}, true, { email: "x" }]]) {
+    const f = env(opts); const pts = [];
+    f.ENQUIRIES = { writeDataPoint: (p) => pts.push(p) };
+    await handleContact(post(fields), f, turnstile(ok));
+    assert.equal(pts.length, 0);
+  }
+  // No binding (local dev) must not break the form.
+  const r = await handleContact(post({}), env(), turnstile(true));
+  assert.equal(r.status, 200);
+});
