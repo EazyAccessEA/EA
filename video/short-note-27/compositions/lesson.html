@@ -1,0 +1,39 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; background:#141416; font-family:"Outfit",sans-serif; color:#F3F3F1; overflow:hidden; }
+    #label { position:absolute; left:240px; width:600px; top:620px; text-align:center; font-size:30px; font-weight:600; color:#E8663A; letter-spacing:0.06em; }
+    .l { position:absolute; left:240px; width:600px; top:700px; text-align:center; font-size:56px; line-height:1.18; font-weight:600; letter-spacing:-0.02em; }
+    #house { position:absolute; left:360px; top:300px; width:360px; height:441px; } #house svg { width:360px; height:441px; }
+    #end { position:absolute; left:240px; width:600px; top:800px; text-align:center; font-size:52px; line-height:1.15; font-weight:600; letter-spacing:-0.02em; }
+    #end em { font-family:"EB Garamond",serif; font-style:italic; font-weight:400; color:#E8663A; }
+    #mark { position:absolute; left:400px; top:1110px; width:280px; }
+    #black { position:absolute; inset:0; background:#000; opacity:0; }
+  </style>
+  <div id="root" data-composition-id="lesson" data-width="1080" data-height="1920">
+    <div id="label" class="clip" data-start="0" data-duration="13.07">WHAT WE LEARN FROM THIS</div>
+    <div id="l0" class="l clip" data-start="0" data-duration="13.07">He went on to say you learn by trying the machine yourself.</div>
+    <div id="house" class="clip" data-start="0" data-duration="13.07"><svg viewBox="20 70 248 304" xmlns="http://www.w3.org/2000/svg">
+<path d="M28 350H260" fill="none" stroke="#3A3A3E" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M44 260V350M92 260V350M140 260V350M36 276H148M36 304H148" fill="none" stroke="#8A8A90" stroke-width="1.4" stroke-linecap="round"/>
+<path d="M60 254Q66 246 72 254Q78 246 84 254" fill="none" stroke="#8A8A90" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M112 250Q150 200 188 160" fill="none" stroke="#E8663A" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="2 5"/>
+<path d="M178 166L252 124L214 184L202 160ZM202 160L252 124" fill="none" stroke="#E8663A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</div>
+    <div id="end" class="clip" data-start="0" data-duration="13.07">A site is the same: you learn how it behaves when real people use <em>it.</em></div>
+    <img id="mark" class="clip" src="assets/wordmark-white.svg" data-start="0" data-duration="13.07" alt="eazy/access" />
+    <div id="black" class="clip" data-start="0" data-duration="13.07"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const inn = (sel, t, d = 0.5) => tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: d, ease: 'none' }, t);
+    const out = (sel, t, d = 0.35) => tl.fromTo(sel, { opacity: 1 }, { opacity: 0, duration: d, ease: 'none', immediateRender: false }, t);
+    inn('#label', 0.3);
+    inn('#l0', 3.06);
+    out(['#l0', '#label'], 6.92);
+    inn(['#house', '#end'], 7.37);
+    inn('#mark', 9.27, 0.6);
+    tl.fromTo('#black', { opacity: 0 }, { opacity: 1, duration: 0.4, ease: 'none' }, 12.67);
+    window.__timelines["lesson"] = tl;
+  </script>
+</template>

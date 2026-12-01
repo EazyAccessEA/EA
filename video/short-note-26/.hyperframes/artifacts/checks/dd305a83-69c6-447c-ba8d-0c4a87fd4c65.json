@@ -1,0 +1,263 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 6 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/abuaa/Projects/Eazy Access/video/short-note-26/compositions/lesson.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 5 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/abuaa/Projects/Eazy Access/video/short-note-26/compositions/quote.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      }
+    ],
+    "filesScanned": 3
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 1,
+    "findings": [
+      {
+        "selector": "#q",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "9.2"
+        },
+        "sourceFile": "compositions/quote.html",
+        "bbox": {
+          "x": 249.89,
+          "y": 848,
+          "width": 580.2,
+          "height": 214.5
+        },
+        "time": 5.775,
+        "rect": {
+          "left": 249.89,
+          "top": 848,
+          "right": 830.09,
+          "bottom": 1062.5,
+          "width": 580.2,
+          "height": 214.5
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "“Form ever follows function, and this is the law",
+        "message": "<div> \"“Form ever follows function, and this is the law\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 5.775,
+        "lastSeen": 8.085,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.775,
+          8.085
+        ]
+      },
+      {
+        "selector": "#end",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "12.09"
+        },
+        "sourceFile": "compositions/lesson.html",
+        "bbox": {
+          "x": 282.11,
+          "y": 796,
+          "width": 515.77,
+          "height": 246.39
+        },
+        "time": 17.325,
+        "rect": {
+          "left": 282.11,
+          "top": 796,
+          "right": 797.88,
+          "bottom": 1042.39,
+          "width": 515.77,
+          "height": 246.39
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "A contact page is built around the form, and a m",
+        "message": "<div> \"A contact page is built around the form, and a m\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 17.325,
+        "lastSeen": 19.635,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          17.325,
+          19.635
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 4.108,
+        "selector": "#hook",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 301.09,
+          "top": 848,
+          "right": 778.91,
+          "bottom": 991.75,
+          "width": 477.82,
+          "height": 143.75
+        },
+        "containerSelector": "#q",
+        "text": "“Form ever follows function,…",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "9.2"
+        },
+        "sourceFile": "compositions/quote.html",
+        "bbox": {
+          "x": 301.09,
+          "y": 848,
+          "width": 477.82,
+          "height": 143.75
+        },
+        "firstSeen": 4.108,
+        "lastSeen": 4.108,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.108
+        ]
+      }
+    ],
+    "duration": 20.79,
+    "samples": [
+      1.155,
+      3.465,
+      5.775,
+      8.085,
+      10.395,
+      12.705,
+      15.015,
+      17.325,
+      19.635
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 3,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      1.155,
+      5.775,
+      10.395,
+      15.015,
+      19.635
+    ],
+    "checked": 7,
+    "passed": 7
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 3.36 s (4.61–7.97 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 4.606,
+        "seconds": 3.361,
+        "floorSeconds": 3,
+        "until": 7.967
+      }
+    ],
+    "enabled": true,
+    "step": 0.12400000000000233,
+    "samples": 167
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

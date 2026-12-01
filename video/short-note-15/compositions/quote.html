@@ -1,0 +1,39 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; background:#F3F3F1; font-family:"Outfit",sans-serif; overflow:hidden; }
+    #fig { position:absolute; left:320px; top:200px; width:440px; height:539px; } #fig svg { width:440px; height:539px; }
+    #who { position:absolute; left:240px; width:600px; top:790px; text-align:center; font-size:30px; color:#5E5E62; }
+    #q { position:absolute; left:240px; width:600px; top:850px; text-align:center; font-size:58px; line-height:1.22; font-weight:600; color:#0B0B0C; letter-spacing:-0.015em; }
+    #hook { position:absolute; left:240px; width:600px; top:850px; text-align:center; font-size:58px; line-height:1.22; font-weight:600; color:#0B0B0C; letter-spacing:-0.015em; }
+    #frame { position:absolute; inset:0; background:#141416; opacity:0; }
+  </style>
+  <div id="root" data-composition-id="quote" data-width="1080" data-height="1920">
+    <div id="fig" class="clip" data-start="0" data-duration="7.73"><svg viewBox="20 92 248 304" xmlns="http://www.w3.org/2000/svg">
+<path class="d" pathLength="1" d="M14 366H274" fill="none" stroke="#B8B8BC" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="d" pathLength="1" d="M44 104h36v52l-18-12l-18 12Z" fill="none" stroke="#5E5E62" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="d" pathLength="1" d="M62 166V196" fill="none" stroke="#5E5E62" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="d" pathLength="1" d="M30 200h84v120h-84Z" fill="none" stroke="#B8B8BC" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="d" pathLength="1" d="M42 224H100M42 242H92M42 260H98" fill="none" stroke="#B8B8BC" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="d" pathLength="1" d="M174 200h84v120h-84Z" fill="none" stroke="#5E5E62" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="d" pathLength="1" d="M186 224H244M186 242H236M186 260H242M186 278H226" fill="none" stroke="#5E5E62" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="d" pathLength="1" d="M86 196C100 146 170 146 206 196" fill="none" stroke="#E8663A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="d" pathLength="1" d="M206 196L188 192M206 196L202 178" fill="none" stroke="#E8663A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</div>
+    <div id="who" class="clip" data-start="0" data-duration="7.73">Tim Berners-Lee, 1998</div>
+    <div id="hook" class="clip" data-start="0" data-duration="7.73">“Cool URIs don&#x27;t change.”</div>
+    <div id="q" class="clip" data-start="0" data-duration="7.73">“Cool URIs don&#x27;t change.”</div>
+    <div id="frame" class="clip" data-start="0" data-duration="7.73"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const d = [...document.querySelectorAll('#fig .d')];
+    const keep = Math.ceil(d.length * 0.6);   // the frame-0 picture; the rest draws in under the name
+    d.slice(keep).forEach((el, i, a) => tl.fromTo(el, { strokeDasharray: 1, strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.6, ease: 'power2.inOut' }, 0.2 + i * (1.4 / Math.max(a.length, 1))));
+    tl.fromTo('#who', { opacity: 0 }, { opacity: 1, duration: 0.6, ease: 'none' }, 0.2);
+    tl.fromTo('#hook', { opacity: 1 }, { opacity: 0, duration: 0.3, ease: 'none' }, 3.8400000000000003);
+    tl.fromTo('#q', { opacity: 0 }, { opacity: 1, duration: 0.6, ease: 'none' }, 3.8400000000000003);
+    tl.fromTo('#frame', { opacity: 0 }, { opacity: 1, duration: 1.2, ease: 'power1.inOut' }, 6.13);
+    window.__timelines["quote"] = tl;
+  </script>
+</template>

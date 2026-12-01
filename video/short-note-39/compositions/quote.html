@@ -1,0 +1,36 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; background:#F3F3F1; font-family:"Outfit",sans-serif; overflow:hidden; }
+    #fig { position:absolute; left:320px; top:200px; width:440px; height:539px; } #fig svg { width:440px; height:539px; }
+    #who { position:absolute; left:240px; width:600px; top:790px; text-align:center; font-size:30px; color:#5E5E62; }
+    #q { position:absolute; left:240px; width:600px; top:850px; text-align:center; font-size:44px; line-height:1.22; font-weight:600; color:#0B0B0C; letter-spacing:-0.015em; }
+    #hook { position:absolute; left:240px; width:600px; top:850px; text-align:center; font-size:44px; line-height:1.22; font-weight:600; color:#0B0B0C; letter-spacing:-0.015em; }
+    #frame { position:absolute; inset:0; background:#141416; opacity:0; }
+  </style>
+  <div id="root" data-composition-id="quote" data-width="1080" data-height="1920">
+    <div id="fig" class="clip" data-start="0" data-duration="12.75"><svg viewBox="20 70 248 304" xmlns="http://www.w3.org/2000/svg">
+<path class="d" pathLength="1" d="M28 350H260" fill="none" stroke="#B8B8BC" stroke-width="1.2" stroke-linecap="round"/>
+<path class="d" pathLength="1" d="M48 136H66L110 112V188L66 164H48Z" fill="none" stroke="#5E5E62" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="d" pathLength="1" d="M122 132Q132 150 122 168M134 122Q150 150 134 178" fill="none" stroke="#5E5E62" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="d" pathLength="1" d="M48 236H240" fill="none" stroke="#B8B8BC" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="2 6"/>
+<rect class="d" pathLength="1" x="164" y="270" width="64" height="44" rx="3" fill="none" stroke="#E8663A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="d" pathLength="1" d="M164 272L196 296L228 272" fill="none" stroke="#E8663A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</div>
+    <div id="who" class="clip" data-start="0" data-duration="12.75">Richard Feynman, 1986</div>
+    <div id="hook" class="clip" data-start="0" data-duration="12.75">“For a successful technology,…</div>
+    <div id="q" class="clip" data-start="0" data-duration="12.75">“For a successful technology, reality must take precedence over public relations, for nature cannot be fooled.”</div>
+    <div id="frame" class="clip" data-start="0" data-duration="12.75"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const d = [...document.querySelectorAll('#fig .d')];
+    const keep = Math.ceil(d.length * 0.6);   // the frame-0 picture; the rest draws in under the name
+    d.slice(keep).forEach((el, i, a) => tl.fromTo(el, { strokeDasharray: 1, strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.6, ease: 'power2.inOut' }, 0.2 + i * (1.4 / Math.max(a.length, 1))));
+    tl.fromTo('#who', { opacity: 0 }, { opacity: 1, duration: 0.6, ease: 'none' }, 0.2);
+    tl.fromTo('#hook', { opacity: 1 }, { opacity: 0, duration: 0.3, ease: 'none' }, 3.99);
+    tl.fromTo('#q', { opacity: 0 }, { opacity: 1, duration: 0.6, ease: 'none' }, 3.99);
+    tl.fromTo('#frame', { opacity: 0 }, { opacity: 1, duration: 1.2, ease: 'power1.inOut' }, 11.15);
+    window.__timelines["quote"] = tl;
+  </script>
+</template>

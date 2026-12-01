@@ -1,0 +1,23 @@
+{
+ "note": "06",
+ "starts": [
+  0.15,
+  4.45,
+  18.06,
+  20.83,
+  26.81
+ ],
+ "voice_s": 28.92,
+ "total": 32.41,
+ "lines": [
+  [
+   "Things break where two parts meet: a form and the server,",
+   3.07
+  ],
+  [
+   "a price and the checkout.",
+   7.18
+  ]
+ ],
+ "end": "We put a check at each join."
+}

@@ -1,0 +1,37 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; background:#F3F3F1; font-family:"Outfit",sans-serif; overflow:hidden; }
+    #fig { position:absolute; left:320px; top:200px; width:440px; height:539px; } #fig svg { width:440px; height:539px; }
+    #who { position:absolute; left:240px; width:600px; top:790px; text-align:center; font-size:30px; color:#5E5E62; }
+    #q { position:absolute; left:240px; width:600px; top:850px; text-align:center; font-size:44px; line-height:1.22; font-weight:600; color:#0B0B0C; letter-spacing:-0.015em; }
+    #hook { position:absolute; left:240px; width:600px; top:850px; text-align:center; font-size:44px; line-height:1.22; font-weight:600; color:#0B0B0C; letter-spacing:-0.015em; }
+    #frame { position:absolute; inset:0; background:#141416; opacity:0; }
+  </style>
+  <div id="root" data-composition-id="quote" data-width="1080" data-height="1920">
+    <div id="fig" class="clip" data-start="0" data-duration="18.220000000000002"><svg viewBox="20 92 248 304" xmlns="http://www.w3.org/2000/svg">
+<path class="d" pathLength="1" d="M14 366H274" fill="none" stroke="#B8B8BC" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="d" pathLength="1" d="M24 172H78M210 172H264" fill="none" stroke="#5E5E62" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="d" pathLength="1" d="M78 132h132v80h-132Z" fill="none" stroke="#5E5E62" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="d" pathLength="1" d="M136 140V204" fill="none" stroke="#B8B8BC" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="d" pathLength="1" d="M150 140V204" fill="none" stroke="#E8663A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="d" pathLength="1" d="M136 226H150M136 220V232M150 220V232" fill="none" stroke="#E8663A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="d" pathLength="1" d="M52 330C100 290 188 290 236 330" fill="none" stroke="#5E5E62" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</div>
+    <div id="who" class="clip" data-start="0" data-duration="18.220000000000002">Hubble, 1990</div>
+    <div id="hook" class="clip" data-start="0" data-duration="18.220000000000002">Hubble&#x27;s main mirror was…</div>
+    <div id="q" class="clip" data-start="0" data-duration="18.220000000000002">Hubble&#x27;s main mirror was ground to the wrong shape because a lens in the test instrument sat 1.3 mm out of place. Two other tests showed the error, and “both indicators of error were discounted at the time as being themselves flawed.”</div>
+    <div id="frame" class="clip" data-start="0" data-duration="18.220000000000002"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const d = [...document.querySelectorAll('#fig .d')];
+    const keep = Math.ceil(d.length * 0.6);   // the frame-0 picture; the rest draws in under the name
+    d.slice(keep).forEach((el, i, a) => tl.fromTo(el, { strokeDasharray: 1, strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.6, ease: 'power2.inOut' }, 0.2 + i * (1.4 / Math.max(a.length, 1))));
+    tl.fromTo('#who', { opacity: 0 }, { opacity: 1, duration: 0.6, ease: 'none' }, 0.2);
+    tl.fromTo('#hook', { opacity: 1 }, { opacity: 0, duration: 0.3, ease: 'none' }, 3.3600000000000003);
+    tl.fromTo('#q', { opacity: 0 }, { opacity: 1, duration: 0.6, ease: 'none' }, 3.3600000000000003);
+    tl.fromTo('#frame', { opacity: 0 }, { opacity: 1, duration: 1.2, ease: 'power1.inOut' }, 16.62);
+    window.__timelines["quote"] = tl;
+  </script>
+</template>

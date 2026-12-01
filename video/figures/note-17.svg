@@ -1,0 +1,13 @@
+<svg viewBox="20 92 248 304" xmlns="http://www.w3.org/2000/svg">
+<path d="M24 140h100v32h-100Z" fill="none" stroke="#8A8A90" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M34 156h8M48 156h22M76 156h12M94 156h18" fill="none" stroke="#8A8A90" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M24 204h100v32h-100Z" fill="none" stroke="#8A8A90" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M34 220h4M44 220h30M80 220h4M90 220h24" fill="none" stroke="#8A8A90" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M24 268h100v32h-100Z" fill="none" stroke="#8A8A90" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M34 284h12M52 284h16M74 284h14M94 284h10" fill="none" stroke="#8A8A90" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M130 148l12 16M142 148l-12 16" fill="none" stroke="#3A3A3E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M130 276l12 16M142 276l-12 16" fill="none" stroke="#3A3A3E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M150 156C176 156 172 220 196 220M150 220H196M150 284C176 284 172 220 196 220" fill="none" stroke="#E8663A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M196 204h72v32h-72Z" fill="none" stroke="#E8663A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M206 220h52" fill="none" stroke="#E8663A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

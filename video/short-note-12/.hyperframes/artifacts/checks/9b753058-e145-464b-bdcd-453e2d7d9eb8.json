@@ -1,0 +1,416 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 6 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/abuaa/Projects/Eazy Access/video/short-note-12/compositions/lesson.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 5 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/abuaa/Projects/Eazy Access/video/short-note-12/compositions/quote.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      }
+    ],
+    "filesScanned": 3
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 4,
+    "infoCount": 1,
+    "findings": [
+      {
+        "selector": "#hook",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "11.16"
+        },
+        "sourceFile": "compositions/quote.html",
+        "bbox": {
+          "x": 256.27,
+          "y": 848,
+          "width": 567.46,
+          "height": 73
+        },
+        "time": 1.377,
+        "rect": {
+          "left": 256.27,
+          "top": 848,
+          "right": 823.73,
+          "bottom": 921,
+          "width": 567.46,
+          "height": 73
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "“The first principle is…",
+        "message": "<div> \"“The first principle is…\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1.377,
+        "lastSeen": 4.132,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          1.377,
+          4.132
+        ]
+      },
+      {
+        "selector": "#q",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "11.16"
+        },
+        "sourceFile": "compositions/quote.html",
+        "bbox": {
+          "x": 264.66,
+          "y": 848,
+          "width": 550.67,
+          "height": 356
+        },
+        "time": 4.132,
+        "rect": {
+          "left": 264.66,
+          "top": 848,
+          "right": 815.33,
+          "bottom": 1204,
+          "width": 550.67,
+          "height": 356
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "“The first principle is that you must not fool y",
+        "message": "<div> \"“The first principle is that you must not fool y\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 4.132,
+        "lastSeen": 9.641,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          4.132,
+          6.886,
+          9.641
+        ]
+      },
+      {
+        "selector": "#l0",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "14.129999999999999"
+        },
+        "sourceFile": "compositions/lesson.html",
+        "bbox": {
+          "x": 243.53,
+          "y": 697,
+          "width": 592.94,
+          "height": 269.23
+        },
+        "time": 15.149,
+        "rect": {
+          "left": 243.53,
+          "top": 697,
+          "right": 836.47,
+          "bottom": 966.23,
+          "width": 592.94,
+          "height": 269.23
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "The easiest way for us to fool ourselves is to c",
+        "message": "<div> \"The easiest way for us to fool ourselves is to c\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 15.149,
+        "lastSeen": 17.904,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          15.149,
+          17.904
+        ]
+      },
+      {
+        "selector": "#end",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "14.129999999999999"
+        },
+        "sourceFile": "compositions/lesson.html",
+        "bbox": {
+          "x": 245.14,
+          "y": 796,
+          "width": 589.7,
+          "height": 246.39
+        },
+        "time": 20.658,
+        "rect": {
+          "left": 245.14,
+          "top": 796,
+          "right": 834.84,
+          "bottom": 1042.39,
+          "width": 589.7,
+          "height": 246.39
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "So before we call it done, we measure it on a ph",
+        "message": "<div> \"So before we call it done, we measure it on a ph\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 20.658,
+        "lastSeen": 23.413,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          20.658,
+          23.413
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 4.155,
+        "selector": "#hook",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 256.27,
+          "top": 848,
+          "right": 823.73,
+          "bottom": 921,
+          "width": 567.46,
+          "height": 73
+        },
+        "containerSelector": "#q",
+        "text": "“The first principle is…",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "11.16"
+        },
+        "sourceFile": "compositions/quote.html",
+        "bbox": {
+          "x": 256.27,
+          "y": 848,
+          "width": 567.46,
+          "height": 73
+        },
+        "firstSeen": 4.155,
+        "lastSeen": 4.155,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.155
+        ]
+      }
+    ],
+    "duration": 24.79,
+    "samples": [
+      1.377,
+      4.132,
+      6.886,
+      9.641,
+      12.395,
+      15.149,
+      17.904,
+      20.658,
+      23.413
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 5,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      1.377,
+      6.886,
+      12.395,
+      17.904,
+      23.413
+    ],
+    "checked": 12,
+    "passed": 12
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 4,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"375\" renders at 25 px for 11.21 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "375",
+        "selector": "#fig > svg:nth-of-type(1) > text:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/quote.html",
+        "bbox": {
+          "x": 665.72,
+          "y": 678.72,
+          "width": 39.34,
+          "height": 31.91
+        },
+        "time": 0,
+        "times": [
+          0
+        ],
+        "fontPx": 24.82,
+        "floorPx": 28,
+        "seconds": 11.212,
+        "elements": [
+          {
+            "selector": "#fig > svg:nth-of-type(1) > text:nth-of-type(1)",
+            "text": "375",
+            "fontPx": 24.82,
+            "time": 0,
+            "seconds": 11.212
+          }
+        ]
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 5.23 s (4.73–9.97 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 4.734,
+        "seconds": 5.232,
+        "floorSeconds": 3,
+        "until": 9.966
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 4.23 s (14.33–18.56 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 14.326,
+        "seconds": 4.235,
+        "floorSeconds": 3,
+        "until": 18.561
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"375\" renders at 20 px for 5.36 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "375",
+        "selector": "#house > svg:nth-of-type(1) > text:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/lesson.html",
+        "bbox": {
+          "x": 642.86,
+          "y": 691.68,
+          "width": 32.19,
+          "height": 26.11
+        },
+        "time": 19.433,
+        "times": [
+          19.433
+        ],
+        "fontPx": 20.31,
+        "floorPx": 28,
+        "seconds": 5.357,
+        "elements": [
+          {
+            "selector": "#house > svg:nth-of-type(1) > text:nth-of-type(1)",
+            "text": "375",
+            "fontPx": 20.31,
+            "time": 19.433,
+            "seconds": 5.357
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 199
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

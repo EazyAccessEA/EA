@@ -1,0 +1,42 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; background:#141416; font-family:"Outfit",sans-serif; color:#F3F3F1; overflow:hidden; }
+    #label { position:absolute; left:240px; width:600px; top:620px; text-align:center; font-size:30px; font-weight:600; color:#E8663A; letter-spacing:0.06em; }
+    .l { position:absolute; left:240px; width:600px; top:700px; text-align:center; font-size:56px; line-height:1.18; font-weight:600; letter-spacing:-0.02em; }
+    #house { position:absolute; left:360px; top:300px; width:360px; height:441px; } #house svg { width:360px; height:441px; }
+    #end { position:absolute; left:240px; width:600px; top:800px; text-align:center; font-size:52px; line-height:1.15; font-weight:600; letter-spacing:-0.02em; }
+    #end em { font-family:"EB Garamond",serif; font-style:italic; font-weight:400; color:#E8663A; }
+    #mark { position:absolute; left:400px; top:1230px; width:280px; }
+    #black { position:absolute; inset:0; background:#000; opacity:0; }
+  </style>
+  <div id="root" data-composition-id="lesson" data-width="1080" data-height="1920">
+    <div id="label" class="clip" data-start="0" data-duration="12.680000000000001">WHAT WE LEARN FROM THIS</div>
+    <div id="l0" class="l clip" data-start="0" data-duration="12.680000000000001">People learn how websites work everywhere else.</div>
+    <div id="house" class="clip" data-start="0" data-duration="12.680000000000001"><svg viewBox="20 92 248 304" xmlns="http://www.w3.org/2000/svg">
+<path d="M14 366H274" fill="none" stroke="#3A3A3E" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M26 116h236v228h-236Z" fill="none" stroke="#8A8A90" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M26 154H262" fill="none" stroke="#8A8A90" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M38 128h40v14h-40Z" fill="none" stroke="#8A8A90" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M38 182H180M38 202H160M38 222H172M38 262h96v60h-96Z M150 262h96v60h-96Z" fill="none" stroke="#8A8A90" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M40 330h22v14h-22Z" fill="none" stroke="#3A3A3E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M228 130h22v14h-22Z" fill="none" stroke="#E8663A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M232 130C232 122 246 122 246 130" fill="none" stroke="#E8663A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</div>
+    <div id="end" class="clip" data-start="0" data-duration="12.680000000000001">The basket goes top right and the logo goes home, and a small business site isn&#x27;t the place to be clever about <em>that.</em></div>
+    <img id="mark" class="clip" src="assets/wordmark-white.svg" data-start="0" data-duration="12.680000000000001" alt="eazy/access" />
+    <div id="black" class="clip" data-start="0" data-duration="12.680000000000001"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const inn = (sel, t, d = 0.5) => tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: d, ease: 'none' }, t);
+    const out = (sel, t, d = 0.35) => tl.fromTo(sel, { opacity: 1 }, { opacity: 0, duration: d, ease: 'none', immediateRender: false }, t);
+    inn('#label', 0.3);
+    inn('#l0', 3.04);
+    out(['#l0', '#label'], 6.53);
+    inn(['#house', '#end'], 6.98);
+    inn('#mark', 8.88, 0.6);
+    tl.fromTo('#black', { opacity: 0 }, { opacity: 1, duration: 0.4, ease: 'none' }, 12.28);
+    window.__timelines["lesson"] = tl;
+  </script>
+</template>

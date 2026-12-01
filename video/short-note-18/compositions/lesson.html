@@ -1,0 +1,44 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; background:#141416; font-family:"Outfit",sans-serif; color:#F3F3F1; overflow:hidden; }
+    #label { position:absolute; left:240px; width:600px; top:620px; text-align:center; font-size:30px; font-weight:600; color:#E8663A; letter-spacing:0.06em; }
+    .l { position:absolute; left:240px; width:600px; top:700px; text-align:center; font-size:56px; line-height:1.18; font-weight:600; letter-spacing:-0.02em; }
+    #house { position:absolute; left:360px; top:300px; width:360px; height:441px; } #house svg { width:360px; height:441px; }
+    #end { position:absolute; left:240px; width:600px; top:800px; text-align:center; font-size:52px; line-height:1.15; font-weight:600; letter-spacing:-0.02em; }
+    #end em { font-family:"EB Garamond",serif; font-style:italic; font-weight:400; color:#E8663A; }
+    #mark { position:absolute; left:400px; top:1050px; width:280px; }
+    #black { position:absolute; inset:0; background:#000; opacity:0; }
+  </style>
+  <div id="root" data-composition-id="lesson" data-width="1080" data-height="1920">
+    <div id="label" class="clip" data-start="0" data-duration="13.290000000000003">WHAT WE LEARN FROM THIS</div>
+    <div id="l0" class="l clip" data-start="0" data-duration="13.290000000000003">When a test fails,</div>
+    <div id="l1" class="l clip" data-start="0" data-duration="13.290000000000003">the thing under test might be what&#x27;s wrong.</div>
+    <div id="house" class="clip" data-start="0" data-duration="13.290000000000003"><svg viewBox="20 92 248 304" xmlns="http://www.w3.org/2000/svg">
+<path d="M14 366H274" fill="none" stroke="#3A3A3E" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M24 172H78M210 172H264" fill="none" stroke="#8A8A90" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M78 132h132v80h-132Z" fill="none" stroke="#8A8A90" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M136 140V204" fill="none" stroke="#3A3A3E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M150 140V204" fill="none" stroke="#E8663A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M136 226H150M136 220V232M150 220V232" fill="none" stroke="#E8663A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M52 330C100 290 188 290 236 330" fill="none" stroke="#8A8A90" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</div>
+    <div id="end" class="clip" data-start="0" data-duration="13.290000000000003">We find out why before we decide the test is <em>broken.</em></div>
+    <img id="mark" class="clip" src="assets/wordmark-white.svg" data-start="0" data-duration="13.290000000000003" alt="eazy/access" />
+    <div id="black" class="clip" data-start="0" data-duration="13.290000000000003"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const inn = (sel, t, d = 0.5) => tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: d, ease: 'none' }, t);
+    const out = (sel, t, d = 0.35) => tl.fromTo(sel, { opacity: 1 }, { opacity: 0, duration: d, ease: 'none', immediateRender: false }, t);
+    inn('#label', 0.3);
+    inn('#l0', 3.05);
+    out('#l0', 4.03);
+    inn('#l1', 4.4);
+    out(['#l1', '#label'], 7.14);
+    inn(['#house', '#end'], 7.59);
+    inn('#mark', 9.49, 0.6);
+    tl.fromTo('#black', { opacity: 0 }, { opacity: 1, duration: 0.4, ease: 'none' }, 12.89);
+    window.__timelines["lesson"] = tl;
+  </script>
+</template>

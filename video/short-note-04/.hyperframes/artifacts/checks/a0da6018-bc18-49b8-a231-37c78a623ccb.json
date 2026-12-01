@@ -1,0 +1,489 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 6 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/abuaa/Projects/Eazy Access/video/short-note-04/compositions/lesson.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 5 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/abuaa/Projects/Eazy Access/video/short-note-04/compositions/quote.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      }
+    ],
+    "filesScanned": 3
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 4,
+    "infoCount": 4,
+    "findings": [
+      {
+        "selector": "#hook",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "9.7"
+        },
+        "sourceFile": "compositions/quote.html",
+        "bbox": {
+          "x": 287.67,
+          "y": 848,
+          "width": 504.66,
+          "height": 143.75
+        },
+        "time": 1.338,
+        "rect": {
+          "left": 287.67,
+          "top": 848,
+          "right": 792.33,
+          "bottom": 991.75,
+          "width": 504.66,
+          "height": 143.75
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "“Any artifact should stand…",
+        "message": "<div> \"“Any artifact should stand…\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1.338,
+        "lastSeen": 4.013,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          1.338,
+          4.013
+        ]
+      },
+      {
+        "selector": "#q",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "9.7"
+        },
+        "sourceFile": "compositions/quote.html",
+        "bbox": {
+          "x": 265.19,
+          "y": 848,
+          "width": 549.61,
+          "height": 214.5
+        },
+        "time": 6.689,
+        "rect": {
+          "left": 265.19,
+          "top": 848,
+          "right": 814.8,
+          "bottom": 1062.5,
+          "width": 549.61,
+          "height": 214.5
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "“Any artifact should stand by itself in all its ",
+        "message": "<div> \"“Any artifact should stand by itself in all its \" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 6.689,
+        "lastSeen": 9.364,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          6.689,
+          9.364
+        ]
+      },
+      {
+        "selector": "#l0",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "14.879999999999999"
+        },
+        "sourceFile": "compositions/lesson.html",
+        "bbox": {
+          "x": 255.45,
+          "y": 697,
+          "width": 569.08,
+          "height": 335.31
+        },
+        "time": 14.716,
+        "rect": {
+          "left": 255.45,
+          "top": 697,
+          "right": 824.53,
+          "bottom": 1032.31,
+          "width": 569.08,
+          "height": 335.31
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Someone who lands on one page from a search shou",
+        "message": "<div> \"Someone who lands on one page from a search shou\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 14.716,
+        "lastSeen": 17.391,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          14.716,
+          17.391
+        ]
+      },
+      {
+        "selector": "#end",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "14.879999999999999"
+        },
+        "sourceFile": "compositions/lesson.html",
+        "bbox": {
+          "x": 266.23,
+          "y": 796,
+          "width": 547.52,
+          "height": 126.8
+        },
+        "time": 20.067,
+        "rect": {
+          "left": 266.23,
+          "top": 796,
+          "right": 813.75,
+          "bottom": 922.8,
+          "width": 547.52,
+          "height": 126.8
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "That's why every project here has its own page.",
+        "message": "<div> \"That's why every project here has its own page.\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 20.067,
+        "lastSeen": 22.742,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          20.067,
+          22.742
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 4.305,
+        "selector": "#hook",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 287.67,
+          "top": 848,
+          "right": 792.33,
+          "bottom": 991.75,
+          "width": 504.66,
+          "height": 143.75
+        },
+        "containerSelector": "#q",
+        "text": "“Any artifact should stand…",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "9.7"
+        },
+        "sourceFile": "compositions/quote.html",
+        "bbox": {
+          "x": 287.67,
+          "y": 848,
+          "width": 504.66,
+          "height": 143.75
+        },
+        "firstSeen": 4.305,
+        "lastSeen": 4.305,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.305
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 9.364,
+        "selector": "#who",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 389.19,
+          "top": 790,
+          "right": 690.81,
+          "bottom": 828,
+          "width": 301.63,
+          "height": 38
+        },
+        "containerSelector": "#lesson > div:nth-of-type(1)",
+        "text": "Massimo Vignelli, 2010",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 0,
+          "end": 9.7
+        },
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "9.7"
+        },
+        "sourceFile": "compositions/quote.html",
+        "bbox": {
+          "x": 389.19,
+          "y": 790,
+          "width": 301.63,
+          "height": 38
+        },
+        "firstSeen": 9.364,
+        "lastSeen": 9.364,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          9.364
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 9.364,
+        "selector": "#q",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 265.19,
+          "top": 848,
+          "right": 814.8,
+          "bottom": 1062.5,
+          "width": 549.61,
+          "height": 214.5
+        },
+        "containerSelector": "#lesson > div:nth-of-type(1)",
+        "text": "“Any artifact should stand by itself in all its clarity.”",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 0,
+          "end": 9.7
+        },
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "9.7"
+        },
+        "sourceFile": "compositions/quote.html",
+        "bbox": {
+          "x": 265.19,
+          "y": 848,
+          "width": 549.61,
+          "height": 214.5
+        },
+        "firstSeen": 9.364,
+        "lastSeen": 9.364,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          9.364
+        ]
+      },
+      {
+        "code": "canvas_covered",
+        "severity": "info",
+        "time": 9.364,
+        "selector": "#quote > div:nth-of-type(1)",
+        "message": "An opaque element covers the canvas above every other visible clip, so the frame shows only it.",
+        "rect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "fixHint": "Move the full-frame element below the content (earlier in the DOM or a lower z-index / track), or mark a deliberate full-frame card with data-layout-allow-occlusion.",
+        "dataAttributes": {
+          "data-hf-inner-root": "true",
+          "data-hf-authored-id": "root",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "compositions/quote.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "firstSeen": 9.364,
+        "lastSeen": 9.364,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          9.364
+        ]
+      }
+    ],
+    "duration": 24.08,
+    "samples": [
+      1.338,
+      4.013,
+      6.689,
+      9.364,
+      12.04,
+      14.716,
+      17.391,
+      20.067,
+      22.742
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 8,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      1.338,
+      6.689,
+      12.04,
+      17.391,
+      22.742
+    ],
+    "checked": 9,
+    "passed": 9
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 3,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 3.24 s (0.87–4.12 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0.873,
+        "seconds": 3.244,
+        "floorSeconds": 3,
+        "until": 4.117
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 3.62 s (4.87–8.48 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 4.866,
+        "seconds": 3.618,
+        "floorSeconds": 3,
+        "until": 8.484
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 4.99 s (12.85–17.84 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 12.851,
+        "seconds": 4.991,
+        "floorSeconds": 3,
+        "until": 17.842
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 193
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

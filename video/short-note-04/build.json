@@ -1,0 +1,19 @@
+{
+ "note": "04",
+ "starts": [
+  0.15,
+  4.21,
+  9.5,
+  12.23,
+  18.48
+ ],
+ "voice_s": 21.672,
+ "total": 24.08,
+ "lines": [
+  [
+   "Someone who lands on one page from a search should understand it without the home page to explain it.",
+   3.03
+  ]
+ ],
+ "end": "That's why every project here has its own page."
+}

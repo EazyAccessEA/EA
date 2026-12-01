@@ -1,0 +1,19 @@
+{
+ "note": "13",
+ "starts": [
+  0.15,
+  3.61,
+  21.57,
+  24.3,
+  27.79
+ ],
+ "voice_s": 31.488,
+ "total": 33.39,
+ "lines": [
+  [
+   "Old features switched off are still there.",
+   3.03
+  ]
+ ],
+ "end": "When we remove something from a site, we remove all of it."
+}

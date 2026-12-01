@@ -1,0 +1,19 @@
+{
+ "note": "21",
+ "starts": [
+  0.15,
+  2.59,
+  7.36,
+  10.1,
+  14.12
+ ],
+ "voice_s": 18.264,
+ "total": 19.72,
+ "lines": [
+  [
+   "A quick fix is fine if someone comes back to it.",
+   3.04
+  ]
+ ],
+ "end": "Left alone, it costs a little more every time the site changes."
+}

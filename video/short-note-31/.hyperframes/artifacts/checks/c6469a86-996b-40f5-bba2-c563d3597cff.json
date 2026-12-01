@@ -1,0 +1,318 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 6 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/abuaa/Projects/Eazy Access/video/short-note-31/compositions/lesson.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 5 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/abuaa/Projects/Eazy Access/video/short-note-31/compositions/quote.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      }
+    ],
+    "filesScanned": 3
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 4,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 4.5,
+        "selector": "#hook",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 295.53,
+          "top": 848,
+          "right": 784.45,
+          "bottom": 991.75,
+          "width": 488.92,
+          "height": 143.75
+        },
+        "containerSelector": "#q",
+        "text": "“Programs must be written…",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "11.82"
+        },
+        "sourceFile": "compositions/quote.html",
+        "bbox": {
+          "x": 295.53,
+          "y": 848,
+          "width": 488.92,
+          "height": 143.75
+        },
+        "firstSeen": 4.5,
+        "lastSeen": 4.632,
+        "occurrences": 2,
+        "heldMs": 131.99999999999966,
+        "times": [
+          4.5,
+          4.632
+        ]
+      },
+      {
+        "selector": "#hook",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "11.82"
+        },
+        "sourceFile": "compositions/quote.html",
+        "bbox": {
+          "x": 295.53,
+          "y": 848,
+          "width": 488.92,
+          "height": 143.75
+        },
+        "time": 1.316,
+        "rect": {
+          "left": 295.53,
+          "top": 848,
+          "right": 784.45,
+          "bottom": 991.75,
+          "width": 488.92,
+          "height": 143.75
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "“Programs must be written…",
+        "message": "<div> \"“Programs must be written…\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1.316,
+        "lastSeen": 3.948,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          1.316,
+          3.948
+        ]
+      },
+      {
+        "selector": "#q",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "11.82"
+        },
+        "sourceFile": "compositions/quote.html",
+        "bbox": {
+          "x": 263.97,
+          "y": 848,
+          "width": 552.05,
+          "height": 356
+        },
+        "time": 6.581,
+        "rect": {
+          "left": 263.97,
+          "top": 848,
+          "right": 816.02,
+          "bottom": 1204,
+          "width": 552.05,
+          "height": 356
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "“Programs must be written for people to read, an",
+        "message": "<div> \"“Programs must be written for people to read, an\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 6.581,
+        "lastSeen": 9.213,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          6.581,
+          9.213
+        ]
+      },
+      {
+        "selector": "#end",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "12.370000000000001"
+        },
+        "sourceFile": "compositions/lesson.html",
+        "bbox": {
+          "x": 250.63,
+          "y": 796,
+          "width": 578.73,
+          "height": 246.39
+        },
+        "time": 19.742,
+        "rect": {
+          "left": 250.63,
+          "top": 796,
+          "right": 829.36,
+          "bottom": 1042.39,
+          "width": 578.73,
+          "height": 246.39
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "We build it so they can read it, and you own the",
+        "message": "<div> \"We build it so they can read it, and you own the\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 19.742,
+        "lastSeen": 22.374,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          19.742,
+          22.374
+        ]
+      }
+    ],
+    "duration": 23.69,
+    "samples": [
+      1.316,
+      3.948,
+      6.581,
+      9.213,
+      11.845,
+      14.477,
+      17.109,
+      19.742,
+      22.374
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 4,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      1.316,
+      6.581,
+      11.845,
+      17.109,
+      22.374
+    ],
+    "checked": 9,
+    "passed": 9
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 3.12 s (1.25–4.36 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 1.247,
+        "seconds": 3.117,
+        "floorSeconds": 3,
+        "until": 4.364
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 5.49 s (5.11–10.60 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 5.112,
+        "seconds": 5.486,
+        "floorSeconds": 3,
+        "until": 10.598
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 190
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

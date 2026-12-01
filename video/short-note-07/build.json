@@ -1,0 +1,19 @@
+{
+ "note": "07",
+ "starts": [
+  0.15,
+  3.85,
+  8.93,
+  11.67,
+  14.37
+ ],
+ "voice_s": 18.072,
+ "total": 19.97,
+ "lines": [
+  [
+   "Adding things is quick.",
+   3.04
+  ]
+ ],
+ "end": "Most of our design time goes on deciding what to take out."
+}

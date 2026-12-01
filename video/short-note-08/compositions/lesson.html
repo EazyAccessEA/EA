@@ -1,0 +1,40 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; background:#141416; font-family:"Outfit",sans-serif; color:#F3F3F1; overflow:hidden; }
+    #label { position:absolute; left:240px; width:600px; top:620px; text-align:center; font-size:30px; font-weight:600; color:#E8663A; letter-spacing:0.06em; }
+    .l { position:absolute; left:240px; width:600px; top:700px; text-align:center; font-size:56px; line-height:1.18; font-weight:600; letter-spacing:-0.02em; }
+    #house { position:absolute; left:360px; top:300px; width:360px; height:441px; } #house svg { width:360px; height:441px; }
+    #end { position:absolute; left:240px; width:600px; top:800px; text-align:center; font-size:64px; line-height:1.15; font-weight:600; letter-spacing:-0.02em; }
+    #end em { font-family:"EB Garamond",serif; font-style:italic; font-weight:400; color:#E8663A; }
+    #mark { position:absolute; left:400px; top:1018px; width:280px; }
+    #black { position:absolute; inset:0; background:#000; opacity:0; }
+  </style>
+  <div id="root" data-composition-id="lesson" data-width="1080" data-height="1920">
+    <div id="label" class="clip" data-start="0" data-duration="13.39">WHAT WE LEARN FROM THIS</div>
+    <div id="l0" class="l clip" data-start="0" data-duration="13.39">A small budget or a fixed launch date isn&#x27;t in the way of the design.</div>
+    <div id="house" class="clip" data-start="0" data-duration="13.39"><svg viewBox="20 70 248 304" xmlns="http://www.w3.org/2000/svg">
+<path d="M28 340H260" fill="none" stroke="#3A3A3E" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M72 340V130H216V340" fill="none" stroke="#8A8A90" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 4"/>
+<path d="M72 112H216M72 106V118M216 106V118" fill="none" stroke="#8A8A90" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M54 130V340M48 130H60M48 340H60" fill="none" stroke="#8A8A90" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M90 256Q140 270 184 252Q198 196 190 132" fill="none" stroke="#E8663A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M106 262L76 338M172 258L212 338M94 302Q144 310 196 298" fill="none" stroke="#E8663A" stroke-width="1.8" stroke-linecap="round"/>
+</svg>
+</div>
+    <div id="end" class="clip" data-start="0" data-duration="13.39">It&#x27;s most of the <em>brief.</em></div>
+    <img id="mark" class="clip" src="assets/wordmark-white.svg" data-start="0" data-duration="13.39" alt="eazy/access" />
+    <div id="black" class="clip" data-start="0" data-duration="13.39"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const inn = (sel, t, d = 0.5) => tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: d, ease: 'none' }, t);
+    const out = (sel, t, d = 0.35) => tl.fromTo(sel, { opacity: 1 }, { opacity: 0, duration: d, ease: 'none', immediateRender: false }, t);
+    inn('#label', 0.3);
+    inn('#l0', 3.04);
+    out(['#l0', '#label'], 7.24);
+    inn(['#house', '#end'], 7.69);
+    inn('#mark', 9.59, 0.6);
+    tl.fromTo('#black', { opacity: 0 }, { opacity: 1, duration: 0.4, ease: 'none' }, 12.99);
+    window.__timelines["lesson"] = tl;
+  </script>
+</template>

@@ -1,0 +1,35 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; background:#F3F3F1; font-family:"Outfit",sans-serif; overflow:hidden; }
+    #fig { position:absolute; left:320px; top:200px; width:440px; height:539px; } #fig svg { width:440px; height:539px; }
+    #who { position:absolute; left:240px; width:600px; top:790px; text-align:center; font-size:30px; color:#5E5E62; }
+    #q { position:absolute; left:240px; width:600px; top:850px; text-align:center; font-size:44px; line-height:1.22; font-weight:600; color:#0B0B0C; letter-spacing:-0.015em; }
+    #hook { position:absolute; left:240px; width:600px; top:850px; text-align:center; font-size:44px; line-height:1.22; font-weight:600; color:#0B0B0C; letter-spacing:-0.015em; }
+    #frame { position:absolute; inset:0; background:#141416; opacity:0; }
+  </style>
+  <div id="root" data-composition-id="quote" data-width="1080" data-height="1920">
+    <div id="fig" class="clip" data-start="0" data-duration="18.32"><svg viewBox="20 92 248 304" xmlns="http://www.w3.org/2000/svg">
+<path class="d" pathLength="1" d="M14 210H274M144 100V366" fill="none" stroke="#B8B8BC" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="d" pathLength="1" d="M107 180a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M121 232a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M167 190a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M157 244a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M117 196a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M175 226a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M95 240a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M187 180a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M129 172a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M197 240a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M77 186a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M153 170a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M183 258a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M105 262a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" fill="none" stroke="#5E5E62" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="d" pathLength="1" d="M154 216h12v56h-12Z" fill="none" stroke="#5E5E62" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="d" pathLength="1" d="M166 226l26 -14" fill="none" stroke="#B8B8BC" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="d" pathLength="1" d="M120 244a40 40 0 1 0 80 0a40 40 0 1 0 -80 0" fill="none" stroke="#E8663A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</div>
+    <div id="who" class="clip" data-start="0" data-duration="18.32">John Snow, 1854</div>
+    <div id="hook" class="clip" data-start="0" data-duration="18.32">In 1854 John Snow…</div>
+    <div id="q" class="clip" data-start="0" data-duration="18.32">In 1854 John Snow traced a cholera outbreak in Soho to one water pump on Broad Street. He showed his count of cases to the parish board on a Thursday evening, and “the handle of the pump was removed on the following day.”</div>
+    <div id="frame" class="clip" data-start="0" data-duration="18.32"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const d = [...document.querySelectorAll('#fig .d')];
+    const keep = Math.ceil(d.length * 0.6);   // the frame-0 picture; the rest draws in under the name
+    d.slice(keep).forEach((el, i, a) => tl.fromTo(el, { strokeDasharray: 1, strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.6, ease: 'power2.inOut' }, 0.2 + i * (1.4 / Math.max(a.length, 1))));
+    tl.fromTo('#who', { opacity: 0 }, { opacity: 1, duration: 0.6, ease: 'none' }, 0.2);
+    tl.fromTo('#hook', { opacity: 1 }, { opacity: 0, duration: 0.3, ease: 'none' }, 3.68);
+    tl.fromTo('#q', { opacity: 0 }, { opacity: 1, duration: 0.6, ease: 'none' }, 3.68);
+    tl.fromTo('#frame', { opacity: 0 }, { opacity: 1, duration: 1.2, ease: 'power1.inOut' }, 16.72);
+    window.__timelines["quote"] = tl;
+  </script>
+</template>

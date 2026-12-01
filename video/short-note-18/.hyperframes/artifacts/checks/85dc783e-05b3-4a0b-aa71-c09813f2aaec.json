@@ -1,0 +1,355 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 7 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/abuaa/Projects/Eazy Access/video/short-note-18/compositions/lesson.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 5 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/abuaa/Projects/Eazy Access/video/short-note-18/compositions/quote.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      }
+    ],
+    "filesScanned": 3
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 3,
+    "infoCount": 0,
+    "findings": [
+      {
+        "selector": "#hook",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "18.220000000000002"
+        },
+        "sourceFile": "compositions/quote.html",
+        "bbox": {
+          "x": 278.94,
+          "y": 849,
+          "width": 522.12,
+          "height": 55
+        },
+        "time": 1.723,
+        "rect": {
+          "left": 278.94,
+          "top": 849,
+          "right": 801.06,
+          "bottom": 904,
+          "width": 522.12,
+          "height": 55
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Hubble's main mirror was…",
+        "message": "<div> \"Hubble's main mirror was…\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1.723,
+        "lastSeen": 1.723,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          1.723
+        ]
+      },
+      {
+        "selector": "#q",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "18.220000000000002"
+        },
+        "sourceFile": "compositions/quote.html",
+        "bbox": {
+          "x": 243.56,
+          "y": 849,
+          "width": 592.88,
+          "height": 484.38
+        },
+        "time": 5.168,
+        "rect": {
+          "left": 243.56,
+          "top": 849,
+          "right": 836.44,
+          "bottom": 1333.38,
+          "width": 592.88,
+          "height": 484.38
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Hubble's main mirror was ground to the wrong sha",
+        "message": "<div> \"Hubble's main mirror was ground to the wrong sha\" is outside the safe area: TikTok (right and bottom edges), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 5.168,
+        "lastSeen": 15.505,
+        "occurrences": 4,
+        "heldMs": 0,
+        "times": [
+          5.168,
+          8.614,
+          12.059,
+          15.505
+        ]
+      },
+      {
+        "selector": "#end",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "13.290000000000003"
+        },
+        "sourceFile": "compositions/lesson.html",
+        "bbox": {
+          "x": 242.94,
+          "y": 796,
+          "width": 594.11,
+          "height": 126.8
+        },
+        "time": 25.842,
+        "rect": {
+          "left": 242.94,
+          "top": 796,
+          "right": 837.05,
+          "bottom": 922.8,
+          "width": 594.11,
+          "height": 126.8
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "We find out why before we decide the test is bro",
+        "message": "<div> \"We find out why before we decide the test is bro\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 25.842,
+        "lastSeen": 29.287,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          25.842,
+          29.287
+        ]
+      }
+    ],
+    "duration": 31.01,
+    "samples": [
+      1.723,
+      5.168,
+      8.614,
+      12.059,
+      15.505,
+      18.951,
+      22.396,
+      25.842,
+      29.287
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 3,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      1.723,
+      8.614,
+      15.505,
+      22.396,
+      29.287
+    ],
+    "checked": 10,
+    "passed": 10
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 12.95 s (3.98–16.94 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 3.985,
+        "seconds": 12.952,
+        "floorSeconds": 3,
+        "until": 16.937
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"When a test fails,\" (4 words) is on screen 0.90 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "When a test fails,",
+        "selector": "#l0",
+        "dataAttributes": {},
+        "sourceFile": "compositions/lesson.html",
+        "bbox": {
+          "x": 332.25,
+          "y": 697,
+          "width": 415.48,
+          "height": 71
+        },
+        "time": 21.039,
+        "words": 4,
+        "seconds": 0.895,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 20.673,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 20.798,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 20.922,
+            "opacity": 0.26,
+            "heightPx": 71
+          },
+          {
+            "time": 21.047,
+            "opacity": 0.53,
+            "heightPx": 71
+          },
+          {
+            "time": 21.171,
+            "opacity": 0.79,
+            "heightPx": 71
+          },
+          {
+            "time": 21.296,
+            "opacity": 0.99,
+            "heightPx": 71
+          },
+          {
+            "time": 21.421,
+            "opacity": 1,
+            "heightPx": 71
+          },
+          {
+            "time": 21.545,
+            "opacity": 1,
+            "heightPx": 71
+          },
+          {
+            "time": 21.67,
+            "opacity": 1,
+            "heightPx": 71
+          },
+          {
+            "time": 21.794,
+            "opacity": 0.95,
+            "heightPx": 71
+          },
+          {
+            "time": 21.919,
+            "opacity": 0.57,
+            "heightPx": 71
+          },
+          {
+            "time": 22.043,
+            "opacity": 0.19,
+            "heightPx": 71
+          },
+          {
+            "time": 22.168,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 22.292,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 249
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

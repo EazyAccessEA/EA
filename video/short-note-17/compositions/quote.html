@@ -1,0 +1,41 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; background:#F3F3F1; font-family:"Outfit",sans-serif; overflow:hidden; }
+    #fig { position:absolute; left:320px; top:200px; width:440px; height:539px; } #fig svg { width:440px; height:539px; }
+    #who { position:absolute; left:240px; width:600px; top:790px; text-align:center; font-size:30px; color:#5E5E62; }
+    #q { position:absolute; left:240px; width:600px; top:850px; text-align:center; font-size:58px; line-height:1.22; font-weight:600; color:#0B0B0C; letter-spacing:-0.015em; }
+    #hook { position:absolute; left:240px; width:600px; top:850px; text-align:center; font-size:58px; line-height:1.22; font-weight:600; color:#0B0B0C; letter-spacing:-0.015em; }
+    #frame { position:absolute; inset:0; background:#141416; opacity:0; }
+  </style>
+  <div id="root" data-composition-id="quote" data-width="1080" data-height="1920">
+    <div id="fig" class="clip" data-start="0" data-duration="10.06"><svg viewBox="20 92 248 304" xmlns="http://www.w3.org/2000/svg">
+<path class="d" pathLength="1" d="M24 140h100v32h-100Z" fill="none" stroke="#5E5E62" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="d" pathLength="1" d="M34 156h8M48 156h22M76 156h12M94 156h18" fill="none" stroke="#5E5E62" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="d" pathLength="1" d="M24 204h100v32h-100Z" fill="none" stroke="#5E5E62" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="d" pathLength="1" d="M34 220h4M44 220h30M80 220h4M90 220h24" fill="none" stroke="#5E5E62" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="d" pathLength="1" d="M24 268h100v32h-100Z" fill="none" stroke="#5E5E62" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="d" pathLength="1" d="M34 284h12M52 284h16M74 284h14M94 284h10" fill="none" stroke="#5E5E62" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="d" pathLength="1" d="M130 148l12 16M142 148l-12 16" fill="none" stroke="#B8B8BC" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="d" pathLength="1" d="M130 276l12 16M142 276l-12 16" fill="none" stroke="#B8B8BC" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="d" pathLength="1" d="M150 156C176 156 172 220 196 220M150 220H196M150 284C176 284 172 220 196 220" fill="none" stroke="#E8663A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="d" pathLength="1" d="M196 204h72v32h-72Z" fill="none" stroke="#E8663A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="d" pathLength="1" d="M206 220h52" fill="none" stroke="#E8663A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</div>
+    <div id="who" class="clip" data-start="0" data-duration="10.06">Jon Postel, 1981</div>
+    <div id="hook" class="clip" data-start="0" data-duration="10.06">“Be conservative in what…</div>
+    <div id="q" class="clip" data-start="0" data-duration="10.06">“Be conservative in what you do, be liberal in what you accept from others.”</div>
+    <div id="frame" class="clip" data-start="0" data-duration="10.06"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const d = [...document.querySelectorAll('#fig .d')];
+    const keep = Math.ceil(d.length * 0.6);   // the frame-0 picture; the rest draws in under the name
+    d.slice(keep).forEach((el, i, a) => tl.fromTo(el, { strokeDasharray: 1, strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.6, ease: 'power2.inOut' }, 0.2 + i * (1.4 / Math.max(a.length, 1))));
+    tl.fromTo('#who', { opacity: 0 }, { opacity: 1, duration: 0.6, ease: 'none' }, 0.2);
+    tl.fromTo('#hook', { opacity: 1 }, { opacity: 0, duration: 0.3, ease: 'none' }, 3.71);
+    tl.fromTo('#q', { opacity: 0 }, { opacity: 1, duration: 0.6, ease: 'none' }, 3.71);
+    tl.fromTo('#frame', { opacity: 0 }, { opacity: 1, duration: 1.2, ease: 'power1.inOut' }, 8.46);
+    window.__timelines["quote"] = tl;
+  </script>
+</template>

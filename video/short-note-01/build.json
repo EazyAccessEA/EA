@@ -1,0 +1,23 @@
+{
+ "note": "01",
+ "starts": [
+  0.15,
+  3.61,
+  12.15,
+  14.9,
+  21.0
+ ],
+ "voice_s": 25.344,
+ "total": 26.6,
+ "lines": [
+  [
+   "If a page needs a line telling people where to click,",
+   3.05
+  ],
+  [
+   "we change the page, not the line.",
+   6.77
+  ]
+ ],
+ "end": "It's the same rule for a form, a basket or a menu on a small phone."
+}

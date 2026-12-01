@@ -1,0 +1,38 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; background:#141416; font-family:"Outfit",sans-serif; color:#F3F3F1; overflow:hidden; }
+    #label { position:absolute; left:240px; width:600px; top:620px; text-align:center; font-size:30px; font-weight:600; color:#E8663A; letter-spacing:0.06em; }
+    .l { position:absolute; left:240px; width:600px; top:700px; text-align:center; font-size:56px; line-height:1.18; font-weight:600; letter-spacing:-0.02em; }
+    #house { position:absolute; left:360px; top:300px; width:360px; height:441px; } #house svg { width:360px; height:441px; }
+    #end { position:absolute; left:240px; width:600px; top:800px; text-align:center; font-size:52px; line-height:1.15; font-weight:600; letter-spacing:-0.02em; }
+    #end em { font-family:"EB Garamond",serif; font-style:italic; font-weight:400; color:#E8663A; }
+    #mark { position:absolute; left:400px; top:1050px; width:280px; }
+    #black { position:absolute; inset:0; background:#000; opacity:0; }
+  </style>
+  <div id="root" data-composition-id="lesson" data-width="1080" data-height="1920">
+    <div id="label" class="clip" data-start="0" data-duration="12.299999999999999">WHAT WE LEARN FROM THIS</div>
+    <div id="l0" class="l clip" data-start="0" data-duration="12.299999999999999">&quot;Buy&quot; beats &quot;Proceed to purchase&quot;.</div>
+    <div id="house" class="clip" data-start="0" data-duration="12.299999999999999"><svg viewBox="20 70 248 304" xmlns="http://www.w3.org/2000/svg">
+<rect x="30" y="140" width="228" height="46" rx="23" fill="none" stroke="#8A8A90" stroke-width="1.4"/>
+<text x="144" y="168.5" text-anchor="middle" font-family="Outfit, sans-serif" font-size="16" fill="#8A8A90">Proceed to purchase</text>
+<rect x="102" y="250" width="84" height="46" rx="23" fill="#E8663A"/>
+<text x="144" y="279" text-anchor="middle" font-family="Outfit, sans-serif" font-size="19" font-weight="600" fill="#141416">Buy</text>
+</svg>
+</div>
+    <div id="end" class="clip" data-start="0" data-duration="12.299999999999999">We write button labels the way you&#x27;d say them out <em>loud.</em></div>
+    <img id="mark" class="clip" src="assets/wordmark-white.svg" data-start="0" data-duration="12.299999999999999" alt="eazy/access" />
+    <div id="black" class="clip" data-start="0" data-duration="12.299999999999999"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const inn = (sel, t, d = 0.5) => tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: d, ease: 'none' }, t);
+    const out = (sel, t, d = 0.35) => tl.fromTo(sel, { opacity: 1 }, { opacity: 0, duration: d, ease: 'none', immediateRender: false }, t);
+    inn('#label', 0.3);
+    inn('#l0', 3.06);
+    out(['#l0', '#label'], 6.15);
+    inn(['#house', '#end'], 6.6);
+    inn('#mark', 8.5, 0.6);
+    tl.fromTo('#black', { opacity: 0 }, { opacity: 1, duration: 0.4, ease: 'none' }, 11.9);
+    window.__timelines["lesson"] = tl;
+  </script>
+</template>

@@ -1,0 +1,41 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; background:#141416; font-family:"Outfit",sans-serif; color:#F3F3F1; overflow:hidden; }
+    #label { position:absolute; left:240px; width:600px; top:620px; text-align:center; font-size:30px; font-weight:600; color:#E8663A; letter-spacing:0.06em; }
+    .l { position:absolute; left:240px; width:600px; top:700px; text-align:center; font-size:56px; line-height:1.18; font-weight:600; letter-spacing:-0.02em; }
+    #house { position:absolute; left:360px; top:300px; width:360px; height:441px; } #house svg { width:360px; height:441px; }
+    #end { position:absolute; left:240px; width:600px; top:800px; text-align:center; font-size:52px; line-height:1.15; font-weight:600; letter-spacing:-0.02em; }
+    #end em { font-family:"EB Garamond",serif; font-style:italic; font-weight:400; color:#E8663A; }
+    #mark { position:absolute; left:400px; top:1170px; width:280px; }
+    #black { position:absolute; inset:0; background:#000; opacity:0; }
+  </style>
+  <div id="root" data-composition-id="lesson" data-width="1080" data-height="1920">
+    <div id="label" class="clip" data-start="0" data-duration="11.489999999999998">WHAT WE LEARN FROM THIS</div>
+    <div id="l0" class="l clip" data-start="0" data-duration="11.489999999999998">Small buttons get missed.</div>
+    <div id="house" class="clip" data-start="0" data-duration="11.489999999999998"><svg viewBox="20 92 248 304" xmlns="http://www.w3.org/2000/svg">
+<path d="M14 366H274" fill="none" stroke="#3A3A3E" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M76 196C110 120 178 120 212 196" fill="none" stroke="#8A8A90" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M68 248h16v36h-16Z" fill="none" stroke="#3A3A3E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M204 248h16v36h-16Z" fill="none" stroke="#3A3A3E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M48 214h56v104h-56Z" fill="none" stroke="#E8663A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M184 214h56v104h-56Z" fill="none" stroke="#E8663A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M184 338H240M184 332V344M240 332V344" fill="none" stroke="#8A8A90" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</div>
+    <div id="end" class="clip" data-start="0" data-duration="11.489999999999998">Every tap target on our sites is at least 24 by 24 pixels, and we measure it rather than <em>guess.</em></div>
+    <img id="mark" class="clip" src="assets/wordmark-white.svg" data-start="0" data-duration="11.489999999999998" alt="eazy/access" />
+    <div id="black" class="clip" data-start="0" data-duration="11.489999999999998"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const inn = (sel, t, d = 0.5) => tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: d, ease: 'none' }, t);
+    const out = (sel, t, d = 0.35) => tl.fromTo(sel, { opacity: 1 }, { opacity: 0, duration: d, ease: 'none', immediateRender: false }, t);
+    inn('#label', 0.3);
+    inn('#l0', 3.04);
+    out(['#l0', '#label'], 5.34);
+    inn(['#house', '#end'], 5.79);
+    inn('#mark', 7.69, 0.6);
+    tl.fromTo('#black', { opacity: 0 }, { opacity: 1, duration: 0.4, ease: 'none' }, 11.09);
+    window.__timelines["lesson"] = tl;
+  </script>
+</template>

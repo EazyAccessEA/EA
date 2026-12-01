@@ -1,0 +1,36 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; background:#F3F3F1; font-family:"Outfit",sans-serif; overflow:hidden; }
+    #fig { position:absolute; left:320px; top:200px; width:440px; height:539px; } #fig svg { width:440px; height:539px; }
+    #who { position:absolute; left:240px; width:600px; top:790px; text-align:center; font-size:30px; color:#5E5E62; }
+    #q { position:absolute; left:240px; width:600px; top:850px; text-align:center; font-size:44px; line-height:1.22; font-weight:600; color:#0B0B0C; letter-spacing:-0.015em; }
+    #hook { position:absolute; left:240px; width:600px; top:850px; text-align:center; font-size:44px; line-height:1.22; font-weight:600; color:#0B0B0C; letter-spacing:-0.015em; }
+    #frame { position:absolute; inset:0; background:#141416; opacity:0; }
+  </style>
+  <div id="root" data-composition-id="quote" data-width="1080" data-height="1920">
+    <div id="fig" class="clip" data-start="0" data-duration="16.75"><svg viewBox="20 70 248 304" xmlns="http://www.w3.org/2000/svg">
+<path class="d" pathLength="1" d="M28 350H260" fill="none" stroke="#B8B8BC" stroke-width="1.2" stroke-linecap="round"/>
+<circle cx="56" cy="250" r="18" fill="none" stroke="#5E5E62" stroke-width="1.4"/>
+<path class="d" pathLength="1" d="M74 250H128L134 244M134 256L128 250" fill="none" stroke="#5E5E62" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="d" pathLength="1" d="M166 250H232M232 236V264" fill="none" stroke="#B8B8BC" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="2 4"/>
+<path class="d" pathLength="1" d="M136 118H164L184 138V166L164 186H136L116 166V138Z" fill="none" stroke="#E8663A" stroke-width="2" stroke-linejoin="round"/>
+<path class="d" pathLength="1" d="M150 134V160M150 170V172" fill="none" stroke="#E8663A" stroke-width="2.2" stroke-linecap="round"/>
+</svg>
+</div>
+    <div id="who" class="clip" data-start="0" data-duration="16.75">Toyota</div>
+    <div id="hook" class="clip" data-start="0" data-duration="16.75">Toyota&#x27;s production system goes…</div>
+    <div id="q" class="clip" data-start="0" data-duration="16.75">Toyota&#x27;s production system goes back to Sakichi Toyoda&#x27;s automatic loom, which stopped itself when a thread broke. Toyota calls the idea jidoka: stop the moment something is wrong, so bad work goes no further.</div>
+    <div id="frame" class="clip" data-start="0" data-duration="16.75"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const d = [...document.querySelectorAll('#fig .d')];
+    const keep = Math.ceil(d.length * 0.6);   // the frame-0 picture; the rest draws in under the name
+    d.slice(keep).forEach((el, i, a) => tl.fromTo(el, { strokeDasharray: 1, strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.6, ease: 'power2.inOut' }, 0.2 + i * (1.4 / Math.max(a.length, 1))));
+    tl.fromTo('#who', { opacity: 0 }, { opacity: 1, duration: 0.6, ease: 'none' }, 0.2);
+    tl.fromTo('#hook', { opacity: 1 }, { opacity: 0, duration: 0.3, ease: 'none' }, 2.0700000000000003);
+    tl.fromTo('#q', { opacity: 0 }, { opacity: 1, duration: 0.6, ease: 'none' }, 2.0700000000000003);
+    tl.fromTo('#frame', { opacity: 0 }, { opacity: 1, duration: 1.2, ease: 'power1.inOut' }, 15.15);
+    window.__timelines["quote"] = tl;
+  </script>
+</template>

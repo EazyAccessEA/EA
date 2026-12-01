@@ -1,0 +1,23 @@
+{
+ "note": "23",
+ "starts": [
+  0.15,
+  4.38,
+  18.48,
+  21.21,
+  27.94
+ ],
+ "voice_s": 31.392,
+ "total": 33.54,
+ "lines": [
+  [
+   "Old sites are full of fences: a plugin,",
+   3.03
+  ],
+  [
+   "a redirect, a form field nobody remembers adding.",
+   5.98
+  ]
+ ],
+ "end": "We find out what each one does before we take it out."
+}

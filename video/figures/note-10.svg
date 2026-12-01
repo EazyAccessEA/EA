@@ -1,0 +1,8 @@
+<svg viewBox="20 70 248 304" xmlns="http://www.w3.org/2000/svg">
+<path d="M28 350H260" fill="none" stroke="#3A3A3E" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M52 350V316M64 350V316M52 326H64M52 338H64" fill="none" stroke="#8A8A90" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M58 316Q86 150 252 96" fill="none" stroke="#8A8A90" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 5"/>
+<path d="M58 316Q66 262 84 222" fill="none" stroke="#E8663A" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M92 206L100 194M84 204L78 192M98 214L112 212M90 218L94 230M104 202L114 198" fill="none" stroke="#E8663A" stroke-width="1.8" stroke-linecap="round"/>
+<text x="122" y="226" font-family="Outfit, sans-serif" font-size="13" fill="#8A8A90">37 s</text>
+</svg>

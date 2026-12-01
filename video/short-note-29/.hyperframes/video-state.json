@@ -1,0 +1,201 @@
+{
+  "version": 1,
+  "historyId": "2fdd9d7e-abe6-4c52-987b-e0a60b567cba",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb",
+      "content": "/Users/abuaa/.cache/hyperframes/history/2fdd9d7e-abe6-4c52-987b-e0a60b567cba/blobs/72/729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb"
+    },
+    "CLAUDE.md": {
+      "hash": "729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb",
+      "content": "/Users/abuaa/.cache/hyperframes/history/2fdd9d7e-abe6-4c52-987b-e0a60b567cba/blobs/72/729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb"
+    },
+    "assets/voice.mp3": {
+      "hash": "1ee56e16062cf24ff0b68244bd91b16341463c215048bbf8a04e5e6983e78d67",
+      "content": "/Users/abuaa/.cache/hyperframes/history/2fdd9d7e-abe6-4c52-987b-e0a60b567cba/blobs/1e/1ee56e16062cf24ff0b68244bd91b16341463c215048bbf8a04e5e6983e78d67"
+    },
+    "assets/wordmark-white.svg": {
+      "hash": "d14cbed73195a5f1067bb69f003d67073b394043ea9fae49d11d64477a12ca9c",
+      "content": "/Users/abuaa/.cache/hyperframes/history/2fdd9d7e-abe6-4c52-987b-e0a60b567cba/blobs/d1/d14cbed73195a5f1067bb69f003d67073b394043ea9fae49d11d64477a12ca9c"
+    },
+    "build.json": {
+      "hash": "c99a4a78d714fcbd3188a2037e31ce485822d51fa05e6c2fdcc595d6df3af5f7",
+      "content": "/Users/abuaa/.cache/hyperframes/history/2fdd9d7e-abe6-4c52-987b-e0a60b567cba/blobs/c9/c99a4a78d714fcbd3188a2037e31ce485822d51fa05e6c2fdcc595d6df3af5f7"
+    },
+    "compositions/lesson.html": {
+      "hash": "f5400493de3ebabb601546482831eadb8f66a6b85939c0d84fb6860bf28c7ac6",
+      "content": "/Users/abuaa/.cache/hyperframes/history/2fdd9d7e-abe6-4c52-987b-e0a60b567cba/blobs/f5/f5400493de3ebabb601546482831eadb8f66a6b85939c0d84fb6860bf28c7ac6"
+    },
+    "compositions/quote.html": {
+      "hash": "484ace887a1973010efe51f73b2fb6af782d1b1c4c3ce4595a922c362592beb1",
+      "content": "/Users/abuaa/.cache/hyperframes/history/2fdd9d7e-abe6-4c52-987b-e0a60b567cba/blobs/48/484ace887a1973010efe51f73b2fb6af782d1b1c4c3ce4595a922c362592beb1"
+    },
+    "hyperframes.json": {
+      "hash": "53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50",
+      "content": "/Users/abuaa/.cache/hyperframes/history/2fdd9d7e-abe6-4c52-987b-e0a60b567cba/blobs/53/53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50"
+    },
+    "index.html": {
+      "hash": "0b1dfddd41a4644a3377750e398ab2e268b75a80281e9f6cccdd8900c6abb2d7",
+      "content": "/Users/abuaa/.cache/hyperframes/history/2fdd9d7e-abe6-4c52-987b-e0a60b567cba/blobs/0b/0b1dfddd41a4644a3377750e398ab2e268b75a80281e9f6cccdd8900c6abb2d7"
+    },
+    "meta.json": {
+      "hash": "de28711d5cd1a290adca78d657fb6ec52be84d6fd172089d4f51644331133c7d",
+      "content": "/Users/abuaa/.cache/hyperframes/history/2fdd9d7e-abe6-4c52-987b-e0a60b567cba/blobs/de/de28711d5cd1a290adca78d657fb6ec52be84d6fd172089d4f51644331133c7d"
+    },
+    "package.json": {
+      "hash": "f15df6c5147b99d6daef06e4c054dfa27af500ddf4a44f9c64c3043540c14163",
+      "content": "/Users/abuaa/.cache/hyperframes/history/2fdd9d7e-abe6-4c52-987b-e0a60b567cba/blobs/f1/f15df6c5147b99d6daef06e4c054dfa27af500ddf4a44f9c64c3043540c14163"
+    },
+    "assets/voice-master.wav": {
+      "hash": "d11e1e6311eea9cb8cab36f04ccb259b62e09b39fdede441a6ae4403fb1195d7",
+      "content": "/Users/abuaa/.cache/hyperframes/history/2fdd9d7e-abe6-4c52-987b-e0a60b567cba/blobs/d1/d11e1e6311eea9cb8cab36f04ccb259b62e09b39fdede441a6ae4403fb1195d7"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": {
+      "revision": null,
+      "id": "b35db91f-c29c-43ad-92b1-2a45f85a337e"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "id": "b35db91f-c29c-43ad-92b1-2a45f85a337e",
+        "scope": "project",
+        "report": "/Users/abuaa/Projects/Eazy Access/video/short-note-29/.hyperframes/artifacts/checks/b35db91f-c29c-43ad-92b1-2a45f85a337e.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1795942909585,
+        "contentHash": "fc7263e93b85995e7e483b6d31f40ef98d2648238211c19359e2f7dff5e61361",
+        "revision": null,
+        "inputFingerprint": "566ff5adad32bacb5397585fb1a11a3e8b43f4f4ad95485bdb641888a08c7df3",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": {
+      "revision": null,
+      "id": "505251a9-9f59-4dca-a0db-7afeafb462e6-3"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "scope": "full",
+        "id": "505251a9-9f59-4dca-a0db-7afeafb462e6-0",
+        "image": "/Users/abuaa/Projects/Eazy Access/video/short-note-29/.hyperframes/artifacts/snapshots/3756dc9e-6c68-407c-8887-b88b401139f6/frame-00-at-0s.png",
+        "time": 0,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795942949095,
+        "contentHash": "a237315088edd5635eec95b516aa4cdf989f59a55d66cce1449bcc0c42808b05",
+        "revision": null,
+        "inputFingerprint": "566ff5adad32bacb5397585fb1a11a3e8b43f4f4ad95485bdb641888a08c7df3",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "505251a9-9f59-4dca-a0db-7afeafb462e6-1",
+        "image": "/Users/abuaa/Projects/Eazy Access/video/short-note-29/.hyperframes/artifacts/snapshots/3756dc9e-6c68-407c-8887-b88b401139f6/frame-01-at-14.95s.png",
+        "time": 14.95,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795942949095,
+        "contentHash": "4d7e5a9d858f8090fe48cc206056f707723a032b43c58d57975837cbc86b1c22",
+        "revision": null,
+        "inputFingerprint": "566ff5adad32bacb5397585fb1a11a3e8b43f4f4ad95485bdb641888a08c7df3",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "505251a9-9f59-4dca-a0db-7afeafb462e6-2",
+        "image": "/Users/abuaa/Projects/Eazy Access/video/short-note-29/.hyperframes/artifacts/snapshots/3756dc9e-6c68-407c-8887-b88b401139f6/frame-02-at-27.51s.png",
+        "time": 27.51,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795942949095,
+        "contentHash": "380fb0f115b39192587e4d31d456a27f99ab5f6659a24adc3256dd83218cbb14",
+        "revision": null,
+        "inputFingerprint": "566ff5adad32bacb5397585fb1a11a3e8b43f4f4ad95485bdb641888a08c7df3",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "505251a9-9f59-4dca-a0db-7afeafb462e6-3",
+        "image": "/Users/abuaa/Projects/Eazy Access/video/short-note-29/.hyperframes/artifacts/snapshots/3756dc9e-6c68-407c-8887-b88b401139f6/frame-03-at-30.26s.png",
+        "time": 30.26,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795942949095,
+        "contentHash": "d1741dcf9f95650c63e435160b04923e7cf43d9710b7585d20ffabfbc999de0b",
+        "revision": null,
+        "inputFingerprint": "566ff5adad32bacb5397585fb1a11a3e8b43f4f4ad95485bdb641888a08c7df3",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "renders": {
+    "latest": {
+      "id": "2b108079-699e-4b32-90e9-abbab6e027fe",
+      "completedAt": 1795943162842,
+      "output": "/Users/abuaa/Projects/Eazy Access/video/short-note-29/renders/short-note-29_2026-11-29_09-05-48.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

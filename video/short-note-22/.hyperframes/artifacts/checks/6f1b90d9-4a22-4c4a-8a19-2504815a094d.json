@@ -1,0 +1,283 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 5 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/abuaa/Projects/Eazy Access/video/short-note-22/compositions/lesson.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 5 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/abuaa/Projects/Eazy Access/video/short-note-22/compositions/quote.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      }
+    ],
+    "filesScanned": 3
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 4,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 2.563,
+        "selector": "#hook",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 285.88,
+          "top": 848,
+          "right": 794.11,
+          "bottom": 921,
+          "width": 508.23,
+          "height": 73
+        },
+        "containerSelector": "#q",
+        "text": "“Good design is as…",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "7.23"
+        },
+        "sourceFile": "compositions/quote.html",
+        "bbox": {
+          "x": 285.88,
+          "y": 848,
+          "width": 508.23,
+          "height": 73
+        },
+        "firstSeen": 2.563,
+        "lastSeen": 2.605,
+        "occurrences": 2,
+        "heldMs": 41.999999999999815,
+        "times": [
+          2.563,
+          2.605
+        ]
+      },
+      {
+        "selector": "#hook",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "7.23"
+        },
+        "sourceFile": "compositions/quote.html",
+        "bbox": {
+          "x": 285.88,
+          "y": 848,
+          "width": 508.23,
+          "height": 73
+        },
+        "time": 0.854,
+        "rect": {
+          "left": 285.88,
+          "top": 848,
+          "right": 794.11,
+          "bottom": 921,
+          "width": 508.23,
+          "height": 73
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "“Good design is as…",
+        "message": "<div> \"“Good design is as…\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 0.854,
+        "lastSeen": 2.563,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          0.854,
+          2.563
+        ]
+      },
+      {
+        "selector": "#q",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "7.23"
+        },
+        "sourceFile": "compositions/quote.html",
+        "bbox": {
+          "x": 246.89,
+          "y": 848,
+          "width": 586.22,
+          "height": 143.75
+        },
+        "time": 2.563,
+        "rect": {
+          "left": 246.89,
+          "top": 848,
+          "right": 833.11,
+          "bottom": 991.75,
+          "width": 586.22,
+          "height": 143.75
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "“Good design is as little design as possible.”",
+        "message": "<div> \"“Good design is as little design as possible.”\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.563,
+        "lastSeen": 5.981,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          2.563,
+          4.272,
+          5.981
+        ]
+      },
+      {
+        "selector": "#end",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "8.65"
+        },
+        "sourceFile": "compositions/lesson.html",
+        "bbox": {
+          "x": 256.83,
+          "y": 796,
+          "width": 566.34,
+          "height": 246.39
+        },
+        "time": 11.108,
+        "rect": {
+          "left": 256.83,
+          "top": 796,
+          "right": 823.17,
+          "bottom": 1042.39,
+          "width": 566.34,
+          "height": 246.39
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "The aim is a site where nothing gets between the",
+        "message": "<div> \"The aim is a site where nothing gets between the\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 11.108,
+        "lastSeen": 14.526,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          11.108,
+          12.817,
+          14.526
+        ]
+      }
+    ],
+    "duration": 15.38,
+    "samples": [
+      0.854,
+      2.563,
+      4.272,
+      5.981,
+      7.69,
+      9.399,
+      11.108,
+      12.817,
+      14.526
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 4,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      0.854,
+      4.272,
+      7.69,
+      11.108,
+      14.526
+    ],
+    "checked": 9,
+    "passed": 9
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "step": 0.12400000000000011,
+    "samples": 124
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

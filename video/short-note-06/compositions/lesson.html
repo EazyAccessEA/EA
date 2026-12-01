@@ -1,0 +1,41 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; background:#141416; font-family:"Outfit",sans-serif; color:#F3F3F1; overflow:hidden; }
+    #label { position:absolute; left:240px; width:600px; top:620px; text-align:center; font-size:30px; font-weight:600; color:#E8663A; letter-spacing:0.06em; }
+    .l { position:absolute; left:240px; width:600px; top:700px; text-align:center; font-size:56px; line-height:1.18; font-weight:600; letter-spacing:-0.02em; }
+    #house { position:absolute; left:360px; top:300px; width:360px; height:441px; } #house svg { width:360px; height:441px; }
+    #end { position:absolute; left:240px; width:600px; top:800px; text-align:center; font-size:64px; line-height:1.15; font-weight:600; letter-spacing:-0.02em; }
+    #end em { font-family:"EB Garamond",serif; font-style:italic; font-weight:400; color:#E8663A; }
+    #mark { position:absolute; left:400px; top:1018px; width:280px; }
+    #black { position:absolute; inset:0; background:#000; opacity:0; }
+  </style>
+  <div id="root" data-composition-id="lesson" data-width="1080" data-height="1920">
+    <div id="label" class="clip" data-start="0" data-duration="14.649999999999995">WHAT WE LEARN FROM THIS</div>
+    <div id="l0" class="l clip" data-start="0" data-duration="14.649999999999995">Things break where two parts meet: a form and the server,</div>
+    <div id="l1" class="l clip" data-start="0" data-duration="14.649999999999995">a price and the checkout.</div>
+    <div id="house" class="clip" data-start="0" data-duration="14.649999999999995"><svg viewBox="10 82 262 250" xmlns="http://www.w3.org/2000/svg">
+<path d="M90 262a60 60 0 1 0 120 0a60 60 0 1 0 -120 0" fill="none" stroke="#F3F3F1" stroke-width="1.1"/>
+<path d="M100 232Q150 214 200 232" fill="none" stroke="#3A3A3E" stroke-width="1.1" stroke-linecap="round"/>
+<path d="M20 104Q150 92 262 196" fill="none" stroke="#F3F3F1" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 4"/>
+<path d="M20 104Q142 176 204 254" fill="none" stroke="#E8663A" stroke-width="1.6" stroke-linecap="round"/>
+</svg>
+</div>
+    <div id="end" class="clip" data-start="0" data-duration="14.649999999999995">We put a check at each <em>join.</em></div>
+    <img id="mark" class="clip" src="assets/wordmark-white.svg" data-start="0" data-duration="14.649999999999995" alt="eazy/access" />
+    <div id="black" class="clip" data-start="0" data-duration="14.649999999999995"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const inn = (sel, t, d = 0.5) => tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: d, ease: 'none' }, t);
+    const out = (sel, t, d = 0.35) => tl.fromTo(sel, { opacity: 1 }, { opacity: 0, duration: d, ease: 'none', immediateRender: false }, t);
+    inn('#label', 0.3);
+    inn('#l0', 3.07);
+    out('#l0', 6.81);
+    inn('#l1', 7.18);
+    out(['#l1', '#label'], 8.5);
+    inn(['#house', '#end'], 8.95);
+    inn('#mark', 10.85, 0.6);
+    tl.fromTo('#black', { opacity: 0 }, { opacity: 1, duration: 0.4, ease: 'none' }, 14.25);
+    window.__timelines["lesson"] = tl;
+  </script>
+</template>

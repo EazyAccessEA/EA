@@ -1,0 +1,19 @@
+{
+ "note": "32",
+ "starts": [
+  0.15,
+  4.34,
+  11.91,
+  14.65,
+  17.75
+ ],
+ "voice_s": 22.008,
+ "total": 23.35,
+ "lines": [
+  [
+   "A clean look is the easy part.",
+   3.04
+  ]
+ ],
+ "end": "The work is in making a booking, a payment or a form simple to finish."
+}

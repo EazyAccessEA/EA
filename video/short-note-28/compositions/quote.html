@@ -1,0 +1,34 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; background:#F3F3F1; font-family:"Outfit",sans-serif; overflow:hidden; }
+    #fig { position:absolute; left:320px; top:200px; width:440px; height:539px; } #fig svg { width:440px; height:539px; }
+    #who { position:absolute; left:240px; width:600px; top:790px; text-align:center; font-size:30px; color:#5E5E62; }
+    #q { position:absolute; left:240px; width:600px; top:850px; text-align:center; font-size:58px; line-height:1.22; font-weight:600; color:#0B0B0C; letter-spacing:-0.015em; }
+    #hook { position:absolute; left:240px; width:600px; top:850px; text-align:center; font-size:58px; line-height:1.22; font-weight:600; color:#0B0B0C; letter-spacing:-0.015em; }
+    #frame { position:absolute; inset:0; background:#141416; opacity:0; }
+  </style>
+  <div id="root" data-composition-id="quote" data-width="1080" data-height="1920">
+    <div id="fig" class="clip" data-start="0" data-duration="10.87"><svg viewBox="20 70 248 304" xmlns="http://www.w3.org/2000/svg">
+<path class="d" pathLength="1" d="M28 350H260" fill="none" stroke="#B8B8BC" stroke-width="1.2" stroke-linecap="round"/>
+<rect class="d" pathLength="1" x="52" y="90" width="184" height="252" rx="6" fill="none" stroke="#5E5E62" stroke-width="1.4"/>
+<path class="d" pathLength="1" d="M72 120H216M72 140H200M72 176H180M72 196H212M72 216H160M72 252H196M72 272H208M72 292H150M72 312H190" fill="none" stroke="#B8B8BC" stroke-width="1.2" stroke-linecap="round"/>
+<path class="d" pathLength="1" d="M68 112H222M68 112V324M68 186H190" fill="none" stroke="#E8663A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</div>
+    <div id="who" class="clip" data-start="0" data-duration="10.87">Jakob Nielsen, 1997</div>
+    <div id="hook" class="clip" data-start="0" data-duration="10.87">“People rarely read Web…</div>
+    <div id="q" class="clip" data-start="0" data-duration="10.87">“People rarely read Web pages word by word; instead, they scan the page.”</div>
+    <div id="frame" class="clip" data-start="0" data-duration="10.87"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const d = [...document.querySelectorAll('#fig .d')];
+    const keep = Math.ceil(d.length * 0.6);   // the frame-0 picture; the rest draws in under the name
+    d.slice(keep).forEach((el, i, a) => tl.fromTo(el, { strokeDasharray: 1, strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.6, ease: 'power2.inOut' }, 0.2 + i * (1.4 / Math.max(a.length, 1))));
+    tl.fromTo('#who', { opacity: 0 }, { opacity: 1, duration: 0.6, ease: 'none' }, 0.2);
+    tl.fromTo('#hook', { opacity: 1 }, { opacity: 0, duration: 0.3, ease: 'none' }, 3.99);
+    tl.fromTo('#q', { opacity: 0 }, { opacity: 1, duration: 0.6, ease: 'none' }, 3.99);
+    tl.fromTo('#frame', { opacity: 0 }, { opacity: 1, duration: 1.2, ease: 'power1.inOut' }, 9.27);
+    window.__timelines["quote"] = tl;
+  </script>
+</template>

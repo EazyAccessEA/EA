@@ -1,0 +1,391 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 7 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/abuaa/Projects/Eazy Access/video/short-note-29/compositions/lesson.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 5 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/abuaa/Projects/Eazy Access/video/short-note-29/compositions/quote.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      }
+    ],
+    "filesScanned": 3
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 3,
+    "infoCount": 1,
+    "findings": [
+      {
+        "selector": "#hook",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "16.75"
+        },
+        "sourceFile": "compositions/quote.html",
+        "bbox": {
+          "x": 279.38,
+          "y": 849,
+          "width": 521.25,
+          "height": 108.67
+        },
+        "time": 1.695,
+        "rect": {
+          "left": 279.38,
+          "top": 849,
+          "right": 800.63,
+          "bottom": 957.67,
+          "width": 521.25,
+          "height": 108.67
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Toyota's production system goes…",
+        "message": "<div> \"Toyota's production system goes…\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1.695,
+        "lastSeen": 1.695,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          1.695
+        ]
+      },
+      {
+        "selector": "#q",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "16.75"
+        },
+        "sourceFile": "compositions/quote.html",
+        "bbox": {
+          "x": 258.89,
+          "y": 849,
+          "width": 562.22,
+          "height": 430.7
+        },
+        "time": 5.085,
+        "rect": {
+          "left": 258.89,
+          "top": 849,
+          "right": 821.11,
+          "bottom": 1279.7,
+          "width": 562.22,
+          "height": 430.7
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Toyota's production system goes back to Sakichi ",
+        "message": "<div> \"Toyota's production system goes back to Sakichi \" is outside the safe area: TikTok (right and bottom edges), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 5.085,
+        "lastSeen": 15.255,
+        "occurrences": 4,
+        "heldMs": 0,
+        "times": [
+          5.085,
+          8.475,
+          11.865,
+          15.255
+        ]
+      },
+      {
+        "selector": "#end",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "14.260000000000002"
+        },
+        "sourceFile": "compositions/lesson.html",
+        "bbox": {
+          "x": 247.27,
+          "y": 796,
+          "width": 585.45,
+          "height": 156.59
+        },
+        "time": 25.425,
+        "rect": {
+          "left": 247.27,
+          "top": 796,
+          "right": 832.72,
+          "bottom": 952.59,
+          "width": 585.45,
+          "height": 156.59
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Ours alerts us when a send fails.",
+        "message": "<div> \"Ours alerts us when a send fails.\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 25.425,
+        "lastSeen": 28.815,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          25.425,
+          28.815
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 2.216,
+        "selector": "#hook",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 279.38,
+          "top": 849,
+          "right": 800.63,
+          "bottom": 957.67,
+          "width": 521.25,
+          "height": 108.67
+        },
+        "containerSelector": "#q",
+        "text": "Toyota's production system goes…",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "16.75"
+        },
+        "sourceFile": "compositions/quote.html",
+        "bbox": {
+          "x": 279.38,
+          "y": 849,
+          "width": 521.25,
+          "height": 108.67
+        },
+        "firstSeen": 2.216,
+        "lastSeen": 2.216,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.216
+        ]
+      }
+    ],
+    "duration": 30.51,
+    "samples": [
+      1.695,
+      5.085,
+      8.475,
+      11.865,
+      15.255,
+      18.645,
+      22.035,
+      25.425,
+      28.815
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 4,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      1.695,
+      8.475,
+      15.255,
+      22.035,
+      28.815
+    ],
+    "checked": 10,
+    "passed": 10
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 12.70 s (2.74–15.44 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 2.74,
+        "seconds": 12.702,
+        "floorSeconds": 3,
+        "until": 15.442
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"If a contact form can't send,\" (6 words) is on screen 1.63 s (±0.01 s), under its 1.72 s floor: hold it about 0.5 s + 0.3 s a word (2.30 s here) before it leaves or changes; see references/motion.md.",
+        "text": "If a contact form can't send,",
+        "selector": "#l0",
+        "dataAttributes": {},
+        "sourceFile": "compositions/lesson.html",
+        "bbox": {
+          "x": 272.83,
+          "y": 697,
+          "width": 534.3300000000002,
+          "height": 137.08000000000004
+        },
+        "time": 19.574,
+        "words": 6,
+        "seconds": 1.627,
+        "floorSeconds": 1.725,
+        "measured": [
+          {
+            "time": 19.302,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 19.427,
+            "opacity": 0.2,
+            "heightPx": 137
+          },
+          {
+            "time": 19.551,
+            "opacity": 0.47,
+            "heightPx": 137
+          },
+          {
+            "time": 19.676,
+            "opacity": 0.73,
+            "heightPx": 137
+          },
+          {
+            "time": 19.8,
+            "opacity": 1,
+            "heightPx": 137
+          },
+          {
+            "time": 19.925,
+            "opacity": 1,
+            "heightPx": 137
+          },
+          {
+            "time": 20.049,
+            "opacity": 1,
+            "heightPx": 137
+          },
+          {
+            "time": 20.797,
+            "opacity": 1,
+            "heightPx": 137
+          },
+          {
+            "time": 20.921,
+            "opacity": 1,
+            "heightPx": 137
+          },
+          {
+            "time": 21.046,
+            "opacity": 0.88,
+            "heightPx": 137
+          },
+          {
+            "time": 21.17,
+            "opacity": 0.5,
+            "heightPx": 137
+          },
+          {
+            "time": 21.295,
+            "opacity": 0.21,
+            "heightPx": 137
+          },
+          {
+            "time": 21.419,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 21.544,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 245
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

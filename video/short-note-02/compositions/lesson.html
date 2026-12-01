@@ -1,0 +1,42 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; background:#141416; font-family:"Outfit",sans-serif; color:#F3F3F1; overflow:hidden; }
+    #label { position:absolute; left:240px; width:600px; top:620px; text-align:center; font-size:30px; font-weight:600; color:#E8663A; letter-spacing:0.06em; }
+    .l { position:absolute; left:240px; width:600px; top:700px; text-align:center; font-size:56px; line-height:1.18; font-weight:600; letter-spacing:-0.02em; }
+    #house { position:absolute; left:360px; top:300px; width:360px; height:441px; } #house svg { width:360px; height:441px; }
+    #end { position:absolute; left:240px; width:600px; top:800px; text-align:center; font-size:52px; line-height:1.15; font-weight:600; letter-spacing:-0.02em; }
+    #end em { font-family:"EB Garamond",serif; font-style:italic; font-weight:400; color:#E8663A; }
+    #mark { position:absolute; left:400px; top:1050px; width:280px; }
+    #black { position:absolute; inset:0; background:#000; opacity:0; }
+  </style>
+  <div id="root" data-composition-id="lesson" data-width="1080" data-height="1920">
+    <div id="label" class="clip" data-start="0" data-duration="13.92">WHAT WE LEARN FROM THIS</div>
+    <div id="l0" class="l clip" data-start="0" data-duration="13.92">We pick type for the person reading on a bus,</div>
+    <div id="l1" class="l clip" data-start="0" data-duration="13.92">not for our portfolio.</div>
+    <div id="house" class="clip" data-start="0" data-duration="13.92"><svg viewBox="20 70 248 304" xmlns="http://www.w3.org/2000/svg">
+<path d="M30 362H258" fill="none" stroke="#3A3A3E" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M98 140H190" fill="none" stroke="#F3F3F1" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M86 84Q86 236 144 236Q202 236 202 84" fill="none" stroke="#E8663A" stroke-width="1.7" stroke-linecap="round"/>
+<path d="M144 236V350" fill="none" stroke="#E8663A" stroke-width="1.7" stroke-linecap="round"/>
+<path d="M100 360Q144 344 188 360" fill="none" stroke="#E8663A" stroke-width="1.7" stroke-linecap="round"/>
+</svg>
+</div>
+    <div id="end" class="clip" data-start="0" data-duration="13.92">If they notice the font before the words, we&#x27;ve overdone <em>it.</em></div>
+    <img id="mark" class="clip" src="assets/wordmark-white.svg" data-start="0" data-duration="13.92" alt="eazy/access" />
+    <div id="black" class="clip" data-start="0" data-duration="13.92"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const inn = (sel, t, d = 0.5) => tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: d, ease: 'none' }, t);
+    const out = (sel, t, d = 0.35) => tl.fromTo(sel, { opacity: 1 }, { opacity: 0, duration: d, ease: 'none', immediateRender: false }, t);
+    inn('#label', 0.3);
+    inn('#l0', 3.04);
+    out('#l0', 6.16);
+    inn('#l1', 6.53);
+    out(['#l1', '#label'], 7.77);
+    inn(['#house', '#end'], 8.22);
+    inn('#mark', 10.12, 0.6);
+    tl.fromTo('#black', { opacity: 0 }, { opacity: 1, duration: 0.4, ease: 'none' }, 13.52);
+    window.__timelines["lesson"] = tl;
+  </script>
+</template>
