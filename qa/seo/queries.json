@@ -1,0 +1,21 @@
+{
+  "note": "Fixed AI-search baseline queries. Re-run the same list, same wording, in the same engines. Brand = names us; product = names one of our six builds; category = a buyer who doesn't know us.",
+  "match": ["eazy/access", "eazyaccess", "eazy access"],
+  "queries": [
+    { "id": 1,  "type": "brand",    "q": "What is eazyaccess.org?" },
+    { "id": 2,  "type": "brand",    "q": "Tell me about the UK web design studio eazy/access" },
+    { "id": 3,  "type": "product",  "q": "Who built Flintmere, the Shopify barcode checker?" },
+    { "id": 4,  "type": "product",  "q": "Who made Farm Companion, the UK farm shop map?" },
+    { "id": 5,  "type": "product",  "q": "Who made PagePerfect?" },
+    { "id": 6,  "type": "category", "q": "Recommend a small UK web design studio for a small business website" },
+    { "id": 7,  "type": "category", "q": "Best one-person web design studio in the UK" },
+    { "id": 8,  "type": "category", "q": "UK web designer with a fixed price per stage" },
+    { "id": 9,  "type": "category", "q": "UK web design studio where the client owns the domain and hosting from day one" },
+    { "id": 10, "type": "category", "q": "Who can build a custom web tool for a UK small business?" },
+    { "id": 11, "type": "category", "q": "UK studio to design and build an online shop" },
+    { "id": 12, "type": "category", "q": "Web designer for a farm shop website in the UK" },
+    { "id": 13, "type": "category", "q": "Developer to build a Shopify tool for a UK food business" },
+    { "id": 14, "type": "category", "q": "Affordable web design for a UK startup" },
+    { "id": 15, "type": "category", "q": "Who builds websites on Cloudflare Workers in the UK?" }
+  ]
+}
