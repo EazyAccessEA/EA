@@ -42,6 +42,22 @@ Set up on 20 Nov 2026, owned by the Abigail Archer profile: https://www.facebook
 - Linked on 20 Nov 2026: Instagram @eazyaccessuk (messages share the Page inbox) and WhatsApp 07349 897644.
 - Not done: the eazyaccessuk username, phone/email/address (not approved).
 
+### Access and security (1 Dec 2026)
+
+Instagram @eazyaccessuk was disabled on 29 Nov 2026 under Meta's account-integrity rules (emails of 26 and 29 Nov). The Abigail Archer profile was made for the business, so it doesn't meet Facebook's everyday-name rule (Terms 3.1). Threat model: `facebook-threat-model.md`.
+
+Business portfolio "Eazy Access" (ID 1998946494105971) owns the Page and the WhatsApp account. Changes made on 1 Dec, in this order:
+1. The owner's own profile, Kevin Morris, got two-factor login (text message plus an authenticator app), with recovery codes saved offline.
+2. Kevin Morris was invited with full access to the portfolio, the Page and the WhatsApp account, and accepted.
+3. The "Eazy Access" portfolio user was removed. It was the disabled Instagram login. Kevin couldn't remove it because Meta blocks newly added admins from removing people, so the Abigail Archer login did it.
+4. Security Centre now requires two-factor login for everyone.
+
+Still to do:
+- Add a second real person with full access, on their own profile, and have them edit the Page from their own device (the recovery drill).
+- Remove Abigail Archer from the portfolio once Kevin Morris can manage people.
+- Decide what happens to the Abigail Archer profile and the other Pages it runs (Eazy Access, Call and Consequence, Deeper.tools).
+- Don't open a replacement Instagram account, and don't buy Meta Verified, until only real people are in charge.
+
 ## LinkedIn
 
 Company page, URL `linkedin.com/company/eazyaccessuk`. Created by the owner on 20 Nov 2026 (company ID 147011103), after LinkedIn first refused this session with its 7-day page creation limit. Description (the About text below) and location (London, GB, no street address, primary) added 20 Nov 2026. Approved settings: name eazy/access, industry Design Services, 0–1 employees, Privately held, website `https://eazyaccess.org/contact?utm_source=linkedin&utm_medium=social&utm_campaign=profile`, orange slash logo, the tagline below. The owner's own headline stays as it is (owner's decision). It is in `SOCIAL` in `build.mjs` (footer and sameAs). Tagline (120 max):
