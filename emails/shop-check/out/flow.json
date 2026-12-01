@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "1-shop-check",
+    "day": 0,
+    "subject": "Your shop check",
+    "preheader": "Five things to check on your phone. It takes about ten minutes."
+  },
+  {
+    "slug": "2-the-button",
+    "day": 3,
+    "subject": "The button four screens down",
+    "preheader": "Why Add to basket ends up so far from the top, and how to bring it back."
+  },
+  {
+    "slug": "3-the-guide",
+    "day": 7,
+    "subject": "If your web designer has gone quiet",
+    "preheader": "How to get your domain and hosting back in your own hands."
+  },
+  {
+    "slug": "4-the-audit",
+    "day": 10,
+    "subject": "Want us to check your shop?",
+    "preheader": "It's free, and you get it in writing with screenshots."
+  }
+]
