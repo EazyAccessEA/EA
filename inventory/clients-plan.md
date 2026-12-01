@@ -27,7 +27,7 @@ Skeptic's warnings, which the plan accounts for:
 
 1. **First email:** one finding from their own shop, plus a free audit if they reply "yes".
 2. **Priced next step (approved by Abu Aaliyah, 28 Nov 2026, with the 10% partner fee):**
-   - Shopify leads: fix the top three issues for a fixed £450 (7.5 hours at £60), done in 5 working days, with nothing extra unless agreed in writing.
+   - Shopify leads: fix up to three issues named in the audit for a fixed £600 (raised from £450 on 1 Dec 2026: the costing in inventory/strategy showed setup work and overruns made £450 too low), done within 5 working days of access, with nothing extra unless agreed in writing. Apps, theme rebuilds and checkout are quoted separately. Leads already offered £450 keep that price.
    - WooCommerce leads: a fixed-price migration plan of £240 (4 hours), taken off the build if they go ahead. The build is quoted by stage, with a benchmark of £800–£2,500.
 3. **At handover:** a care plan (£49 / £99 / £149 a month). It's never in the first email.
 
