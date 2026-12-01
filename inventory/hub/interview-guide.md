@@ -4,7 +4,7 @@ Purpose: find out what actually stands between young people in the community and
 
 Method: Mom Test rules. Ask about what people did in the past, not what they'd do in future, and never pitch the hub during the interview. Twenty to thirty minutes each, one to one.
 
-Targets: 15 or more young people and parents (at least 10 young people aged 16–24, most of them 18–24), plus 5 to 10 employers. **At least a third of the young people come from outside masjid networks:** through the DWP Youth Hub, a college, or a youth project. That shows whether the gaps hold up beyond the founder's own circle.
+Targets: 15 or more young people and parents (at least 10 school leavers aged 16 to 18, and parents of others), plus 5 to 10 employers. **At least a third of the young people come from outside masjid networks:** through a school, a college or a youth project. That shows whether the gaps hold up beyond the founder's own circle.
 
 ## Safeguarding and consent (gate D)
 
@@ -19,7 +19,7 @@ Targets: 15 or more young people and parents (at least 10 young people aged 16�
 
 **Consent script:** "I'm trying to understand what makes it hard or easy for young people round here to get into work or training. There's nothing to sign up to and nothing to sell. [Your name] is collecting this for a planned youth project. Your answers are used only to plan it. I'll take notes without your name, and they'll be deleted by 30 June 2027. If you change your mind later, tell [contact] and we'll remove them. You can skip any question or stop at any time. Is that okay?" Before question 5: "The next question is about how you practise your faith. It's fine to skip it. Okay to ask?"
 
-## Leavers (16–24)
+## School leavers (16–18)
 
 1. What have you done since you left school? Take me through it.
 2. The last time you looked for a job, course or apprenticeship, what did you actually do? Where did you look?

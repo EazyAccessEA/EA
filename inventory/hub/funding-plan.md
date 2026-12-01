@@ -1,4 +1,4 @@
-# Funding plan: youth hub (draft 2, 1 Dec 2026)
+# Funding plan: youth hub (draft 3, 1 Dec 2026: target 16–18)
 
 **Status:** draft, revised after the Skeptic and Guardian reviews.
 
@@ -22,7 +22,7 @@ Sources: `research/02-legal-vehicle.md` (law), `research/03-funders.md` (funders
 
 **Objects:** advancement of education and the relief of unemployment, based on the Charity Commission's model objects (RR3). Don't include advancement of religion. ⚖
 
-**Who it's for:** open to all young people aged 16–24 in six east Birmingham wards, built around the community (`hub-plan.md` section 1). The Equality Act charities exception doesn't cover vocational training (s.193(9)(d), confirmed on legislation.gov.uk).
+**Who it's for:** open to all school leavers aged 16 to 18 in six east Birmingham wards, built around the community (owner's ruling, 1 Dec 2026) (`hub-plan.md` section 1). The Equality Act charities exception doesn't cover vocational training (s.193(9)(d), confirmed on legislation.gov.uk).
 
 **Paying you or your company.** EAZY ACCESS LTD is a connected person (s.188(1)(e)). It can be paid for services under Charities Act 2011 s.185, or under a power in the constitution if there is one (s.185(3A)). s.185 requires:
 - a written agreement;
@@ -39,7 +39,7 @@ You stay out of the decision (s.186). Being employed by the hub needs a power in
 | # | Funder | Amount | Why it fits | Watch out for |
 |---|---|---|---|---|
 | 1 | **Heart of England Community Foundation**: Birmingham Communities Fund, Harry Payne (core costs), NNS Digital | up to £3,000 / £2,000 / £2,000 | Accepts a new organisation with a cashflow forecast. Has funded Birmingham Muslim-led groups and young people out of work or training. | Excludes groups "seeking to influence people's religious choices". Places of worship only "if wider community benefit is demonstrated". |
-| 2 | **William A Cadbury Charitable Trust** | £250–£2,000 monthly; larger grants at the May 2027 meeting | Pays core costs. Allows schemes based at a place of worship. | Its stated interest is helping people "re-enter the jobs market". That fits 18–24 claimants better than school leavers, so pitch it that way. |
+| 2 | **William A Cadbury Charitable Trust** | £250–£2,000 monthly; larger grants at the May 2027 meeting | Pays core costs. Allows schemes based at a place of worship. | Its stated interest is helping people "re-enter the jobs market", which fits school leavers poorly. Ask on the pre-application call whether a 16–18 project qualifies before applying. |
 | 3 | **National Lottery Awards for All England** | £300–£20,000, for up to 2 years | No minimum accounts. Pays staff, training and running costs. The anchor grant. | **You write it yourself, from scratch.** They "do not accept applications written for you by private businesses, bid writers or consultants." This plan is background for you, not text to paste. No religious content. A decision takes about 16 weeks. |
 | 4 | **National Zakat Foundation**, Empowerment Programme | partner route | The only route that can serve Muslim-only beneficiaries | Every learner has to be zakat-eligible, and the checks on the organisation are heavy. Run it as a separate strand, if at all. |
 
@@ -47,8 +47,8 @@ You stay out of the decision (s.186). Being employed by the hub needs a power in
 - Edward Cadbury Charitable Trust (£5,000–£20,000; asks for the latest annual report and accounts)
 - Reaching Communities (from £20,001)
 - Garfield Weston
-- KFC Youth Foundation
-- Children in Need (16–17s)
+- KFC Youth Foundation (ages 11 to 25; needs 12 months of existence and accounts)
+- **BBC Children in Need: the main year-2 target.** £1,000 to £40,000 a year for up to 3 years, for organisations working with ages 18 and under, so it fits the 16–18 target exactly. It needs signed accounts showing solvency (micro accounts aren't accepted) and a pre-application advice session. It won't fund staff whose role requires a particular faith.
 - Paul Hamlyn Youth Fund
 - Birmingham Youth Trailblazer contracts
 
