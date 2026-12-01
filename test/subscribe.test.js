@@ -4,9 +4,9 @@ import { readFileSync } from "node:fs";
 import { handleSubscribe, KLAVIYO_URL, KLAVIYO_REVISION } from "../src/subscribe.js";
 
 // Fake network: Turnstile answers `ok`; Klaviyo records each request and answers `status`.
-function setup({ ok = true, status = 202, limitOk = true, key = "pk_test", list = "LIST1", alertUrl } = {}) {
+function setup({ ok = true, status = 202, limitOk = true, recipientOk = true, key = "pk_test", list = "LIST1", alertUrl } = {}) {
   const calls = [];
-  const e = { TURNSTILE_SECRET: "s", KLAVIYO_API_KEY: key, KLAVIYO_LIST_ID: list, ALERT_URL: alertUrl, CONTACT_RL: { limit: async () => ({ success: limitOk }) } };
+  const e = { TURNSTILE_SECRET: "s", KLAVIYO_API_KEY: key, KLAVIYO_LIST_ID: list, ALERT_URL: alertUrl, CONTACT_RL: { limit: async () => ({ success: limitOk }) }, AUTOREPLY_RL: { limit: async () => ({ success: recipientOk }) } };
   const net = async (url, init) => {
     calls.push({ url, init });
     if (url === KLAVIYO_URL) return new Response(null, { status });
@@ -60,6 +60,12 @@ test("gate C: Klaviyo error or missing key -> 502, never a fake 200", async () =
 
 test("gate D: over the rate limit -> 429, Klaviyo never called", async () => {
   const s = setup({ limitOk: false });
+  assert.equal((await handleSubscribe(post(), s.e, s.net)).status, 429);
+  assert.equal(s.klaviyo().length, 0);
+});
+
+test("gate D: one address over its per-recipient limit -> 429, Klaviyo never called (no confirmation-email flooding)", async () => {
+  const s = setup({ recipientOk: false });
   assert.equal((await handleSubscribe(post(), s.e, s.net)).status, 429);
   assert.equal(s.klaviyo().length, 0);
 });
