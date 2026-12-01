@@ -41,3 +41,4 @@ Each task hands over its file and its sources. T8 checks gates A, B, D, F and G 
 
 - 1 Dec 2026, Skeptic: 12 findings; all applied (18–24 first, fit-not-outcomes case, pilot of 30 with targets, gates that can fail, full-cost budget £28,602, 9-month timeline, Edward Cadbury moved to year 2, corrected figures).
 - 1 Dec 2026, Guardian: s.193(9)(d), s.158, CPA 2026 s.139 and ss.185–188 confirmed on legislation.gov.uk; s.185(3A) wording fixed; single-sex circles flagged ⚖; Art 9 condition, DPIA, interview consent and retention, WhatsApp rules and safeguarding additions applied.
+- 1 Dec 2026, owner's ruling: target is school leavers aged 16 to 18. This overrides the Skeptic's 18–24 recommendation. hub-plan.md now leads with the 16–18 evidence (not-known rate, few apprenticeships or jobs, the gap at 18) and states the counter-evidence. Children in Need becomes the main year-2 funder.
