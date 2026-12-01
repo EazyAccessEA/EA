@@ -1,6 +1,6 @@
 # Shop check welcome series (draft, 1 Dec 2026)
 
-Trigger: profile added to the "Shop check" list (after double opt-in confirms). Four emails. Every figure comes from our own 18 audits (`inventory/shopify/leads/audits/`, Nov 2026). No shop is named. No Klaviyo framing. Each email needs our house layout (Paper first) and Klaviyo's unsubscribe link in the footer.
+Trigger: profile added to the "Shop check" list (after double opt-in confirms). Four emails. Every figure comes from our own 18 audits (`inventory/shopify/leads/audits/`, Nov 2026). No shop is named. No Klaviyo framing. Each email needs our house layout (designed in Paper, page "Emails — shop check welcome series": photo + frosted glass block + cut-out in front) and Klaviyo's unsubscribe link in the footer.
 
 Counts behind the copy (18 audits): Add to basket below the first phone screen 11; slow main image (lab LCP over 2.5 s) 15; cookie box or pop-up covering the page on arrival 5; colour contrast failures 7.
 
@@ -9,11 +9,12 @@ Counts behind the copy (18 audits): Add to basket below the first phone screen 1
 ## 1. Now: the shop check
 
 **Subject:** Your shop check
-**Preview:** Five things to look at on your phone. About ten minutes.
+**Preview:** Five things to check on your phone. It takes about ten minutes.
+**Image block (after the opening):** See your shop like a *customer.* / Five things to check on your phone. It takes about ten minutes.
 
 Hi,
 
-Here's the shop check you asked for. Do it on your own phone, on mobile data, the way most of your customers will see your shop.
+Here's the shop check you asked for. Do it on your own phone, on mobile data, the way a customer would.
 
 **1. Find Add to basket.** Open a product page and don't scroll. Can you see the button? In 11 of the 18 shops we audited, you couldn't. In the worst one it was four screens down.
 
@@ -27,7 +28,7 @@ Here's the shop check you asked for. Do it on your own phone, on mobile data, th
 
 Write down what you find. If you'd like a second pair of eyes, reply to this email and tell me which one surprised you.
 
-[Name]
+Abdur-Rahman
 eazy/access
 
 ---
@@ -36,10 +37,11 @@ eazy/access
 
 **Subject:** The button four screens down
 **Preview:** Why Add to basket ends up so far from the top, and how to bring it back.
+**Image block (after the opening):** Bring the button back *up.* / Price, options and the button, straight under the first photo.
 
 Hi,
 
-The problem we find most is Add to basket sitting too far down a phone screen. Usually the page was laid out on a desktop, where the button sits beside the photos. On a phone everything stacks, and the photos, swatches, description and reviews pile up above it.
+The problem we find most is Add to basket sitting too far down a phone screen. It happens when a page is laid out for a desktop, where the button sits beside the photos. On a phone everything stacks, and the photos, swatches, description and reviews pile up above it.
 
 Three things usually bring it back up:
 
@@ -49,7 +51,7 @@ Three things usually bring it back up:
 
 Check one product page tonight and see where your button lands.
 
-[Name]
+Abdur-Rahman
 
 ---
 
@@ -57,23 +59,23 @@ Check one product page tonight and see where your button lands.
 
 **Subject:** If your web designer has gone quiet
 **Preview:** How to get your domain and hosting back in your own hands.
+**Image block (after the opening):** Your site, your *keys.* / Get your domain and hosting back in your own hands. / Button: Read the guide (the only link in this email)
 
 Hi,
 
-A lot of shop owners tell us the same thing: the person who built the site stopped answering, and now nobody knows the logins.
+If the person who built your site has stopped answering, and nobody else knows the logins, this one is for you.
 
 We wrote a short guide on what to do about it. It starts with one last email and a deadline, then shows you how to find out who holds your domain and your hosting, and what to do if it's a .uk name.
 
-[Read the guide: https://eazyaccess.org/guides/web-designer-stopped-replying]
-
-[Name]
+Abdur-Rahman
 
 ---
 
 ## 4. Day 10: the one ask
 
 **Subject:** Want us to check your shop?
-**Preview:** Free, written up, with screenshots.
+**Preview:** It's free, and you get it in writing with screenshots.
+**Image block (after the opening):** Let us check your *shop.* / It's free, and you get it in writing with screenshots. / Button: Get my free audit (the only link in this email)
 
 Hi,
 
@@ -83,6 +85,4 @@ We open your shop on a phone, measure it, and send you a written list of what we
 
 All we need is your shop's web address.
 
-[Get my free audit: https://eazyaccess.org/services/shop-audit#form]
-
-[Name]
+Abdur-Rahman
