@@ -1,0 +1,87 @@
+<!--{"title":"The Free Shop Audit","nav":"shops","description":"We check your shop on a phone and send you the problems we find, ranked by our estimate of what each is costing you. Free, with no obligation.","turnstile":true,"cta":{"label":"Get my free audit","href":"#form"}}-->
+<article class="service">
+  <header class="page-head">
+    <div class="page-head-text">
+      <p class="crumb"><a href="/how-we-work">How we work</a> / The Free Shop Audit</p>
+      <h1>What's costing you <em>orders</em></h1>
+      <p class="lede">We check your shop on a phone and send you the problems we find, ranked by our estimate of what each is costing you. Free, with no obligation.</p>
+    </div>
+    <dl class="facts">
+      <div><dt>Price</dt><dd><span class="price">Free</span>No obligation.</dd></div>
+      <div><dt>You get</dt><dd>A written list of what we found, with screenshots and a fixed price beside each fix</dd></div>
+      <div><dt>You do</dt><dd>Send us your shop's address. That's it.</dd></div>
+    </dl>
+  </header>
+
+  <section class="story why" aria-labelledby="why-title">
+    <div class="story-head">
+      <h2 id="why-title">How we <em>check</em></h2>
+      <p class="why-sub">We shop the way your customers do: on a phone, page by page, measuring as we go.</p>
+      <p class="why-cost">We've audited 18 shops this way so far.</p>
+    </div>
+    <div class="compare">
+      <div class="compare-now">
+        <h3>What we look at</h3>
+        <ul>
+          <li>Where Add to basket sits on a phone</li>
+          <li>What covers the page when it opens</li>
+          <li>Speed, page weight, contrast and tap sizes</li>
+        </ul>
+      </div>
+      <div class="compare-new">
+        <h3>What you get back</h3>
+        <ul>
+          <li>Each problem ranked by the sales we think it's costing</li>
+          <li>A screenshot of each one</li>
+          <li>A fixed price beside each fix</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="story">
+    <div class="story-head"><h2>Everything in the audit</h2></div>
+    <div class="story-body">
+      <p class="big">Three runs of Google's Lighthouse on your home and product pages, an accessibility check, and a look at your checkout on a phone.</p>
+      <p>Then a short written report. If you want the fixes, the <a href="/services/shop-fix">5-Day Shop Fix</a> is £600. If not, the report is yours to keep.</p>
+    </div>
+  </section>
+
+  <section class="story calls">
+    <div class="story-head"><h2>Our <em>promise</em></h2></div>
+    <div class="story-body">
+      <div class="call"><h3>No obligation</h3><p>The audit is free whether or not you buy anything after it.</p></div>
+      <div class="call"><h3>No login needed</h3><p>We look from the outside, the way your customers do. We don't touch your shop.</p></div>
+      <p class="note">Some things only show inside your admin, like payments failing behind the scenes. We'll say where we can't tell from outside.</p>
+    </div>
+  </section>
+</article>
+
+<section class="band" id="form" aria-labelledby="band-title">
+  <div class="band-inner band-with-form">
+    <div><h2 id="band-title">Start <em>free.</em></h2><p>Send us your shop's address and we'll do the rest.</p></div>
+    <form class="band-form js-form" action="/api/contact" method="post" novalidate data-flag="audit" data-sent="Got it. We'll look at your shop on a phone and email you the audit." data-confirmed=" We've emailed you a copy of your request.">
+      <input type="hidden" name="kind" value="audit">
+      <div class="field"><label for="a-shop">Your shop's web address</label><input id="a-shop" name="shop" type="text" inputmode="url" autocomplete="url" placeholder="yourshop.co.uk" required maxlength="253" autocapitalize="off" spellcheck="false"><p class="err" id="e-audit-shop" hidden></p></div>
+      <div class="field"><label for="a-email">Your email</label><input id="a-email" name="email" type="email" autocomplete="email" placeholder="you@yourshop.co.uk" required maxlength="254"><p class="err" id="e-audit-email" hidden></p></div>
+      <div class="cf-turnstile" data-sitekey="0x4AAAAAAGEOOxC8t7rgjb-v" data-theme="light"></div>
+      <button class="send" type="submit"><span class="roll">Get my free audit</span><span class="dot" aria-hidden="true"><svg viewBox="0 0 10 20" width="9" height="18"><path d="M8.5 1.5L1.5 18.5"/></svg></span></button>
+      <p class="small">We only use these details to do your audit. <a href="/privacy">Privacy notice</a></p>
+      <p class="form-status" role="status" aria-live="polite"></p>
+      <noscript><p class="form-status bad">The form's spam check needs JavaScript. You can email <a href="mailto:info@eazyaccess.org">info@eazyaccess.org</a> with your shop's address instead.</p></noscript>
+    </form>
+  </div>
+</section>
+
+<section class="signup" aria-labelledby="signup-title">
+  <div class="signup-inner">
+    <div><h2 id="signup-title">Not ready <em>yet?</em></h2><p>Get our shop check by email: the problems we see most often in UK shops, and how to spot them in yours. Then the odd guide and offer. Unsubscribe any time.</p></div>
+    <form class="signup-form js-form" action="/api/subscribe" method="post" novalidate data-flag="signup" data-sent="Done. Look out for the shop check in your inbox.">
+      <div class="field"><label for="s-email">Your email</label><input id="s-email" name="email" type="email" autocomplete="email" placeholder="you@yourshop.co.uk" required maxlength="254"><p class="err" id="e-signup-email" hidden></p></div>
+      <div class="cf-turnstile" data-sitekey="0x4AAAAAAGEOOxC8t7rgjb-v" data-theme="dark"></div>
+      <button class="send" type="submit"><span class="roll">Send me the shop check</span><span class="dot" aria-hidden="true"><svg viewBox="0 0 10 20" width="9" height="18"><path d="M8.5 1.5L1.5 18.5"/></svg></span></button>
+      <p class="small">We use Klaviyo to send these emails. See our <a href="/privacy">privacy notice</a> for how we keep your address.</p>
+      <p class="form-status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>

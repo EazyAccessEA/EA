@@ -293,13 +293,13 @@ if (stack) {
   mark();
 }
 
-// Contact form: with JS it stays on the page. Without JS the spam check cannot run, so a noscript note offers the email address.
-const form = $(".form-card");
-if (form) {
+// Forms (contact, free audit, shop-check sign-up): with JS they stay on the page. Without JS the spam check
+// cannot run, so a noscript note offers the email address. Each form names its no-JS flag and its messages.
+function wireForm(form, { flag, fields, errId, sentMsg, confirmedMsg = "" }) {
   const statusEl = $(".form-status", form), sendBtn = $(".send", form);
   const showErrors = (errors = {}) => {
-    for (const name of ["name", "email", "message"]) {
-      const input = form.elements[name], err = document.getElementById(`e-${name}`);
+    for (const name of fields) {
+      const input = form.elements[name], err = document.getElementById(errId(name));
       if (errors[name]) { err.textContent = errors[name]; err.hidden = false; input.setAttribute("aria-invalid", "true"); input.setAttribute("aria-describedby", err.id); }
       else { err.hidden = true; input.removeAttribute("aria-invalid"); }
     }
@@ -324,7 +324,7 @@ if (form) {
         form.reset();
         statusEl.classList.add("ok");
         // Only claim the confirmation email when the server says it went (gate C)
-        statusEl.textContent = "Sent. The person who'd build your site will reply." + (data.confirmed ? " We've also emailed you to confirm it arrived." : "");
+        statusEl.textContent = sentMsg + (data.confirmed ? confirmedMsg : "");
         reveal(statusEl);
       } else {
         showErrors(data.errors);
@@ -332,17 +332,20 @@ if (form) {
         statusEl.textContent = data.errors?.form || "Please check the highlighted fields.";
         reveal($("[aria-invalid=true]", form) || statusEl);
       }
-      window.turnstile?.reset();
+      const widget = $(".cf-turnstile", form);
+      if (widget) window.turnstile?.reset(widget); // a page can hold two forms, each with its own spam check
     } catch {
       statusEl.classList.add("bad");
       statusEl.textContent = `It didn't send. Please email ${MAIL} directly.`;
       reveal(statusEl);
     } finally { sending = false; sendBtn.removeAttribute("aria-disabled"); }
   });
-  const flag = new URLSearchParams(location.search).get("contact");
-  const msg = { sent: ["ok", "Sent. The person who'd build your site will reply."], invalid: ["bad", "Please check the form and try again."], slow: ["bad", "Too many messages. Please wait a minute or email us."], failed: ["bad", `It didn't send. Please email ${MAIL} directly.`] }[flag];
+  const msg = { sent: ["ok", sentMsg], invalid: ["bad", "Please check the form and try again."], slow: ["bad", "Too many tries. Please wait a minute or email us."], failed: ["bad", `It didn't send. Please email ${MAIL} directly.`] }[new URLSearchParams(location.search).get(flag)];
   if (msg) { statusEl.classList.add(msg[0]); statusEl.textContent = msg[1]; reveal(statusEl); }
 }
+const contactForm = $(".form-card");
+if (contactForm) wireForm(contactForm, { flag: "contact", fields: ["name", "email", "message"], errId: (n) => `e-${n}`, sentMsg: "Sent. The person who'd build your site will reply.", confirmedMsg: " We've also emailed you to confirm it arrived." });
+$$(".js-form").forEach((f) => wireForm(f, { flag: f.dataset.flag, fields: [...f.querySelectorAll("input[name]:not([type=hidden])")].map((i) => i.name), errId: (n) => `e-${f.dataset.flag}-${n}`, sentMsg: f.dataset.sent, confirmedMsg: f.dataset.confirmed || "" }));
 
 // Footer wordmark, after 21st.dev "Text Hover Effect" by Aceternity (MIT): a soft disc (the mask's radial gradient)
 // fills the outline. Desktop: it eases after the pointer. Touch: it runs once up the slash, in viewBox units.
