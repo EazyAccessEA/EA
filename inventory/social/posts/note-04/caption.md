@@ -11,7 +11,7 @@ Massimo Vignelli, The Vignelli Canon (2010)
 
 Someone who lands on one page from a search should understand it without the home page to explain it. That's why every project here has its own page.
 
-A new note every working day. Building a site? eazyaccess.org
+A new note every day. Building a site? eazyaccess.org
 
 #webdesign #ux #smallbusinessuk
 

@@ -11,7 +11,7 @@ Don Norman, The Design of Everyday Things (2013)
 
 If a page needs a line telling people where to click, we change the page, not the line. It's the same rule for a form, a basket or a menu on a small phone.
 
-A new note every working day. Building a site? eazyaccess.org
+A new note every day. Building a site? eazyaccess.org
 
 #webdesign #ux #smallbusinessuk
 

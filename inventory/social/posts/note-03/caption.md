@@ -11,7 +11,7 @@ Alphonse Chapanis, as told in Stanley Roscoe, The Adolescence of Engineering Psy
 
 When people keep making the same mistake on a site, the site is wrong. We look for the two buttons that look alike.
 
-A new note every working day. Building a site? eazyaccess.org
+A new note every day. Building a site? eazyaccess.org
 
 #webdesign #ux #smallbusinessuk
 

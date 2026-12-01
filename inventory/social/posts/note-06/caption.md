@@ -11,7 +11,7 @@ Mars Climate Orbiter Mishap Investigation Board, Phase I report (1999)
 
 Things break where two parts meet: a form and the server, a price and the checkout. We put a check at each join.
 
-A new note every working day. Building a site? eazyaccess.org
+A new note every day. Building a site? eazyaccess.org
 
 #webdesign #ux #smallbusinessuk
 
