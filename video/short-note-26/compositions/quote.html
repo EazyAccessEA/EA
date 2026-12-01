@@ -1,0 +1,37 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; background:#F3F3F1; font-family:"Outfit",sans-serif; overflow:hidden; }
+    #fig { position:absolute; left:320px; top:200px; width:440px; height:539px; } #fig svg { width:440px; height:539px; }
+    #who { position:absolute; left:240px; width:600px; top:790px; text-align:center; font-size:30px; color:#5E5E62; }
+    #q { position:absolute; left:240px; width:600px; top:850px; text-align:center; font-size:58px; line-height:1.22; font-weight:600; color:#0B0B0C; letter-spacing:-0.015em; }
+    #hook { position:absolute; left:240px; width:600px; top:850px; text-align:center; font-size:58px; line-height:1.22; font-weight:600; color:#0B0B0C; letter-spacing:-0.015em; }
+    #frame { position:absolute; inset:0; background:#141416; opacity:0; }
+  </style>
+  <div id="root" data-composition-id="quote" data-width="1080" data-height="1920">
+    <div id="fig" class="clip" data-start="0" data-duration="9.2"><svg viewBox="20 70 248 304" xmlns="http://www.w3.org/2000/svg">
+<path class="d" pathLength="1" d="M28 350H260" fill="none" stroke="#B8B8BC" stroke-width="1.2" stroke-linecap="round"/>
+<rect class="d" pathLength="1" x="56" y="90" width="176" height="252" rx="6" fill="none" stroke="#5E5E62" stroke-width="1.4"/>
+<path class="d" pathLength="1" d="M76 116H140" fill="none" stroke="#B8B8BC" stroke-width="1.2" stroke-linecap="round"/>
+<rect class="d" pathLength="1" x="76" y="144" width="136" height="28" rx="4" fill="none" stroke="#5E5E62" stroke-width="1.4"/>
+<rect class="d" pathLength="1" x="76" y="184" width="136" height="28" rx="4" fill="none" stroke="#5E5E62" stroke-width="1.4"/>
+<rect class="d" pathLength="1" x="76" y="224" width="136" height="52" rx="4" fill="none" stroke="#5E5E62" stroke-width="1.4"/>
+<rect class="d" pathLength="1" x="76" y="292" width="136" height="30" rx="15" fill="#E8663A" stroke="#E8663A" stroke-width="1.8"/>
+</svg>
+</div>
+    <div id="who" class="clip" data-start="0" data-duration="9.2">Louis Sullivan, 1896</div>
+    <div id="hook" class="clip" data-start="0" data-duration="9.2">“Form ever follows function,…</div>
+    <div id="q" class="clip" data-start="0" data-duration="9.2">“Form ever follows function, and this is the law.”</div>
+    <div id="frame" class="clip" data-start="0" data-duration="9.2"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const d = [...document.querySelectorAll('#fig .d')];
+    const keep = Math.ceil(d.length * 0.6);   // the frame-0 picture; the rest draws in under the name
+    d.slice(keep).forEach((el, i, a) => tl.fromTo(el, { strokeDasharray: 1, strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.6, ease: 'power2.inOut' }, 0.2 + i * (1.4 / Math.max(a.length, 1))));
+    tl.fromTo('#who', { opacity: 0 }, { opacity: 1, duration: 0.6, ease: 'none' }, 0.2);
+    tl.fromTo('#hook', { opacity: 1 }, { opacity: 0, duration: 0.3, ease: 'none' }, 3.95);
+    tl.fromTo('#q', { opacity: 0 }, { opacity: 1, duration: 0.6, ease: 'none' }, 3.95);
+    tl.fromTo('#frame', { opacity: 0 }, { opacity: 1, duration: 1.2, ease: 'power1.inOut' }, 7.6);
+    window.__timelines["quote"] = tl;
+  </script>
+</template>

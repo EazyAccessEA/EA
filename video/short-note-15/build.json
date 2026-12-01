@@ -1,0 +1,23 @@
+{
+ "note": "15",
+ "starts": [
+  0.15,
+  3.89,
+  7.53,
+  10.28,
+  14.68
+ ],
+ "voice_s": 20.088,
+ "total": 20.28,
+ "lines": [
+  [
+   "When a site is rebuilt,",
+   3.05
+  ],
+  [
+   "old links to it should still work.",
+   4.79
+  ]
+ ],
+ "end": "Every old address gets sent to its new page, so someone who saved a link doesn't hit a dead end."
+}

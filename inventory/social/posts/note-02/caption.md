@@ -11,7 +11,7 @@ Beatrice Warde, "The Crystal Goblet", a lecture in London (1930)
 
 We pick type for the person reading on a bus, not for our portfolio. If they notice the font before the words, we've overdone it.
 
-A new note every working day. Building a site? eazyaccess.org
+A new note every day. Building a site? eazyaccess.org
 
 #webdesign #ux #smallbusinessuk
 

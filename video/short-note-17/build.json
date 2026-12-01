@@ -1,0 +1,23 @@
+{
+ "note": "17",
+ "starts": [
+  0.15,
+  3.76,
+  9.86,
+  12.6,
+  18.7
+ ],
+ "voice_s": 23.088,
+ "total": 24.3,
+ "lines": [
+  [
+   "A phone number typed with spaces,",
+   3.04
+  ],
+  [
+   "brackets or +44 is still a phone number.",
+   5.76
+  ]
+ ],
+ "end": "A form should accept it and tidy it up instead of sending it back with an error."
+}

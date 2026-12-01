@@ -1,0 +1,19 @@
+{
+ "note": "35",
+ "starts": [
+  0.15,
+  5.29,
+  9.55,
+  12.29,
+  14.91
+ ],
+ "voice_s": 19.08,
+ "total": 20.51,
+ "lines": [
+  [
+   "Pages are the same.",
+   3.04
+  ]
+ ],
+ "end": "That's why the home page is short and each project has a page of its own."
+}

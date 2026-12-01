@@ -1,0 +1,390 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 7 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/abuaa/Projects/Eazy Access/video/short-note-01/compositions/lesson.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 5 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/abuaa/Projects/Eazy Access/video/short-note-01/compositions/quote.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      }
+    ],
+    "filesScanned": 3
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 3,
+    "infoCount": 1,
+    "findings": [
+      {
+        "selector": "#q",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "12.35"
+        },
+        "sourceFile": "compositions/quote.html",
+        "bbox": {
+          "x": 246.81,
+          "y": 849,
+          "width": 586.38,
+          "height": 269.69
+        },
+        "time": 4.433,
+        "rect": {
+          "left": 246.81,
+          "top": 849,
+          "right": 833.19,
+          "bottom": 1118.69,
+          "width": 586.38,
+          "height": 269.69
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "“The design of the door should indicate how to w",
+        "message": "<div> \"“The design of the door should indicate how to w\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 4.433,
+        "lastSeen": 10.344,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          4.433,
+          7.389,
+          10.344
+        ]
+      },
+      {
+        "selector": "#l0",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "14.750000000000002"
+        },
+        "sourceFile": "compositions/lesson.html",
+        "bbox": {
+          "x": 266.81,
+          "y": 697,
+          "width": 546.38,
+          "height": 203.16
+        },
+        "time": 16.256,
+        "rect": {
+          "left": 266.81,
+          "top": 697,
+          "right": 813.19,
+          "bottom": 900.16,
+          "width": 546.38,
+          "height": 203.16
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "If a page needs a line telling people where to c",
+        "message": "<div> \"If a page needs a line telling people where to c\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 16.256,
+        "lastSeen": 16.256,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          16.256
+        ]
+      },
+      {
+        "selector": "#end",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "14.750000000000002"
+        },
+        "sourceFile": "compositions/lesson.html",
+        "bbox": {
+          "x": 260.73,
+          "y": 796,
+          "width": 558.54,
+          "height": 186.59
+        },
+        "time": 22.167,
+        "rect": {
+          "left": 260.73,
+          "top": 796,
+          "right": 819.27,
+          "bottom": 982.59,
+          "width": 558.54,
+          "height": 186.59
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "It's the same rule for a form, a basket or a men",
+        "message": "<div> \"It's the same rule for a form, a basket or a men\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 22.167,
+        "lastSeen": 25.122,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          22.167,
+          25.122
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 3.715,
+        "selector": "#hook",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 347.2,
+          "top": 849,
+          "right": 732.8,
+          "bottom": 904,
+          "width": 385.6,
+          "height": 55
+        },
+        "containerSelector": "#q",
+        "text": "“The design of the…",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "12.35"
+        },
+        "sourceFile": "compositions/quote.html",
+        "bbox": {
+          "x": 347.2,
+          "y": 849,
+          "width": 385.6,
+          "height": 55
+        },
+        "firstSeen": 3.715,
+        "lastSeen": 3.715,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.715
+        ]
+      }
+    ],
+    "duration": 26.6,
+    "samples": [
+      1.478,
+      4.433,
+      7.389,
+      10.344,
+      13.3,
+      16.256,
+      19.211,
+      22.167,
+      25.122
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 4,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      1.478,
+      7.389,
+      13.3,
+      19.211,
+      25.122
+    ],
+    "checked": 9,
+    "passed": 9
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 6.87 s (4.25–11.12 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 4.246,
+        "seconds": 6.869,
+        "floorSeconds": 3,
+        "until": 11.115
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"we change the page, not the line.\" (7 words) is on screen 1.73 s (±0.01 s), under its 1.95 s floor: hold it about 0.5 s + 0.3 s a word (2.60 s here) before it leaves or changes; see references/motion.md.",
+        "text": "we change the page, not the line.",
+        "selector": "#l1",
+        "dataAttributes": {},
+        "sourceFile": "compositions/lesson.html",
+        "bbox": {
+          "x": 245.61,
+          "y": 697,
+          "width": 588.77,
+          "height": 137.08000000000004
+        },
+        "time": 18.904,
+        "words": 7,
+        "seconds": 1.733,
+        "floorSeconds": 1.95,
+        "measured": [
+          {
+            "time": 18.608,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 18.732,
+            "opacity": 0.16,
+            "heightPx": 137
+          },
+          {
+            "time": 18.857,
+            "opacity": 0.43,
+            "heightPx": 137
+          },
+          {
+            "time": 18.982,
+            "opacity": 0.69,
+            "heightPx": 137
+          },
+          {
+            "time": 19.107,
+            "opacity": 0.96,
+            "heightPx": 137
+          },
+          {
+            "time": 19.232,
+            "opacity": 1,
+            "heightPx": 137
+          },
+          {
+            "time": 19.357,
+            "opacity": 1,
+            "heightPx": 137
+          },
+          {
+            "time": 20.231,
+            "opacity": 1,
+            "heightPx": 137
+          },
+          {
+            "time": 20.356,
+            "opacity": 1,
+            "heightPx": 137
+          },
+          {
+            "time": 20.481,
+            "opacity": 0.95,
+            "heightPx": 137
+          },
+          {
+            "time": 20.606,
+            "opacity": 0.57,
+            "heightPx": 137
+          },
+          {
+            "time": 20.731,
+            "opacity": 0.29,
+            "heightPx": 137
+          },
+          {
+            "time": 20.855,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 20.98,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 213
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

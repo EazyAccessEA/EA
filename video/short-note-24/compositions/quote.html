@@ -1,0 +1,36 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; background:#F3F3F1; font-family:"Outfit",sans-serif; overflow:hidden; }
+    #fig { position:absolute; left:320px; top:200px; width:440px; height:539px; } #fig svg { width:440px; height:539px; }
+    #who { position:absolute; left:240px; width:600px; top:790px; text-align:center; font-size:30px; color:#5E5E62; }
+    #q { position:absolute; left:240px; width:600px; top:850px; text-align:center; font-size:58px; line-height:1.22; font-weight:600; color:#0B0B0C; letter-spacing:-0.015em; }
+    #hook { position:absolute; left:240px; width:600px; top:850px; text-align:center; font-size:58px; line-height:1.22; font-weight:600; color:#0B0B0C; letter-spacing:-0.015em; }
+    #frame { position:absolute; inset:0; background:#141416; opacity:0; }
+  </style>
+  <div id="root" data-composition-id="quote" data-width="1080" data-height="1920">
+    <div id="fig" class="clip" data-start="0" data-duration="11.129999999999999"><svg viewBox="20 70 248 304" xmlns="http://www.w3.org/2000/svg">
+<path class="d" pathLength="1" d="M28 350H260" fill="none" stroke="#B8B8BC" stroke-width="1.2" stroke-linecap="round"/>
+<rect class="d" pathLength="1" x="40" y="86" width="96" height="264" rx="4" fill="none" stroke="#5E5E62" stroke-width="1.4"/>
+<path class="d" pathLength="1" d="M54 108H122M54 124H122M54 140H114M54 156H122M54 172H118M54 188H122M54 204H110M54 220H122M54 236H120M54 252H122M54 268H112M54 284H122M54 300H116M54 316H96" fill="none" stroke="#B8B8BC" stroke-width="1.2" stroke-linecap="round"/>
+<path class="d" pathLength="1" d="M148 300H172M164 292L172 300L164 308" fill="none" stroke="#5E5E62" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect class="d" pathLength="1" x="184" y="262" width="72" height="88" rx="4" fill="none" stroke="#E8663A" stroke-width="1.8"/>
+<path class="d" pathLength="1" d="M198 286H242M198 304H228" fill="none" stroke="#E8663A" stroke-width="1.8" stroke-linecap="round"/>
+</svg>
+</div>
+    <div id="who" class="clip" data-start="0" data-duration="11.129999999999999">Blaise Pascal, 1656</div>
+    <div id="hook" class="clip" data-start="0" data-duration="11.129999999999999">“The present letter is…</div>
+    <div id="q" class="clip" data-start="0" data-duration="11.129999999999999">“The present letter is a very long one, simply because I had no leisure to make it shorter.”</div>
+    <div id="frame" class="clip" data-start="0" data-duration="11.129999999999999"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const d = [...document.querySelectorAll('#fig .d')];
+    const keep = Math.ceil(d.length * 0.6);   // the frame-0 picture; the rest draws in under the name
+    d.slice(keep).forEach((el, i, a) => tl.fromTo(el, { strokeDasharray: 1, strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.6, ease: 'power2.inOut' }, 0.2 + i * (1.4 / Math.max(a.length, 1))));
+    tl.fromTo('#who', { opacity: 0 }, { opacity: 1, duration: 0.6, ease: 'none' }, 0.2);
+    tl.fromTo('#hook', { opacity: 1 }, { opacity: 0, duration: 0.3, ease: 'none' }, 4.21);
+    tl.fromTo('#q', { opacity: 0 }, { opacity: 1, duration: 0.6, ease: 'none' }, 4.21);
+    tl.fromTo('#frame', { opacity: 0 }, { opacity: 1, duration: 1.2, ease: 'power1.inOut' }, 9.53);
+    window.__timelines["quote"] = tl;
+  </script>
+</template>

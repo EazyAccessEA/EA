@@ -1,0 +1,19 @@
+{
+ "note": "36",
+ "starts": [
+  0.15,
+  3.39,
+  19.0,
+  21.73,
+  25.38
+ ],
+ "voice_s": 28.464,
+ "total": 30.98,
+ "lines": [
+  [
+   "On a simple site you can see what's broken.",
+   3.03
+  ]
+ ],
+ "end": "On a clever one, you find out from a customer."
+}

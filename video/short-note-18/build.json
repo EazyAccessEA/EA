@@ -1,0 +1,23 @@
+{
+ "note": "18",
+ "starts": [
+  0.15,
+  3.41,
+  18.02,
+  20.77,
+  25.41
+ ],
+ "voice_s": 28.92,
+ "total": 31.01,
+ "lines": [
+  [
+   "When a test fails,",
+   3.05
+  ],
+  [
+   "the thing under test might be what's wrong.",
+   4.4
+  ]
+ ],
+ "end": "We find out why before we decide the test is broken."
+}

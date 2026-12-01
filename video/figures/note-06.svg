@@ -1,0 +1,6 @@
+<svg viewBox="10 82 262 250" xmlns="http://www.w3.org/2000/svg">
+<path d="M90 262a60 60 0 1 0 120 0a60 60 0 1 0 -120 0" fill="none" stroke="#F3F3F1" stroke-width="1.1"/>
+<path d="M100 232Q150 214 200 232" fill="none" stroke="#3A3A3E" stroke-width="1.1" stroke-linecap="round"/>
+<path d="M20 104Q150 92 262 196" fill="none" stroke="#F3F3F1" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 4"/>
+<path d="M20 104Q142 176 204 254" fill="none" stroke="#E8663A" stroke-width="1.6" stroke-linecap="round"/>
+</svg>

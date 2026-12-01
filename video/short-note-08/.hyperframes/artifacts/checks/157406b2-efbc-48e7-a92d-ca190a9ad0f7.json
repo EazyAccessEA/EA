@@ -1,0 +1,417 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 6 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/abuaa/Projects/Eazy Access/video/short-note-08/compositions/lesson.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 5 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/abuaa/Projects/Eazy Access/video/short-note-08/compositions/quote.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      }
+    ],
+    "filesScanned": 3
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 3,
+    "infoCount": 4,
+    "findings": [
+      {
+        "selector": "#q",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "8.57"
+        },
+        "sourceFile": "compositions/quote.html",
+        "bbox": {
+          "x": 249.09,
+          "y": 848,
+          "width": 581.82,
+          "height": 143.75
+        },
+        "time": 5.961,
+        "rect": {
+          "left": 249.09,
+          "top": 848,
+          "right": 830.91,
+          "bottom": 991.75,
+          "width": 581.82,
+          "height": 143.75
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "“Design depends largely on constraints.”",
+        "message": "<div> \"“Design depends largely on constraints.”\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 5.961,
+        "lastSeen": 8.346,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.961,
+          8.346
+        ]
+      },
+      {
+        "selector": "#l0",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "13.39"
+        },
+        "sourceFile": "compositions/lesson.html",
+        "bbox": {
+          "x": 241.81,
+          "y": 697,
+          "width": 596.36,
+          "height": 203.16
+        },
+        "time": 13.114,
+        "rect": {
+          "left": 241.81,
+          "top": 697,
+          "right": 838.17,
+          "bottom": 900.16,
+          "width": 596.36,
+          "height": 203.16
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "A small budget or a fixed launch date isn't in t",
+        "message": "<div> \"A small budget or a fixed launch date isn't in t\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 13.114,
+        "lastSeen": 15.499,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          13.114,
+          15.499
+        ]
+      },
+      {
+        "selector": "#end",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "13.39"
+        },
+        "sourceFile": "compositions/lesson.html",
+        "bbox": {
+          "x": 272.64,
+          "y": 796,
+          "width": 534.72,
+          "height": 83
+        },
+        "time": 17.883,
+        "rect": {
+          "left": 272.64,
+          "top": 796,
+          "right": 807.36,
+          "bottom": 879,
+          "width": 534.72,
+          "height": 83
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "It's most of the brief.",
+        "message": "<div> \"It's most of the brief.\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 17.883,
+        "lastSeen": 20.268,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          17.883,
+          20.268
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 4.117,
+        "selector": "#hook",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 325.11,
+          "top": 848,
+          "right": 754.88,
+          "bottom": 991.75,
+          "width": 429.77,
+          "height": 143.75
+        },
+        "containerSelector": "#q",
+        "text": "“Design depends largely on…",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "8.57"
+        },
+        "sourceFile": "compositions/quote.html",
+        "bbox": {
+          "x": 325.11,
+          "y": 848,
+          "width": 429.77,
+          "height": 143.75
+        },
+        "firstSeen": 4.117,
+        "lastSeen": 4.117,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.117
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 8.346,
+        "selector": "#who",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 404.84,
+          "top": 790,
+          "right": 675.16,
+          "bottom": 828,
+          "width": 270.31,
+          "height": 38
+        },
+        "containerSelector": "#lesson > div:nth-of-type(1)",
+        "text": "Charles Eames, 1972",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 0,
+          "end": 8.57
+        },
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "8.57"
+        },
+        "sourceFile": "compositions/quote.html",
+        "bbox": {
+          "x": 404.84,
+          "y": 790,
+          "width": 270.31,
+          "height": 38
+        },
+        "firstSeen": 8.346,
+        "lastSeen": 8.346,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.346
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 8.346,
+        "selector": "#q",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 249.09,
+          "top": 848,
+          "right": 830.91,
+          "bottom": 991.75,
+          "width": 581.81,
+          "height": 143.75
+        },
+        "containerSelector": "#lesson > div:nth-of-type(1)",
+        "text": "“Design depends largely on constraints.”",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 0,
+          "end": 8.57
+        },
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "8.57"
+        },
+        "sourceFile": "compositions/quote.html",
+        "bbox": {
+          "x": 249.09,
+          "y": 848,
+          "width": 581.81,
+          "height": 143.75
+        },
+        "firstSeen": 8.346,
+        "lastSeen": 8.346,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.346
+        ]
+      },
+      {
+        "code": "canvas_covered",
+        "severity": "info",
+        "time": 8.346,
+        "selector": "#quote > div:nth-of-type(1)",
+        "message": "An opaque element covers the canvas above every other visible clip, so the frame shows only it.",
+        "rect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "fixHint": "Move the full-frame element below the content (earlier in the DOM or a lower z-index / track), or mark a deliberate full-frame card with data-layout-allow-occlusion.",
+        "dataAttributes": {
+          "data-hf-inner-root": "true",
+          "data-hf-authored-id": "root",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "compositions/quote.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "firstSeen": 8.346,
+        "lastSeen": 8.346,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.346
+        ]
+      }
+    ],
+    "duration": 21.46,
+    "samples": [
+      1.192,
+      3.577,
+      5.961,
+      8.346,
+      10.73,
+      13.114,
+      15.499,
+      17.883,
+      20.268
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 7,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      1.192,
+      5.961,
+      10.73,
+      15.499,
+      20.268
+    ],
+    "checked": 9,
+    "passed": 9
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 3.49 s (11.73–15.22 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 11.728,
+        "seconds": 3.494,
+        "floorSeconds": 3,
+        "until": 15.222
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 172
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

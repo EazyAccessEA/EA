@@ -1,0 +1,440 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 5 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/abuaa/Projects/Eazy Access/video/short-note-33/compositions/lesson.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 5 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/abuaa/Projects/Eazy Access/video/short-note-33/compositions/quote.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      }
+    ],
+    "filesScanned": 3
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 3,
+    "infoCount": 3,
+    "findings": [
+      {
+        "selector": "#hook",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "9.12"
+        },
+        "sourceFile": "compositions/quote.html",
+        "bbox": {
+          "x": 285.3,
+          "y": 848,
+          "width": 509.39,
+          "height": 143.75
+        },
+        "time": 0.959,
+        "rect": {
+          "left": 285.3,
+          "top": 848,
+          "right": 794.69,
+          "bottom": 991.75,
+          "width": 509.39,
+          "height": 143.75
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "“Premature optimization is the…",
+        "message": "<div> \"“Premature optimization is the…\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 0.959,
+        "lastSeen": 2.878,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          0.959,
+          2.878
+        ]
+      },
+      {
+        "selector": "#q",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "9.12"
+        },
+        "sourceFile": "compositions/quote.html",
+        "bbox": {
+          "x": 249.11,
+          "y": 848,
+          "width": 581.78,
+          "height": 214.5
+        },
+        "time": 4.797,
+        "rect": {
+          "left": 249.11,
+          "top": 848,
+          "right": 830.89,
+          "bottom": 1062.5,
+          "width": 581.78,
+          "height": 214.5
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "“Premature optimization is the root of all evil.",
+        "message": "<div> \"“Premature optimization is the root of all evil.\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 4.797,
+        "lastSeen": 8.635,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          4.797,
+          6.716,
+          8.635
+        ]
+      },
+      {
+        "selector": "#end",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "8.65"
+        },
+        "sourceFile": "compositions/lesson.html",
+        "bbox": {
+          "x": 269.36,
+          "y": 796,
+          "width": 541.27,
+          "height": 246.39
+        },
+        "time": 12.473,
+        "rect": {
+          "left": 269.36,
+          "top": 796,
+          "right": 810.63,
+          "bottom": 1042.39,
+          "width": 541.27,
+          "height": 246.39
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "We measure a page before we try to speed it up, ",
+        "message": "<div> \"We measure a page before we try to speed it up, \" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 12.473,
+        "lastSeen": 16.311,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          12.473,
+          14.392,
+          16.311
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 8.635,
+        "selector": "#who",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 411.91,
+          "top": 790,
+          "right": 668.08,
+          "bottom": 828,
+          "width": 256.17,
+          "height": 38
+        },
+        "containerSelector": "#lesson > div:nth-of-type(1)",
+        "text": "Donald Knuth, 1974",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 0,
+          "end": 9.12
+        },
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "9.12"
+        },
+        "sourceFile": "compositions/quote.html",
+        "bbox": {
+          "x": 411.91,
+          "y": 790,
+          "width": 256.17,
+          "height": 38
+        },
+        "firstSeen": 8.635,
+        "lastSeen": 8.635,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.635
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 8.635,
+        "selector": "#q",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 249.11,
+          "top": 848,
+          "right": 830.89,
+          "bottom": 1062.5,
+          "width": 581.78,
+          "height": 214.5
+        },
+        "containerSelector": "#lesson > div:nth-of-type(1)",
+        "text": "“Premature optimization is the root of all evil.”",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 0,
+          "end": 9.12
+        },
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "9.12"
+        },
+        "sourceFile": "compositions/quote.html",
+        "bbox": {
+          "x": 249.11,
+          "y": 848,
+          "width": 581.78,
+          "height": 214.5
+        },
+        "firstSeen": 8.635,
+        "lastSeen": 8.635,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.635
+        ]
+      },
+      {
+        "code": "canvas_covered",
+        "severity": "info",
+        "time": 8.635,
+        "selector": "#quote > div:nth-of-type(1)",
+        "message": "An opaque element covers the canvas above every other visible clip, so the frame shows only it.",
+        "rect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "fixHint": "Move the full-frame element below the content (earlier in the DOM or a lower z-index / track), or mark a deliberate full-frame card with data-layout-allow-occlusion.",
+        "dataAttributes": {
+          "data-hf-inner-root": "true",
+          "data-hf-authored-id": "root",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "compositions/quote.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "firstSeen": 8.635,
+        "lastSeen": 8.635,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.635
+        ]
+      }
+    ],
+    "duration": 17.27,
+    "samples": [
+      0.959,
+      2.878,
+      4.797,
+      6.716,
+      8.635,
+      10.554,
+      12.473,
+      14.392,
+      16.311
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 6,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.85:1; WCAG AA requires 3:1.",
+        "text": "Donald Knuth, 1974",
+        "fg": "rgb(94,94,98)",
+        "bg": "rgb(20,20,22)",
+        "ratio": 2.85,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(98,98,102)",
+        "large": true,
+        "selector": "#who",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "9.12"
+        },
+        "sourceFile": "compositions/quote.html",
+        "bbox": {
+          "x": 240,
+          "y": 790,
+          "width": 600,
+          "height": 38
+        },
+        "time": 8.635,
+        "times": [
+          8.635
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.07:1; WCAG AA requires 3:1.",
+        "text": "“Premature optimization is the root of all evil.”",
+        "fg": "rgb(11,11,12)",
+        "bg": "rgb(20,20,22)",
+        "ratio": 1.07,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(98,98,99)",
+        "large": true,
+        "selector": "#q",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "9.12"
+        },
+        "sourceFile": "compositions/quote.html",
+        "bbox": {
+          "x": 240,
+          "y": 850,
+          "width": 600,
+          "height": 212.25
+        },
+        "time": 8.635,
+        "times": [
+          8.635
+        ]
+      }
+    ],
+    "enabled": true,
+    "samples": [
+      0.959,
+      4.797,
+      8.635,
+      12.473,
+      16.311
+    ],
+    "checked": 10,
+    "passed": 8
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 3.35 s (4.47–7.83 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 4.473,
+        "seconds": 3.354,
+        "floorSeconds": 3,
+        "until": 7.827
+      }
+    ],
+    "enabled": true,
+    "step": 0.12400000000000055,
+    "samples": 139
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

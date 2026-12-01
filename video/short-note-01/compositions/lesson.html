@@ -1,0 +1,41 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; background:#141416; font-family:"Outfit",sans-serif; color:#F3F3F1; overflow:hidden; }
+    #label { position:absolute; left:240px; width:600px; top:620px; text-align:center; font-size:30px; font-weight:600; color:#E8663A; letter-spacing:0.06em; }
+    .l { position:absolute; left:240px; width:600px; top:700px; text-align:center; font-size:56px; line-height:1.18; font-weight:600; letter-spacing:-0.02em; }
+    #house { position:absolute; left:360px; top:300px; width:360px; height:441px; } #house svg { width:360px; height:441px; }
+    #end { position:absolute; left:240px; width:600px; top:800px; text-align:center; font-size:52px; line-height:1.15; font-weight:600; letter-spacing:-0.02em; }
+    #end em { font-family:"EB Garamond",serif; font-style:italic; font-weight:400; color:#E8663A; }
+    #mark { position:absolute; left:400px; top:1110px; width:280px; }
+    #black { position:absolute; inset:0; background:#000; opacity:0; }
+  </style>
+  <div id="root" data-composition-id="lesson" data-width="1080" data-height="1920">
+    <div id="label" class="clip" data-start="0" data-duration="14.750000000000002">WHAT WE LEARN FROM THIS</div>
+    <div id="l0" class="l clip" data-start="0" data-duration="14.750000000000002">If a page needs a line telling people where to click,</div>
+    <div id="l1" class="l clip" data-start="0" data-duration="14.750000000000002">we change the page, not the line.</div>
+    <div id="house" class="clip" data-start="0" data-duration="14.750000000000002"><svg viewBox="20 50 248 356" xmlns="http://www.w3.org/2000/svg">
+<path d="M30 396H258" fill="none" stroke="#3A3A3E" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M64 396V60H224V396" fill="none" stroke="#F3F3F1" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M76 72h136v324h-136Z" fill="none" stroke="#F3F3F1" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M182 206h14v72h-14Z" fill="none" stroke="#E8663A" stroke-width="1.7" stroke-linejoin="round"/>
+</svg>
+</div>
+    <div id="end" class="clip" data-start="0" data-duration="14.750000000000002">It&#x27;s the same rule for a form, a basket or a menu on a small <em>phone.</em></div>
+    <img id="mark" class="clip" src="assets/wordmark-white.svg" data-start="0" data-duration="14.750000000000002" alt="eazy/access" />
+    <div id="black" class="clip" data-start="0" data-duration="14.750000000000002"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const inn = (sel, t, d = 0.5) => tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: d, ease: 'none' }, t);
+    const out = (sel, t, d = 0.35) => tl.fromTo(sel, { opacity: 1 }, { opacity: 0, duration: d, ease: 'none', immediateRender: false }, t);
+    inn('#label', 0.3);
+    inn('#l0', 3.05);
+    out('#l0', 6.4);
+    inn('#l1', 6.77);
+    out(['#l1', '#label'], 8.6);
+    inn(['#house', '#end'], 9.05);
+    inn('#mark', 10.95, 0.6);
+    tl.fromTo('#black', { opacity: 0 }, { opacity: 1, duration: 0.4, ease: 'none' }, 14.35);
+    window.__timelines["lesson"] = tl;
+  </script>
+</template>

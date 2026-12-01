@@ -1,0 +1,23 @@
+{
+ "note": "02",
+ "starts": [
+  0.15,
+  3.84,
+  8.2,
+  10.94,
+  16.22
+ ],
+ "voice_s": 20.016,
+ "total": 21.82,
+ "lines": [
+  [
+   "We pick type for the person reading on a bus,",
+   3.04
+  ],
+  [
+   "not for our portfolio.",
+   6.53
+  ]
+ ],
+ "end": "If they notice the font before the words, we've overdone it."
+}

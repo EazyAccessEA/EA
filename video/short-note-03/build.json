@@ -1,0 +1,23 @@
+{
+ "note": "03",
+ "starts": [
+  0.15,
+  4.41,
+  21.87,
+  24.62,
+  29.77
+ ],
+ "voice_s": 32.376,
+ "total": 35.37,
+ "lines": [
+  [
+   "When people keep making the same mistake on a site,",
+   3.05
+  ],
+  [
+   "the site is wrong.",
+   6.8
+  ]
+ ],
+ "end": "We look for the two buttons that look alike."
+}

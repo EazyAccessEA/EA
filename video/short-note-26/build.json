@@ -1,0 +1,19 @@
+{
+ "note": "26",
+ "starts": [
+  0.15,
+  4.0,
+  9.0,
+  11.74,
+  15.19
+ ],
+ "voice_s": 19.776,
+ "total": 20.79,
+ "lines": [
+  [
+   "A page's layout comes from its job.",
+   3.04
+  ]
+ ],
+ "end": "A contact page is built around the form, and a menu page around the menu."
+}

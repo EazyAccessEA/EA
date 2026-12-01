@@ -1,0 +1,300 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 6 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/abuaa/Projects/Eazy Access/video/short-note-07/compositions/lesson.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 5 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/abuaa/Projects/Eazy Access/video/short-note-07/compositions/quote.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      }
+    ],
+    "filesScanned": 3
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 3,
+    "infoCount": 1,
+    "findings": [
+      {
+        "selector": "#hook",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "9.13"
+        },
+        "sourceFile": "compositions/quote.html",
+        "bbox": {
+          "x": 265.81,
+          "y": 848,
+          "width": 548.38,
+          "height": 143.75
+        },
+        "time": 1.109,
+        "rect": {
+          "left": 265.81,
+          "top": 848,
+          "right": 814.19,
+          "bottom": 991.75,
+          "width": 548.38,
+          "height": 143.75
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "“Vulgar ostentation is twice…",
+        "message": "<div> \"“Vulgar ostentation is twice…\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1.109,
+        "lastSeen": 3.328,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          1.109,
+          3.328
+        ]
+      },
+      {
+        "selector": "#q",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "9.13"
+        },
+        "sourceFile": "compositions/quote.html",
+        "bbox": {
+          "x": 265.81,
+          "y": 848,
+          "width": 548.38,
+          "height": 214.5
+        },
+        "time": 5.547,
+        "rect": {
+          "left": 265.81,
+          "top": 848,
+          "right": 814.19,
+          "bottom": 1062.5,
+          "width": 548.38,
+          "height": 214.5
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "“Vulgar ostentation is twice as easy as discipli",
+        "message": "<div> \"“Vulgar ostentation is twice as easy as discipli\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 5.547,
+        "lastSeen": 7.766,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.547,
+          7.766
+        ]
+      },
+      {
+        "selector": "#end",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "11.339999999999998"
+        },
+        "sourceFile": "compositions/lesson.html",
+        "bbox": {
+          "x": 262.86,
+          "y": 796,
+          "width": 554.28,
+          "height": 186.59
+        },
+        "time": 14.423,
+        "rect": {
+          "left": 262.86,
+          "top": 796,
+          "right": 817.14,
+          "bottom": 982.59,
+          "width": 554.28,
+          "height": 186.59
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Most of our design time goes on deciding what to",
+        "message": "<div> \"Most of our design time goes on deciding what to\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 14.423,
+        "lastSeen": 18.861,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          14.423,
+          16.642,
+          18.861
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 3.994,
+        "selector": "#hook",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 265.81,
+          "top": 848,
+          "right": 814.19,
+          "bottom": 991.75,
+          "width": 548.38,
+          "height": 143.75
+        },
+        "containerSelector": "#q",
+        "text": "“Vulgar ostentation is twice…",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "9.13"
+        },
+        "sourceFile": "compositions/quote.html",
+        "bbox": {
+          "x": 265.81,
+          "y": 848,
+          "width": 548.38,
+          "height": 143.75
+        },
+        "firstSeen": 3.994,
+        "lastSeen": 3.994,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.994
+        ]
+      }
+    ],
+    "duration": 19.97,
+    "samples": [
+      1.109,
+      3.328,
+      5.547,
+      7.766,
+      9.985,
+      12.204,
+      14.423,
+      16.642,
+      18.861
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 4,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      1.109,
+      5.547,
+      9.985,
+      14.423,
+      18.861
+    ],
+    "checked": 9,
+    "passed": 9
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 3.37 s (4.49–7.86 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 4.493,
+        "seconds": 3.37,
+        "floorSeconds": 3,
+        "until": 7.863
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 160
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

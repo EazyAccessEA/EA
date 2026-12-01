@@ -1,0 +1,19 @@
+{
+ "note": "27",
+ "starts": [
+  0.15,
+  3.74,
+  10.55,
+  13.31,
+  17.72
+ ],
+ "voice_s": 22.056,
+ "total": 23.32,
+ "lines": [
+  [
+   "He went on to say you learn by trying the machine yourself.",
+   3.06
+  ]
+ ],
+ "end": "A site is the same: you learn how it behaves when real people use it."
+}

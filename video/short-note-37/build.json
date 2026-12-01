@@ -1,0 +1,24 @@
+{
+ "note": "37",
+ "starts": [
+  0.15,
+  4.4,
+  12.03,
+  14.79,
+  18.92,
+  22.5
+ ],
+ "voice_s": 25.968,
+ "total": 28.1,
+ "lines": [
+  [
+   "His next line was \"complexity sells better.\"",
+   3.06
+  ],
+  [
+   "A short site can look like less for the money.",
+   7.19
+  ]
+ ],
+ "end": "It's usually more work to make, and easier to live with."
+}

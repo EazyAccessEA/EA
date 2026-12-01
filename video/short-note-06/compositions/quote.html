@@ -1,0 +1,34 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; background:#F3F3F1; font-family:"Outfit",sans-serif; overflow:hidden; }
+    #fig { position:absolute; left:320px; top:200px; width:440px; height:539px; } #fig svg { width:440px; height:539px; }
+    #who { position:absolute; left:240px; width:600px; top:790px; text-align:center; font-size:30px; color:#5E5E62; }
+    #q { position:absolute; left:240px; width:600px; top:850px; text-align:center; font-size:44px; line-height:1.22; font-weight:600; color:#0B0B0C; letter-spacing:-0.015em; }
+    #hook { position:absolute; left:240px; width:600px; top:850px; text-align:center; font-size:44px; line-height:1.22; font-weight:600; color:#0B0B0C; letter-spacing:-0.015em; }
+    #frame { position:absolute; inset:0; background:#141416; opacity:0; }
+  </style>
+  <div id="root" data-composition-id="quote" data-width="1080" data-height="1920">
+    <div id="fig" class="clip" data-start="0" data-duration="18.26"><svg viewBox="10 82 262 250" xmlns="http://www.w3.org/2000/svg">
+<path class="d" pathLength="1" d="M90 262a60 60 0 1 0 120 0a60 60 0 1 0 -120 0" fill="none" stroke="#0B0B0C" stroke-width="1.1"/>
+<path class="d" pathLength="1" d="M100 232Q150 214 200 232" fill="none" stroke="#B8B8BC" stroke-width="1.1" stroke-linecap="round"/>
+<path class="d" pathLength="1" d="M20 104Q150 92 262 196" fill="none" stroke="#0B0B0C" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="4 4"/>
+<path class="d" pathLength="1" d="M20 104Q142 176 204 254" fill="none" stroke="#E8663A" stroke-width="1.6" stroke-linecap="round"/>
+</svg>
+</div>
+    <div id="who" class="clip" data-start="0" data-duration="18.26">Mars Climate Orbiter, 1999</div>
+    <div id="hook" class="clip" data-start="0" data-duration="18.26">In 1999 NASA lost…</div>
+    <div id="q" class="clip" data-start="0" data-duration="18.26">In 1999 NASA lost the Mars Climate Orbiter. One ground software file gave thruster figures in pound-seconds where the rest of the system expected newton-seconds, and the project&#x27;s checks didn&#x27;t catch it.</div>
+    <div id="frame" class="clip" data-start="0" data-duration="18.26"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const d = [...document.querySelectorAll('#fig .d')];
+    const keep = Math.ceil(d.length * 0.6);   // the frame-0 picture; the rest draws in under the name
+    d.slice(keep).forEach((el, i, a) => tl.fromTo(el, { strokeDasharray: 1, strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.6, ease: 'power2.inOut' }, 0.2 + i * (1.4 / Math.max(a.length, 1))));
+    tl.fromTo('#who', { opacity: 0 }, { opacity: 1, duration: 0.6, ease: 'none' }, 0.2);
+    tl.fromTo('#hook', { opacity: 1 }, { opacity: 0, duration: 0.3, ease: 'none' }, 4.4);
+    tl.fromTo('#q', { opacity: 0 }, { opacity: 1, duration: 0.6, ease: 'none' }, 4.4);
+    tl.fromTo('#frame', { opacity: 0 }, { opacity: 1, duration: 1.2, ease: 'power1.inOut' }, 16.66);
+    window.__timelines["quote"] = tl;
+  </script>
+</template>

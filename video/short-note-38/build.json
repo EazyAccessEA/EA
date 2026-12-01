@@ -1,0 +1,23 @@
+{
+ "note": "38",
+ "starts": [
+  0.15,
+  4.04,
+  12.12,
+  14.86,
+  21.32
+ ],
+ "voice_s": 24.768,
+ "total": 26.92,
+ "lines": [
+  [
+   "Anyone includes people with screen readers,",
+   3.04
+  ],
+  [
+   "shaky hands, old phones and slow signal.",
+   6.35
+  ]
+ ],
+ "end": "Every page we build is checked with axe before it's done."
+}

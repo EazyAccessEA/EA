@@ -11,7 +11,7 @@ Steve Krug, Don't Make Me Think, Revisited (2014)
 
 Watching one person use a page tells us more than an afternoon of arguing about it.
 
-A new note every working day. Building a site? eazyaccess.org
+A new note every day. Building a site? eazyaccess.org
 
 #webdesign #ux #smallbusinessuk
 
@@ -36,6 +36,6 @@ Post `status-9x16.png` with no caption. It carries the quote, the figure and the
   >
   > Watching one person use a page tells us more than an afternoon of arguing about it.
   >
-  > A new note every working day. Building a site? Tell us about it at eazyaccess.org.
+  > A new note every day. Building a site? Tell us about it at eazyaccess.org.
 - 20 Nov 2026: Google post image swapped to `gbp-4x3-v2.png`, the crop-safe redesign. Same description and button. Google showed the edit as Pending once it was resubmitted.
 - 20 Nov 2026: Threads @eazyaccessuk, https://www.threads.com/@eazyaccessuk/post/Df-dvpoCJSK (three slides, alt text on all three, topic Web Design).

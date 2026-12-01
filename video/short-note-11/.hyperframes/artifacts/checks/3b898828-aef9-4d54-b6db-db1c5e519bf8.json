@@ -1,0 +1,382 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 4,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 7 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/abuaa/Projects/Eazy Access/video/short-note-11/compositions/lesson.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#fig .d\" for strokeDashoffset between 1.00s and 1.10s.",
+        "selector": "#fig .d",
+        "dataAttributes": {},
+        "sourceFile": "/Users/abuaa/Projects/Eazy Access/video/short-note-11/compositions/quote.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "2 tl.fromTo() calls target \"#fig .d\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#fig .d",
+        "dataAttributes": {},
+        "sourceFile": "/Users/abuaa/Projects/Eazy Access/video/short-note-11/compositions/quote.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 0.2s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 4 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/abuaa/Projects/Eazy Access/video/short-note-11/compositions/quote.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      }
+    ],
+    "filesScanned": 3
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 3,
+    "findings": [
+      {
+        "selector": "#who",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "9.6"
+        },
+        "sourceFile": "compositions/quote.html",
+        "bbox": {
+          "x": 282.25,
+          "y": 960,
+          "width": 515.48,
+          "height": 35
+        },
+        "time": 1.278,
+        "rect": {
+          "left": 282.25,
+          "top": 960,
+          "right": 797.73,
+          "bottom": 995,
+          "width": 515.48,
+          "height": 35
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "William Morris, “The Beauty of Life”, 1880",
+        "message": "<div> \"William Morris, “The Beauty of Life”, 1880\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1.278,
+        "lastSeen": 8.944,
+        "occurrences": 4,
+        "heldMs": 0,
+        "times": [
+          1.278,
+          3.833,
+          6.389,
+          8.944
+        ]
+      },
+      {
+        "selector": "#q",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "9.6",
+          "data-var-text": "quote"
+        },
+        "sourceFile": "compositions/quote.html",
+        "bbox": {
+          "x": 265.14,
+          "y": 1011,
+          "width": 549.7,
+          "height": 226.56
+        },
+        "time": 3.833,
+        "rect": {
+          "left": 265.14,
+          "top": 1011,
+          "right": 814.84,
+          "bottom": 1237.56,
+          "width": 549.7,
+          "height": 226.56
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "“Have nothing in your houses that you do not kno",
+        "message": "<div> \"“Have nothing in your houses that you do not kno\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 3.833,
+        "lastSeen": 8.944,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          3.833,
+          6.389,
+          8.944
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 8.944,
+        "selector": "#who",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 282.25,
+          "top": 960,
+          "right": 797.73,
+          "bottom": 995,
+          "width": 515.48,
+          "height": 35
+        },
+        "containerSelector": "#frame",
+        "text": "William Morris, “The Beauty of Life”, 1880",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 0,
+          "end": 9.6
+        },
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "9.6"
+        },
+        "sourceFile": "compositions/quote.html",
+        "bbox": {
+          "x": 282.25,
+          "y": 960,
+          "width": 515.48,
+          "height": 35
+        },
+        "firstSeen": 8.944,
+        "lastSeen": 8.944,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.944
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 8.944,
+        "selector": "#q",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 265.14,
+          "top": 1011,
+          "right": 814.84,
+          "bottom": 1237.56,
+          "width": 549.7,
+          "height": 226.56
+        },
+        "containerSelector": "#frame",
+        "text": "“Have nothing in your houses that you do not know to be useful, or believe to be beautiful.”",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 0,
+          "end": 9.6
+        },
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "9.6",
+          "data-var-text": "quote"
+        },
+        "sourceFile": "compositions/quote.html",
+        "bbox": {
+          "x": 265.14,
+          "y": 1011,
+          "width": 549.7,
+          "height": 226.56
+        },
+        "firstSeen": 8.944,
+        "lastSeen": 8.944,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.944
+        ]
+      },
+      {
+        "code": "canvas_covered",
+        "severity": "info",
+        "time": 8.944,
+        "selector": "#quote > div:nth-of-type(1)",
+        "message": "An opaque element covers the canvas above every other visible clip, so the frame shows only it.",
+        "rect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "fixHint": "Move the full-frame element below the content (earlier in the DOM or a lower z-index / track), or mark a deliberate full-frame card with data-layout-allow-occlusion.",
+        "dataAttributes": {
+          "data-hf-inner-root": "true",
+          "data-hf-authored-id": "root",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "compositions/quote.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "firstSeen": 8.944,
+        "lastSeen": 8.944,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.944
+        ]
+      }
+    ],
+    "duration": 23,
+    "samples": [
+      1.278,
+      3.833,
+      6.389,
+      8.944,
+      11.5,
+      14.056,
+      16.611,
+      19.167,
+      21.722
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 5,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      1.278,
+      6.389,
+      11.5,
+      16.611,
+      21.722
+    ],
+    "checked": 11,
+    "passed": 11
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 4.00 s (3.38–7.38 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 3.375,
+        "seconds": 4,
+        "floorSeconds": 3,
+        "until": 7.375
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 184
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

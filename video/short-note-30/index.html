@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en" data-composition-variables='[{"id":"ground","type":"color","label":"Ground","default":"#F3F3F1"},{"id":"frame","type":"color","label":"Frame","default":"#141416"},{"id":"accent","type":"color","label":"Accent","default":"#E8663A"}]'>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      :root { --ground:#F3F3F1; --ink:#0B0B0C; --frame:#141416; --accent:#E8663A; }
+      * { margin:0; padding:0; box-sizing:border-box; }
+      html, body { width:1080px; height:1920px; overflow:hidden; background:var(--ground); }
+      #root { position:relative; width:100%; height:100%; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="19.24" data-width="1080" data-height="1920">
+      <div id="quote" data-composition-id="quote" data-composition-src="compositions/quote.html" data-start="0" data-duration="11.12" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="lesson" data-composition-id="lesson" data-composition-src="compositions/lesson.html" data-start="10.62" data-duration="8.62" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <audio id="voice" src="assets/voice-master.wav" data-start="0" data-track-index="3" data-volume="0.74"></audio>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

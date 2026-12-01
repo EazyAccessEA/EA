@@ -1,0 +1,355 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 6 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/abuaa/Projects/Eazy Access/video/short-note-27/compositions/lesson.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 5 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/abuaa/Projects/Eazy Access/video/short-note-27/compositions/quote.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      }
+    ],
+    "filesScanned": 3
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 5,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 3.887,
+        "selector": "#hook",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 288.39,
+          "top": 848,
+          "right": 791.61,
+          "bottom": 921,
+          "width": 503.22,
+          "height": 73
+        },
+        "containerSelector": "#q",
+        "text": "“If you are looking…",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "10.75"
+        },
+        "sourceFile": "compositions/quote.html",
+        "bbox": {
+          "x": 288.39,
+          "y": 848,
+          "width": 503.22,
+          "height": 73
+        },
+        "firstSeen": 3.887,
+        "lastSeen": 3.908,
+        "occurrences": 2,
+        "heldMs": 20.999999999999908,
+        "times": [
+          3.887,
+          3.908
+        ]
+      },
+      {
+        "selector": "#hook",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "10.75"
+        },
+        "sourceFile": "compositions/quote.html",
+        "bbox": {
+          "x": 288.39,
+          "y": 848,
+          "width": 503.22,
+          "height": 73
+        },
+        "time": 1.296,
+        "rect": {
+          "left": 288.39,
+          "top": 848,
+          "right": 791.61,
+          "bottom": 921,
+          "width": 503.22,
+          "height": 73
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "“If you are looking…",
+        "message": "<div> \"“If you are looking…\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1.296,
+        "lastSeen": 3.887,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          1.296,
+          3.887
+        ]
+      },
+      {
+        "selector": "#q",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "10.75"
+        },
+        "sourceFile": "compositions/quote.html",
+        "bbox": {
+          "x": 249.77,
+          "y": 848,
+          "width": 580.45,
+          "height": 285.25
+        },
+        "time": 3.887,
+        "rect": {
+          "left": 249.77,
+          "top": 848,
+          "right": 830.22,
+          "bottom": 1133.25,
+          "width": 580.45,
+          "height": 285.25
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "“If you are looking for perfect safety, you will",
+        "message": "<div> \"“If you are looking for perfect safety, you will\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 3.887,
+        "lastSeen": 9.069,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          3.887,
+          6.478,
+          9.069
+        ]
+      },
+      {
+        "selector": "#l0",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "13.07"
+        },
+        "sourceFile": "compositions/lesson.html",
+        "bbox": {
+          "x": 279.72,
+          "y": 697,
+          "width": 520.55,
+          "height": 203.16
+        },
+        "time": 14.251,
+        "rect": {
+          "left": 279.72,
+          "top": 697,
+          "right": 800.27,
+          "bottom": 900.16,
+          "width": 520.55,
+          "height": 203.16
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "He went on to say you learn by trying the machin",
+        "message": "<div> \"He went on to say you learn by trying the machin\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 14.251,
+        "lastSeen": 16.842,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          14.251,
+          16.842
+        ]
+      },
+      {
+        "selector": "#end",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "13.07"
+        },
+        "sourceFile": "compositions/lesson.html",
+        "bbox": {
+          "x": 244.64,
+          "y": 796,
+          "width": 590.7,
+          "height": 186.59
+        },
+        "time": 19.433,
+        "rect": {
+          "left": 244.64,
+          "top": 796,
+          "right": 835.34,
+          "bottom": 982.59,
+          "width": 590.7,
+          "height": 186.59
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "A site is the same: you learn how it behaves whe",
+        "message": "<div> \"A site is the same: you learn how it behaves whe\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 19.433,
+        "lastSeen": 22.024,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          19.433,
+          22.024
+        ]
+      }
+    ],
+    "duration": 23.32,
+    "samples": [
+      1.296,
+      3.887,
+      6.478,
+      9.069,
+      11.66,
+      14.251,
+      16.842,
+      19.433,
+      22.024
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 5,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      1.296,
+      6.478,
+      11.66,
+      16.842,
+      22.024
+    ],
+    "checked": 9,
+    "passed": 9
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 5.11 s (4.37–9.48 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 4.365,
+        "seconds": 5.113,
+        "floorSeconds": 3,
+        "until": 9.478
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 3.24 s (13.84–17.09 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 13.842,
+        "seconds": 3.243,
+        "floorSeconds": 3,
+        "until": 17.085
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 187
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

@@ -1,0 +1,19 @@
+{
+ "note": "09",
+ "starts": [
+  0.15,
+  4.0,
+  8.63,
+  11.39,
+  15.03
+ ],
+ "voice_s": 18.264,
+ "total": 20.63,
+ "lines": [
+  [
+   "\"Buy\" beats \"Proceed to purchase\".",
+   3.06
+  ]
+ ],
+ "end": "We write button labels the way you'd say them out loud."
+}

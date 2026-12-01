@@ -1,0 +1,19 @@
+{
+ "note": "16",
+ "starts": [
+  0.15,
+  3.71,
+  18.01,
+  20.75,
+  23.6
+ ],
+ "voice_s": 30.24,
+ "total": 29.2,
+ "lines": [
+  [
+   "Small buttons get missed.",
+   3.04
+  ]
+ ],
+ "end": "Every tap target on our sites is at least 24 by 24 pixels, and we measure it rather than guess."
+}

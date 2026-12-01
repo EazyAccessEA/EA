@@ -1,0 +1,299 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 6 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/abuaa/Projects/Eazy Access/video/short-note-35/compositions/lesson.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 5 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/abuaa/Projects/Eazy Access/video/short-note-35/compositions/quote.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      }
+    ],
+    "filesScanned": 3
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 3,
+    "infoCount": 1,
+    "findings": [
+      {
+        "selector": "#hook",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "9.75"
+        },
+        "sourceFile": "compositions/quote.html",
+        "bbox": {
+          "x": 271.69,
+          "y": 848,
+          "width": 536.62,
+          "height": 143.75
+        },
+        "time": 1.139,
+        "rect": {
+          "left": 271.69,
+          "top": 848,
+          "right": 808.31,
+          "bottom": 991.75,
+          "width": 536.62,
+          "height": 143.75
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "“Make each program do…",
+        "message": "<div> \"“Make each program do…\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1.139,
+        "lastSeen": 3.418,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          1.139,
+          3.418
+        ]
+      },
+      {
+        "selector": "#q",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "9.75"
+        },
+        "sourceFile": "compositions/quote.html",
+        "bbox": {
+          "x": 271.69,
+          "y": 848,
+          "width": 536.62,
+          "height": 143.75
+        },
+        "time": 5.697,
+        "rect": {
+          "left": 271.69,
+          "top": 848,
+          "right": 808.31,
+          "bottom": 991.75,
+          "width": 536.62,
+          "height": 143.75
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "“Make each program do one thing well.”",
+        "message": "<div> \"“Make each program do one thing well.”\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 5.697,
+        "lastSeen": 7.976,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.697,
+          7.976
+        ]
+      },
+      {
+        "selector": "#end",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "11.260000000000002"
+        },
+        "sourceFile": "compositions/lesson.html",
+        "bbox": {
+          "x": 246.22,
+          "y": 796,
+          "width": 587.56,
+          "height": 186.59
+        },
+        "time": 17.092,
+        "rect": {
+          "left": 246.22,
+          "top": 796,
+          "right": 833.78,
+          "bottom": 982.59,
+          "width": 587.56,
+          "height": 186.59
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "That's why the home page is short and each proje",
+        "message": "<div> \"That's why the home page is short and each proje\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 17.092,
+        "lastSeen": 19.371,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          17.092,
+          19.371
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 5.469,
+        "selector": "#hook",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 271.69,
+          "top": 848,
+          "right": 808.31,
+          "bottom": 991.75,
+          "width": 536.62,
+          "height": 143.75
+        },
+        "containerSelector": "#q",
+        "text": "“Make each program do…",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "9.75"
+        },
+        "sourceFile": "compositions/quote.html",
+        "bbox": {
+          "x": 271.69,
+          "y": 848,
+          "width": 536.62,
+          "height": 143.75
+        },
+        "firstSeen": 5.469,
+        "lastSeen": 5.469,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          5.469
+        ]
+      }
+    ],
+    "duration": 20.51,
+    "samples": [
+      1.139,
+      3.418,
+      5.697,
+      7.976,
+      10.255,
+      12.534,
+      14.813,
+      17.092,
+      19.371
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 4,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      1.139,
+      5.697,
+      10.255,
+      14.813,
+      19.371
+    ],
+    "checked": 7,
+    "passed": 7
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 3.98 s (1.24–5.22 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 1.243,
+        "seconds": 3.978,
+        "floorSeconds": 3,
+        "until": 5.221
+      }
+    ],
+    "enabled": true,
+    "step": 0.12400000000000055,
+    "samples": 165
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

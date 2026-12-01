@@ -1,0 +1,19 @@
+{
+ "note": "41",
+ "starts": [
+  0.15,
+  3.84,
+  12.58,
+  15.32,
+  19.21
+ ],
+ "voice_s": 24.024,
+ "total": 24.81,
+ "lines": [
+  [
+   "A form can't fix a wrong answer it lets in.",
+   3.04
+  ]
+ ],
+ "end": "A good one checks what people type while they type it, not after they press send."
+}
