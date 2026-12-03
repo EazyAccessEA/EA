@@ -166,7 +166,7 @@ if (hero && giant) {
 }
 
 // Sticky contact bar (phones) hides when the "Let's talk" band is on screen: never two primary actions
-// It also steps aside while the phone tools deck or the footer is on screen, so it never covers the deck's counter or the company details.
+// It also steps aside while the home doors, the phone tools deck or the footer is on screen, so it never covers their buttons, the deck's counter or the company details.
 const sticky = $(".sticky-talk");
 if (sticky) {
   const seen = new Set();
@@ -174,7 +174,7 @@ if (sticky) {
     entries.forEach((e) => (e.isIntersecting ? seen.add(e.target) : seen.delete(e.target)));
     sticky.classList.toggle("hide", seen.size > 0);
   }, { threshold: 0.15 });
-  [$(".band"), $(".tool-cards"), $(".footer")].forEach((el) => el && io.observe(el)); // the footer: it never covers the company details on the legal pages
+  [$(".band"), $(".tool-cards"), $(".corridor"), $(".footer")].forEach((el) => el && io.observe(el)); // the footer: it never covers the company details on the legal pages
 }
 
 // /work: sliding sheets. Desktop: the open sheet sits in front, the others fold into edges either side.
@@ -386,3 +386,18 @@ if (fm && !still) {
     io.observe(fm);
   }
 }
+
+// Home doors: the one you choose grows to fill the screen as the next page loads (styles.css, "Doors").
+let chosen = null;
+$$(".door").forEach((d, i) => d.addEventListener("click", () => { chosen = [d, i]; }));
+addEventListener("pageswap", (e) => {
+  if (!chosen || !e.viewTransition) return;
+  const [d, i] = chosen, main = $("main");
+  d.style.viewTransitionName = "door-" + i;
+  d.style.viewTransitionClass = "door";
+  main.style.viewTransitionName = "scene";
+  chosen = null;
+  const clear = () => { d.style.viewTransitionName = main.style.viewTransitionName = ""; };
+  e.viewTransition.ready.catch(() => {}); // skipped (a fast second click, a hidden tab): the page just loads
+  e.viewTransition.finished.then(clear, clear);
+});
