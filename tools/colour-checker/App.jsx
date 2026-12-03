@@ -7,7 +7,6 @@ const BLACK = "#0B0B0C";
 // Our own products' colours, as a starting point (same values as build.mjs SITES).
 const PRESETS = {
   Flintmere: [["#F2C230", "bg"], ["#141416", "text"], ["#F2C230", "link"]],
-  Sagheerah: [["#0E3B33", "bg"], ["#F4EDE4", "text"], ["#0E3B33", "link"]],
   "deeper.tools": [["#D52B1E", "bg"], ["#FFFFFF", "text"], ["#D52B1E", "link"]],
 };
 
