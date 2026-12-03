@@ -170,7 +170,7 @@ ${beacon}</head>
     <button class="close-btn" type="button">Close<span class="x" aria-hidden="true">×</span></button>
   </div>
   <nav class="menu-links" aria-label="Menu">
-    <a href="/work/" style="--i:0"><span class="t">Work</span> <small>six sites</small></a>
+    <a href="/work/" style="--i:0"><span class="t">Work</span> <small>five sites</small></a>
     <a href="/services/shop-audit" style="--i:1"><span class="t">Shops</span> <small>free audit</small></a>
     <a href="/how-we-work" style="--i:2"><span class="t">How we work</span></a>
     <a href="/contact" class="accent" style="--i:3"><span class="t">Let's talk</span></a>

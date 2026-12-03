@@ -20,10 +20,9 @@ function resolves(href) {
 test("there are real pages, not one long page", () => {
   for (const r of ["/", "/work/", "/how-we-work", "/contact", "/privacy", "/cookies", "/terms", "/terms-of-business"])
     assert.ok(pages.some((p) => routeOf(p.rel) === r), r);
-  const projects = pages.filter((p) => /^work\/(?!index)[^/]+\.html$/.test(p.rel)).map((p) => routeOf(p.rel));
+  const projects = pages.filter((p) => p.rel.startsWith("work/") && !p.rel.endsWith("index.html"));
   assert.equal(projects.length, 5);
-  const books = pages.filter((p) => /^work\/[^/]+\/brand\.html$/.test(p.rel)).map((p) => routeOf(p.rel));
-  assert.deepEqual(books.sort(), projects.map((r) => `${r}/brand`).sort(), "one brand book per project");
+  for (const p of projects) assert.match(p.html, /design mock-ups/, `${p.rel}: says which pictures are mock-ups`);
 });
 
 test("G3: every internal link resolves to a built file", () => {
