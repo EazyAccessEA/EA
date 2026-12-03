@@ -306,6 +306,7 @@ function wireForm(form, { flag, fields, errId, sentMsg, confirmedMsg = "" }) {
   };
   // Show a result where the visitor can see it, and give it focus so keyboard and screen-reader users land on it
   const reveal = (el) => {
+    const fold = el.closest("details"); if (fold) fold.open = true; // the email sign-up is folded away until asked for
     if (!el.matches("input,textarea,select,button,a")) el.setAttribute("tabindex", "-1"); // only the status needs it; fields stay in the tab order
     el.scrollIntoView({ block: "center", behavior: still ? "instant" : "smooth" });
     el.focus({ preventScroll: true });

@@ -30,7 +30,6 @@
      "Fast pages that still work for someone arriving from a search link.",
      [
       "farmcompanion",
-      "sagheerah",
       "flintmere",
       "pageperfect"
      ],
@@ -41,7 +40,6 @@
      "For the parts of a page that respond as you use them.",
      [
       "farmcompanion",
-      "sagheerah",
       "flintmere",
       "pageperfect"
      ],
@@ -77,7 +75,6 @@
      "Styles kept next to the markup, so changing one page doesn't break another.",
      [
       "farmcompanion",
-      "sagheerah",
       "flintmere",
       "pageperfect"
      ],
@@ -100,7 +97,6 @@
      "Cloudflare Workers",
      "Pages load from close to whoever's visiting, and one small server handles forms, payments and email.",
      [
-      "sagheerah",
       "deeper",
       "pageperfect",
       "callandconsequence",
@@ -183,14 +179,6 @@
      "#F48120"
     ],
     [
-     "Cloudflare KV",
-     "Remembers which payment messages have been handled, so an order is never processed twice.",
-     [
-      "sagheerah"
-     ],
-     "#F48120"
-    ],
-    [
      "MapLibre",
      "Open-source maps, so a map page doesn't depend on someone else's pricing.",
      [
@@ -207,7 +195,6 @@
      "Stripe",
      "Card details go straight to Stripe and never touch our server.",
      [
-      "sagheerah",
       "flintmere"
      ],
      "#533AFD"
@@ -225,7 +212,6 @@
      "Order and enquiry emails sent from your own domain, without touching your inbox setup.",
      [
       "farmcompanion",
-      "sagheerah",
       "flintmere",
       "pageperfect",
       "site"
@@ -251,7 +237,6 @@
      "Vitest",
      "Tests that fail loudly when a price or a rule changes by mistake.",
      [
-      "sagheerah",
       "flintmere",
       "pageperfect"
      ],

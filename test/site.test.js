@@ -20,7 +20,10 @@ function resolves(href) {
 test("there are real pages, not one long page", () => {
   for (const r of ["/", "/work/", "/how-we-work", "/contact", "/privacy", "/cookies", "/terms", "/terms-of-business"])
     assert.ok(pages.some((p) => routeOf(p.rel) === r), r);
-  assert.equal(pages.filter((p) => p.rel.startsWith("work/") && !p.rel.endsWith("index.html")).length, 6);
+  const projects = pages.filter((p) => /^work\/(?!index)[^/]+\.html$/.test(p.rel)).map((p) => routeOf(p.rel));
+  assert.equal(projects.length, 5);
+  const books = pages.filter((p) => /^work\/[^/]+\/brand\.html$/.test(p.rel)).map((p) => routeOf(p.rel));
+  assert.deepEqual(books.sort(), projects.map((r) => `${r}/brand`).sort(), "one brand book per project");
 });
 
 test("G3: every internal link resolves to a built file", () => {
@@ -119,7 +122,7 @@ test("SEO-C: company number and registered office appear on legal pages only", (
 });
 
 test("SEO-B: each work page describes its project and links to the live site it shows", () => {
-  for (const p of real.filter((p) => /^work\/(?!index)/.test(p.rel))) {
+  for (const p of real.filter((p) => /^work\/(?!index)[^/]+\.html$/.test(p.rel))) {
     const g = ld(p.html)[0]["@graph"];
     const work = g.find((n) => n["@type"] === "CreativeWork");
     const live = p.html.match(/<dt>Live at<\/dt><dd><a[^>]*href="([^"]+)"/)[1];

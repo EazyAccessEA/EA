@@ -75,8 +75,10 @@
 </section>
 
 <section class="signup" aria-labelledby="signup-title">
-  <div class="signup-inner">
-    <div><h2 id="signup-title">Not ready <em>yet?</em></h2><p>Get our shop check by email: the problems we see most often in UK shops, and how to spot them in yours. Then the odd guide and offer. Unsubscribe any time.</p></div>
+  <details>
+    <summary><h2 id="signup-title">Not ready <em>yet?</em></h2> <span>Get our shop check by email instead.</span></summary>
+    <div class="signup-inner">
+    <p>The problems we see most often in UK shops, and how to spot them in yours. Then the odd guide and offer. Unsubscribe any time.</p>
     <form class="signup-form js-form" action="/api/subscribe" method="post" novalidate data-flag="signup" data-sent="Done. Look out for the shop check in your inbox.">
       <div class="field"><label for="s-email">Your email</label><input id="s-email" name="email" type="email" autocomplete="email" placeholder="you@yourshop.co.uk" required maxlength="254"><p class="err" id="e-signup-email" hidden></p></div>
       <div class="cf-turnstile" data-sitekey="0x4AAAAAAGEOOxC8t7rgjb-v" data-theme="dark"></div>
@@ -84,5 +86,6 @@
       <p class="small">We use Klaviyo to send these emails. See our <a href="/privacy">privacy notice</a> for how we keep your address.</p>
       <p class="form-status" role="status" aria-live="polite"></p>
     </form>
-  </div>
+    </div>
+  </details>
 </section>
