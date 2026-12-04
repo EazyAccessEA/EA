@@ -1063,3 +1063,4 @@ div.call{display:block} /* .call is the contact rows' flex line; promises always
   .tool-page .page-head h1{font-size:min(6.1vw,88px);white-space:nowrap}
   .tool-page .page-head .lede{margin:0 0 10px;font-size:20px}
 }
+@media (max-width:820px){.tool-page .page-head{padding-block:2px 12px}.tool-page .page-head-text{gap:8px}.tool-page .page-head h1{font-size:min(9.7vw,64px);white-space:nowrap}.tool-page .page-head .lede{display:none}} /* phones: the shop shows on the first screen; How it works says the same */

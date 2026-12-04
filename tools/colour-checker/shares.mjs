@@ -21,77 +21,58 @@ export function remove(cs, i) {
 
 // Biggest share first. That order decides each colour's job on the page.
 export const ranked = (cs) => cs.map((_, i) => i).sort((a, b) => cs[b].pct - cs[a].pct || a - b);
-export function role(rank, n) {
-  if (rank === 0) return "Background";
-  if (n === 2) return "Photo and button";
-  if (rank === n - 1) return "Buttons";
-  return rank === 1 ? "Photo" : rank === 2 ? "Footer" : "Product";
-}
+export const role = (rank, n) => (rank === 0 ? "Main" : rank === n - 1 ? "Accent" : rank === 1 ? "Second" : "Extra");
 
-// Places the shop's parts on a page W wide. s = shares, biggest first. Every part but the background has an exact area,
-// so the background is exact too: it is whatever is left. Tries the roomiest, shortest page first.
+// Places the example shop's coloured parts on a page W wide. s = shares, biggest first. Every part but the main colour has
+// an exact area, so the main colour is exact too: it is whatever is left. Tries the best-looking arrangement first.
+// split: the headphones get their own panel, when the main colour is small. P: margins. bar: a small accent runs across the top.
 export function layout(s, wide) {
-  const W = wide ? 920 : 350, per = wide ? [3, 2] : [2, 1];
-  for (const [P, max] of [[wide ? 32 : 20, wide ? 1200 : 1600], [12, wide ? 1600 : 2000], [0, 9000]])
-    for (let H = wide ? 820 : 760; H <= max; H += 10)
-      for (const k of per) { const r = fit(s, wide, W, H, P, k); if (r) return r; }
+  for (const [split, P, bar, max] of [[0, 1, 0, 1300], [0, 1, 1, 1300], [0, 0, 0, 1300], [0, 0, 1, 1300], [1, 1, 0, 1700], [1, 1, 1, 1700], [1, 0, 0, 2300], [1, 0, 1, 2300], [0, 0, 0, 9000], [0, 0, 1, 9000]])
+    for (let H = wide ? 820 : 700; H < max; H += 10)
+      for (const per of wide ? [2, 3, 4, 1] : [2, 1]) { const r = fit(s, wide, H, P && (wide ? 16 : 12), per, bar, split); if (r) return r; }
 }
 
-function fit(s, wide, W, H, P, per) {
-  const n = s.length, area = (i) => (s[i] / 100) * W * H, parts = [], two = n === 2;
-  const text = Math.max(P, 20), box = (kind, i, x, y, w, h) => parts.push({ kind, i, x, y, w, h });
-  // Buttons, plus an offer bar across the top when there's more of that colour than a button needs.
-  const last = n - 1, bw = wide ? 190 : W - 2 * text;
-  let bh = wide ? 54 : 50, bar = 0;
-  if (!two) {
-    const a = area(last);
-    if (!wide && a <= bw * 66) bh = a / bw;
-    else bar = (a - bw * bh) / W;
-    if (bh < 44 || (bar && bar < 26)) return null;
-    if (bar) box("bar", last, 0, 0, W, bar);
+function fit(s, wide, H, P, per, bar, split) {
+  const W = wide ? 908 : 350, n = s.length, last = n - 1, parts = [], rows = [], rest = s.map((p) => (p / 100) * W * H);
+  const box = (kind, i, x, y, w, h, size) => parts.push({ kind, i, x, y, w, h, size });
+  const bw = wide ? 190 : 140, bh = wide ? 54 : 48, pad = wide ? 36 : 20;
+  let top = 0, end = H, pic = 0, band = 0;
+  rest[last] -= bw * bh;
+  if (bar) {
+    top = rest[last] / W; rest[last] = 0;
+    if (top < 26 || top > 60) return;
+    box("bar", last, 0, 0, W, top);
   }
-  // Footer, then product rows above it.
-  let end = H;
-  if (n >= 4) {
-    const h = area(2) / W;
-    if (h < (wide ? 60 : 84)) return null;
-    end -= h; box("footer", 2, 0, end, W, h);
+  if (split) { pic = rest[1]; rest[1] = 0; }
+  else if (rest[1] > 0) {
+    band = wide ? 52 : 44;
+    if (rest[1] < 80 * W) band = rest[1] / W;
+    if (band < 30) return;
+    rest[1] -= band * W;
   }
-  const cards = []; for (let i = 3; i < last; i++) cards.push(i);
-  const gap = P ? 10 : 0, rows = [];
-  for (let i = 0; i < cards.length; i += per) rows.push(cards.slice(i, i + per));
-  if (rows.length) end -= P;
-  for (const row of rows.reverse()) {
-    const inner = W - 2 * P - gap * (row.length - 1), sum = row.reduce((t, i) => t + area(i), 0), h = sum / inner;
-    if (h < (wide ? 84 : 72)) return null;
-    end -= h;
+  // Panels fill up from the foot of the page.
+  const left = s.map((_, i) => i).filter((i) => i && rest[i] > 1), gap = P && 12;
+  while (left.length) rows.unshift(left.splice(0, per));
+  for (const row of rows) {
+    const inner = W - 2 * P - gap * (row.length - 1), sum = row.reduce((t, i) => t + rest[i], 0), h = sum / inner;
+    if (h < (wide ? 96 : 72)) return;
+    end -= h + (end === H ? P : gap);
     let x = P;
-    for (const i of row) { const w = (inner * area(i)) / sum; if (w < (wide ? 150 : 110)) return null; box("card", i, x, end, w, h); x += w + gap; }
-    end -= gap;
+    for (const i of row) { const w = (inner * rest[i]) / sum; if (w < (wide ? 150 : 106)) return; box("panel", i, x, end, w, h); x += w + gap; }
   }
-  // The hero: menu, photo panel, headline, line and button.
-  const photo = area(1) - (two ? bw * bh : 0);
-  if (wide) {
-    const top = bar + P, room = end - top - P + (rows.length ? gap : 0);
-    let h = room, w = photo / h;
-    if (w < 260) { w = 260; h = photo / w; }
-    const col = W - P - w - text * 2;
-    if (room < 360 || h < 120 || col < 300) return null;
-    box("photo", 1, W - P - w, top + (room - h) / 2, w, h);
-    const size = Math.min(col / 5.5, 92), th = size * 2 + 120;
-    const y = top + 56 + Math.max(0, (room - 56 - th) / 2);
-    parts.push({ kind: "nav", x: text, y: top, w: col, h: 40 }, { kind: "text", x: text, y, w: col, h: th - bh, size });
-    box("button", last, text, y + th - bh, bw, bh);
-  } else {
-    let h = photo / W, w = W;
-    if (h < 150) { h = 150; w = photo / h; }
-    if (w < 100) return null;
-    const top = bar + 48, free = end - top - h - (148 + bh);
-    if (free < 24) return null;
-    const pad = Math.min(free / 2, 28), y = top + h + pad;
-    parts.push({ kind: "nav", x: text, y: bar, w: W - 2 * text, h: 48 }, { kind: "text", x: text, y, w: W - 2 * text, h: 140, size: 52 });
-    box("photo", 1, W - w, top, w, h);
-    box("button", last, text, y + 148, bw, bh);
-  }
+  if (rows.length) end -= P;
+  if (band) box("band", 1, 0, end -= band, W, band);
+  // The hero takes the rest: menu, headline, button and headphones.
+  const h = end - top, nav = wide ? 76 : 48;
+  let col = W - 2 * pad, room = h, X = wide ? W * 0.47 : W * 0.26, Y = top, w = W - X, size = wide ? 104 : 54;
+  if (split && wide) { w = pic / h; X = W - w; col = X - 2 * pad; size = Math.min(size, col / 3.1); if (w < 280 || col < 250) return; box("pic", 1, X, top, w, h); }
+  if (split && !wide) { room = pic / W; X = 0; w = W; Y = end - room; if (room < 190) return; box("pic", 1, 0, Y, W, room); }
+  const text = size * 1.86, y = wide ? top + nav + (h - nav - text - 28 - bh) / 2 : top + nav - 2;
+  if (!wide && !split) { Y = y + text - 14; room = end - Y; }
+  if (wide ? h < 440 : split ? Y < y + text + 24 + bh : room < 230) return;
+  const d = Math.min(w, room) * 0.98;
+  parts.push({ kind: "nav", x: pad, y: top, w: col, h: nav }, { kind: "text", x: pad, y, w: col, h: text, size });
+  if (d) parts.push({ kind: "pro", x: X + (w - d) / 2, y: Y + (room - d) / 2, w: d, h: d });
+  box("button", last, pad, y + text + (wide ? 28 : 12), bw, bh);
   return { W, H, parts };
 }
