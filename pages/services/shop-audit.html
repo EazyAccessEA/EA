@@ -2,14 +2,14 @@
 <article class="service">
   <header class="page-head">
     <div class="page-head-text">
-      <p class="crumb"><a href="/how-we-work">How we work</a> / The Free Shop Audit</p>
-      <h1>What's costing you <em>orders</em></h1>
+      <p class="crumb"><a href="/#shops">Shops</a> / The Free Shop Audit</p>
+      <h1>What’s costing you <em>orders</em></h1>
       <p class="lede">We check your shop on a phone and send you the problems we find, ranked by our estimate of what each is costing you. Free, with no obligation.</p>
     </div>
     <dl class="facts">
       <div><dt>Price</dt><dd><span class="price">Free</span>No obligation.</dd></div>
       <div><dt>You get</dt><dd>A written list of what we found, with screenshots and a fixed price beside each fix</dd></div>
-      <div><dt>You do</dt><dd>Send us your shop's web address. That's it.</dd></div>
+      <div><dt>You do</dt><dd>Send us your shop’s web address. That’s it.</dd></div>
     </dl>
   </header>
 
@@ -17,7 +17,7 @@
     <div class="story-head">
       <h2 id="why-title">How we <em>check</em></h2>
       <p class="why-sub">We shop the way your customers do: on a phone, page by page, measuring as we go.</p>
-      <p class="why-cost">We've audited 18 shops this way so far.</p>
+      <p class="why-cost">We’ve audited 18 shops this way so far.</p>
     </div>
     <div class="compare">
       <div class="compare-now compare-look">
@@ -32,7 +32,7 @@
       <div class="compare-new">
         <h3>What you get back</h3>
         <ul>
-          <li>Each problem ranked by the sales we think it's costing</li>
+          <li>Each problem ranked by the sales we think it’s costing</li>
           <li>A screenshot of each one</li>
           <li>A fixed price beside each fix</li>
         </ul>
@@ -40,10 +40,20 @@
     </div>
   </section>
 
+<section class="steps" aria-labelledby="steps-title">
+  <div class="steps-head"><h2 id="steps-title">How it <em>works</em></h2><a class="band-cta" href="#form">Get my free audit<span class="dot" aria-hidden="true"><svg viewBox="0 0 10 20" width="9" height="18"><path d="M8.5 1.5L1.5 18.5"/></svg></span></a></div>
+  <ol>
+    <li><h3>You send your shop’s web address</h3><p>We don’t need a login.</p></li>
+    <li><h3>We shop it on a phone</h3><p>Page by page, the way your customers do, measuring as we go.</p></li>
+    <li><h3>You get a written list</h3><p>Each problem has a screenshot, and they’re ranked by what we think they cost you.</p></li>
+    <li><h3>You decide what’s next</h3><p>Ask us to fix it, or keep the list and do it yourself.</p></li>
+  </ol>
+</section>
+
   <section class="story">
     <div class="story-head"><h2>Everything in the audit</h2></div>
     <div class="story-body">
-      <p class="big">Three runs of Google's Lighthouse on your home and product pages, an accessibility check, and a look at your checkout on a phone. We also sign up and leave a full basket, then see which emails arrive.</p>
+      <p class="big">Three runs of Google’s Lighthouse on your home and product pages, an accessibility check, and a look at your checkout on a phone. We also sign up and leave a full basket, then see which emails arrive.</p>
       <p>Then a short written report. If you want the fixes, we can do them in a <a href="/services/shop-fix">5-Day Shop Fix</a>. If not, the report is yours to keep.</p>
     </div>
   </section>
@@ -52,24 +62,24 @@
     <div class="story-head"><h2>Our <em>promise</em></h2></div>
     <div class="story-body">
       <div class="call"><h3>No obligation</h3><p>The audit is free whether or not you buy anything after it.</p></div>
-      <div class="call"><h3>No login needed</h3><p>We look from the outside, the way your customers do. We don't touch your shop.</p></div>
-      <p class="note">Some things only show inside your admin, like payments failing behind the scenes. We'll say where we can't tell from outside.</p>
+      <div class="call"><h3>No login needed</h3><p>We look from the outside, the way your customers do. We don’t touch your shop.</p></div>
+      <p class="note">Some things only show inside your admin, like payments failing behind the scenes. We’ll say where we can’t tell from outside.</p>
     </div>
   </section>
 </article>
 
 <section class="band" id="form" aria-labelledby="band-title">
   <div class="band-inner band-with-form">
-    <div><h2 id="band-title">Start <em>free.</em></h2><p>Send us your shop's web address and we'll do the rest.</p></div>
-    <form class="band-form js-form" action="/api/contact" method="post" novalidate data-flag="audit" data-sent="Got it. We'll look at your shop on a phone and email you the audit." data-confirmed=" We've emailed you a copy of your request.">
+    <div><h2 id="band-title">Start <em>free.</em></h2><p>Send us your shop’s web address and we’ll do the rest.</p></div>
+    <form class="band-form js-form" action="/api/contact" method="post" novalidate data-flag="audit" data-sent="Got it. We’ll look at your shop on a phone and email you the audit." data-confirmed=" We’ve emailed you a copy of your request.">
       <input type="hidden" name="kind" value="audit">
-      <div class="field"><label for="a-shop">Your shop's web address</label><input id="a-shop" name="shop" type="text" inputmode="url" autocomplete="url" placeholder="yourshop.co.uk" required maxlength="253" autocapitalize="off" spellcheck="false"><p class="err" id="e-audit-shop" hidden></p></div>
+      <div class="field"><label for="a-shop">Your shop’s web address</label><input id="a-shop" name="shop" type="text" inputmode="url" autocomplete="url" placeholder="yourshop.co.uk" required maxlength="253" autocapitalize="off" spellcheck="false"><p class="err" id="e-audit-shop" hidden></p></div>
       <div class="field"><label for="a-email">Your email</label><input id="a-email" name="email" type="email" autocomplete="email" placeholder="you@yourshop.co.uk" required maxlength="254"><p class="err" id="e-audit-email" hidden></p></div>
       <div class="cf-turnstile" data-sitekey="0x4AAAAAAGEOOxC8t7rgjb-v" data-theme="light"></div>
       <button class="send" type="submit"><span class="roll">Get my free audit</span><span class="dot" aria-hidden="true"><svg viewBox="0 0 10 20" width="9" height="18"><path d="M8.5 1.5L1.5 18.5"/></svg></span></button>
       <p class="small">We only use these details to do your audit. <a href="/privacy">Privacy notice</a></p>
       <p class="form-status" role="status" aria-live="polite"></p>
-      <noscript><p class="form-status bad">The form's spam check needs JavaScript. You can email <a href="mailto:info@eazyaccess.org">info@eazyaccess.org</a> with your shop's web address instead.</p></noscript>
+      <noscript><p class="form-status bad">The form’s spam check needs JavaScript. You can email <a href="mailto:info@eazyaccess.org">info@eazyaccess.org</a> with your shop’s web address instead.</p></noscript>
     </form>
   </div>
 </section>

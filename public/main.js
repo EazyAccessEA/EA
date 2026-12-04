@@ -42,7 +42,7 @@ if (wa && matchMedia("(pointer: coarse)").matches) {
   for (const a of $$(".talk-pill, .sticky-talk, a.accent[href='/contact']")) {
     a.href = wa;
     a.rel = "noopener";
-    a.setAttribute("aria-label", "Let's talk on WhatsApp");
+    a.setAttribute("aria-label", "Let’s talk on WhatsApp");
   }
 }
 
@@ -174,7 +174,7 @@ if (sticky) {
     entries.forEach((e) => (e.isIntersecting ? seen.add(e.target) : seen.delete(e.target)));
     sticky.classList.toggle("hide", seen.size > 0);
   }, { threshold: 0.15 });
-  [$(".band"), $(".tool-cards"), $(".corridor"), $(".footer")].forEach((el) => el && io.observe(el)); // the footer: it never covers the company details on the legal pages
+  [$(".band"), $(".tool-cards"), $(".tool-mount"), $(".corridor"), $(".footer")].forEach((el) => el && io.observe(el)); // the footer: it never covers the company details on the legal pages
 }
 
 // /work: sliding sheets. Desktop: the open sheet sits in front, the others fold into edges either side.
@@ -387,17 +387,50 @@ if (fm && !still) {
   }
 }
 
-// Home doors: the one you choose grows to fill the screen as the next page loads (styles.css, "Doors").
-let chosen = null;
-$$(".door").forEach((d, i) => d.addEventListener("click", () => { chosen = [d, i]; }));
+// Home doors: the one you choose grows to fill the screen, then the next page opens under it (styles.css, "Doors").
+// The growing happens before the browser leaves, so a slow page never makes it stutter. Browsers that can't carry
+// the sheet across (no pageswap), reduced motion and modified clicks just follow the link.
+let sheet = null;
+const closeSheet = () => {
+  if (!sheet) return;
+  const [el, d] = sheet;
+  sheet = null;
+  el.remove();
+  d.classList.remove("opening");
+  d.style.flexGrow = d.style.viewTransitionName = d.style.viewTransitionClass = "";
+};
+for (const d of $$(".door")) {
+  const warm = () => {
+    if (d.warm) return;
+    d.warm = document.head.appendChild(Object.assign(document.createElement("link"), { rel: "prefetch", href: d.href }));
+  };
+  d.addEventListener("pointerenter", warm);
+  d.addEventListener("focus", warm);
+  d.addEventListener("click", async (e) => {
+    if (still || !("onpageswap" in window) || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    e.preventDefault();
+    if (sheet) return;
+    if (e.detail) d.blur(); // a mouse or finger: nothing left selected when they come back
+    const r = d.getBoundingClientRect(), css = getComputedStyle(d), el = document.createElement("div");
+    el.className = "door-sheet";
+    el.style.background = css.backgroundColor;
+    d.style.flexGrow = css.flexGrow; // hold its width, wherever the pointer goes
+    d.classList.add("opening");
+    document.body.append(el);
+    sheet = [el, d];
+    // start from the part of the panel you can see: the next one overlaps its side (or its foot, on a phone)
+    const n = d.nextElementSibling?.getBoundingClientRect(), beside = n && n.top < r.top + 1;
+    const right = innerWidth - (beside ? n.left : r.right), foot = innerHeight - (n && !beside ? n.top : r.bottom);
+    await el.animate([{ clipPath: `inset(${r.top}px ${right}px ${foot}px ${r.left}px round ${css.borderTopLeftRadius} ${beside ? "0px" : css.borderTopRightRadius} 0px 0px)` }, { clipPath: "inset(0px 0px 0px 0px round 0px 0px 0px 0px)" }],
+      { duration: 560, easing: "cubic-bezier(.65,0,.25,1)" }).finished.catch(() => {});
+    location.href = d.href;
+    setTimeout(closeSheet, 6000); // the page never came: give the home page back
+  });
+}
 addEventListener("pageswap", (e) => {
-  if (!chosen || !e.viewTransition) return;
-  const [d, i] = chosen, main = $("main");
-  d.style.viewTransitionName = "door-" + i;
-  d.style.viewTransitionClass = "door";
-  main.style.viewTransitionName = "scene";
-  chosen = null;
-  const clear = () => { d.style.viewTransitionName = main.style.viewTransitionName = ""; };
-  e.viewTransition.ready.catch(() => {}); // skipped (a fast second click, a hidden tab): the page just loads
-  e.viewTransition.finished.then(clear, clear);
+  if (!e.viewTransition) return;
+  e.viewTransition.ready.catch(() => {}); // skipped (a quick second click, a hidden tab): the page just loads
+  if (!sheet) return;
+  sheet.forEach((el, i) => { el.style.viewTransitionName = "door-up-" + i; el.style.viewTransitionClass = "door-up"; });
 });
+addEventListener("pagehide", closeSheet); // so Back finds the page as it was
