@@ -31,6 +31,56 @@ Skeptic's warnings, which the plan accounts for:
    - WooCommerce leads: a fixed-price migration plan of £240 (4 hours), taken off the build if they go ahead. The build is quoted by stage, with a benchmark of £800–£2,500.
 3. **At handover:** a care plan (£49 / £99 / £149 a month). It's never in the first email.
 
+### Say what the fix changes for the shop (added 4 Dec 2026)
+
+Kai Stone sells websites to trades by explaining the result instead of the feature ([clip](https://www.youtube.com/watch?v=lnVnn0xYW2Q), [interview](https://www.youtube.com/watch?v=mwMQLJ5GoRM)). His income figures are unproven. He says 8 to 12% of his customers cancel each month, mostly because they were a poor fit, so we check the fit before quoting.
+
+#### What shop owners ask for
+
+These are the opening posts behind 61 of our 62 Shopify leads. The other post has been deleted. Only five leads are confirmed as UK shops.
+
+| What they want | Posts |
+|---|---|
+| A named fault or change sorted | 27 |
+| More sales | 15 |
+| First-time visitors who understand and trust the shop | 12 |
+| General opinions | 6 |
+| To be found on Google | 1 |
+
+This only partly supports Stone's idea. Owners with poor sales already know it and want to find the cause. Owners with a fault want it fixed.
+
+The posts don't show why our emails go unanswered. Of the 20 shop emails delivered on 28 November, none has a reply logged, and 17 went to shops that aren't on Shopify. Trust in us may matter too: of 86 complaints in our voice-of-customer research, 53 were about surprise charges, silence or unfinished work. Most were about cheap website sellers and Yell. Keep the fixed price and "one person" promises next to the result.
+
+#### What to say
+
+| Offer | What we do | What changes for the shopper | What it could mean for the shop |
+|---|---|---|---|
+| Shop Fix, £600 | Put Add to basket on the first phone screen | They can buy without hunting for the button | More orders from the same visitors |
+| Shop Care, £199 a month (replaces the care prices above) | Find the page losing the most orders and fix it | Fewer of them get stuck there | More orders from the same visitors |
+
+Say "could", never "will". None of our 18 audits includes a shop's orders or profit, and one good month can be chance.
+
+#### Does it pay for itself?
+
+Before quoting, ask how many orders they get a month and what they keep from each one after product, delivery and payment costs. The profits here are assumptions until a shop gives us real figures.
+
+| Profit per order | Extra orders to cover Shop Fix | Extra orders a month to cover Shop Care | Probably too small for either, below |
+|---|---|---|---|
+| £5 | 120 | 40 | 400 orders a month |
+| £20 | 30 | 10 | 100 orders a month |
+| £60 | 10 | 4 | 34 orders a month |
+
+The last column guesses that orders rise by 10% and that Shop Fix pays for itself in three months. Below the line, tell the owner it may not pay for itself and let them decide. Skip this check when they only want a named fault fixed.
+
+#### Line to test
+
+> On a phone, your Add to basket button is [measured number] screens down. I'd put it on the first screen. That could mean more orders from the visitors you already have.
+
+Only send it to a shop where we've measured the button below the first screen. Otherwise, use that shop's own finding and what fixing it could change.
+
+- Not run: show the line to five online shop owners and ask what they'd get. It fails if fewer than four name the right result.
+- Not run: use it, or the shop's own version, in the next 25 shop emails. It fails if fewer than 3 reply.
+
 ## Weekly routine (about 5 hours, sending as a habit, not a decision)
 
 | Day | Time | What |
