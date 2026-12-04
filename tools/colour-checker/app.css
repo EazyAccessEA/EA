@@ -1,63 +1,79 @@
-/* Colour checker: an example shop in the visitor's colours, with a card for each colour. Uses the site's tokens from styles.css. */
-.tool-mount{padding-inline:20px;min-height:calc((100vw - 40px)*2.23 + 320px)} /* holds the space until React arrives, so nothing moves */
-.tool-page{padding-bottom:clamp(64px,7vw,96px)}
+/* Colour checker: an example shop in the visitor's colours, with a stack of colour cards. Uses the site's tokens from styles.css. */
+.tool-mount{padding-inline:20px;min-height:calc((100vw - 40px)*2.49 + 350px)} /* holds the space until React arrives, so nothing moves */
 @media (min-width:821px){.tool-mount{padding-inline:var(--gut)}}
+.tool-page{padding-bottom:clamp(64px,7vw,96px)}
 .cc{position:relative;color:var(--ink);font-family:var(--body)}
 .cc :focus-visible{outline:2px solid currentColor;outline-offset:2px}
 .cc button{font:inherit;color:inherit;cursor:pointer}
 
 /* The shop. Sizes are in cqw, so it's one drawing at any width. Its words are decoration, hence content with empty alt text. */
-.cc-shop{position:relative;container-type:inline-size;overflow:hidden;border-radius:24px;font-size:16px;line-height:1.3}
-.cc-shop>div{position:absolute;overflow:hidden}
-.cc-shop>div::before,.cc-shop>div::after{flex:none}
-.cc-nav::before,.cc-text::before,.cc-footer::before,.cc-shop .cc-card::before{font-family:var(--display);font-weight:600;letter-spacing:-.025em;line-height:1}
-.cc-bar{display:grid;place-items:center;font-weight:500;font-size:15px}
-.cc-bar::before{content:"Free delivery on every box"/""}
-.cc-shop .cc-nav{overflow:visible}
-.cc-nav,.cc-footer{display:flex;align-items:center;justify-content:space-between;gap:16px}
-.cc-nav::before{content:"Windfall"/"";font-size:26px;line-height:1.2}
-.cc-nav::after{content:"Basket"/""}
-.cc-shop .cc-text{overflow:visible}
-.cc-text::before{content:"Proper apples, to your door"/"";display:block;letter-spacing:-.035em;line-height:.95;text-wrap:balance}
-.cc-text::after{content:"Picked on Monday, with you by Thursday."/"";display:block;margin-top:12px;font-size:min(16px,4.5cqw)}
-.cc-button{display:grid;place-items:center;border-radius:999px;font-weight:600;font-size:17px}
-.cc-button::before{content:"Choose a box"/""}
-.cc-photo::before{content:""/"";position:absolute;inset:4%;background:var(--apples) 50%/contain no-repeat}
-.cc-photo.is-in,.cc-shop .cc-card.is-in{border-radius:clamp(14px,2cqw,20px)}
-.cc-shop .cc-card{padding:clamp(12px,2.2cqw,22px)}
-.cc-shop .cc-card::before{display:block}
-.cc-shop .is-small{display:flex;align-items:center;padding-block:0}
-.cc-card.p0::before{content:"Pumpkins"/""}.cc-card.p1::before{content:"Send a box to a friend"/""}.cc-card.p2::before{content:"Cider"/""}.cc-card.p3::before{content:"Recipes"/""}.cc-card.p4::before{content:"Gift cards"/""}.cc-card.p5::before{content:"Visit us"/""}
-.cc-shop .cc-card.p0:not(.is-small)::after{content:""/"";position:absolute;inset:38% 8% 7%;background:var(--pumpkin) 100%/contain no-repeat}
-.cc-footer{padding:0 max(20px,3.4cqw)}
-.cc-shop .cc-footer::before{content:"Come and pick your own"/"";flex:0 1 auto}
-.cc-footer::after{content:"Find us"/"";font-size:16px}
+.cc-web{border-radius:22px;overflow:hidden;background:var(--white)}
+.cc-web::before{content:"yourshop.co.uk"/"";display:grid;place-items:center;height:28px;font-size:14px;color:var(--text-3)}
+.cc-shop{position:relative;container-type:inline-size;overflow:hidden;line-height:1.3}
+.cc-shop>div{position:absolute}
+.cc-shop,.cc-shop>div,.cc-pro i{transition:background-color .35s var(--ease),color .35s}
+.cc-nav::before,.cc-text,.cc-panel{font-family:var(--display);font-weight:600;letter-spacing:-.025em;line-height:1.02}
+.cc-bar{display:grid;place-items:center}.cc-bar::before{content:"Free returns for 60 days"/""}
+.cc-nav,.cc-band{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.cc-nav{z-index:1}
+.cc-nav::before{content:"Hushed"/"";font-size:26px}
+.cc-nav::after{content:"Basket"/"";font-size:16px}
+.cc-text{z-index:1;letter-spacing:-.04em;line-height:.93}.cc-text::before{content:"Turn the\A train off"/"";white-space:pre}
+.cc-button{z-index:1;display:grid;place-items:center;border-radius:999px;font-weight:600}.cc-button::before{content:"Pick a colour"/"";font-size:16px}
+.cc-band{overflow:hidden;padding:0 max(20px,4cqw);font-weight:500;white-space:nowrap}
+.cc-band::before{content:"40 hours a charge"/"";font-size:16px}.cc-band::after{content:"Parts you can replace"/"";font-size:16px}
+.cc-panel{overflow:hidden;border-radius:clamp(14px,2.2cqw,20px);padding:clamp(12px,2.8cqw,26px)}
+.cc-panel::before{position:relative;z-index:1;display:block;max-width:6.2em;text-wrap:balance}
+.cc-panel.p1::before{content:"Soft enough for a whole day"/""}.cc-panel.p2::before{content:"Folds flat"/""}.cc-panel.p3::before{content:"Spare cushions"/""}.cc-panel.p4::before{content:"Repairs"/""}.cc-panel.p5::before{content:"Gift wrap"/""}.cc-panel.p6::before{content:"Try a pair"/""}.cc-panel.p7::before{content:"Stands"/""}.cc-panel.p8::before{content:"Help"/""}.cc-panel.p0::before{content:"Out today"/""}
 
-/* The colour cards. Phones: one card at the foot of the screen, with a row of colours to pick from. */
+/* The headphones: one grey render lights flat colour. Layers: floor shadow, then shells, cushions, trim, steel and the light. */
+.cc-pro i,.cc-pro u{position:absolute;inset:0}
+.cc-pro u{isolation:isolate}
+.cc-pro>i{background:var(--shadow) 0/100% 100%;opacity:.55}
+.cc-pro u i{-webkit-mask:var(--m) 0/100% 100%;mask:var(--m) 0/100% 100%}
+.cc-pro u i:nth-child(1){--m:var(--shade);background-color:var(--a)}
+.cc-pro u i:nth-child(2){--m:var(--second);background-color:var(--b)}
+.cc-pro u i:nth-child(3){--m:var(--accent-part);background-color:var(--c)}
+.cc-pro u i:nth-child(4){--m:var(--metal);background-color:#CFCFD2}
+.cc-pro u i:nth-child(5){-webkit-mask:none;mask:none;background:var(--shade) 0/100% 100%;mix-blend-mode:hard-light}
+/* In a panel: the whole pair, standing at the foot (a short panel cuts it off below), in the other colour combination. */
+.cc-panel:has(.cc-pro){container-type:size}
+.cc-panel .cc-pro{position:absolute;right:1cqw;top:max(6cqh,100cqh - 61cqw);width:60cqw;aspect-ratio:1}
+.cc-panel .cc-pro u i:nth-child(1){background-color:var(--c)}
+.cc-panel .cc-pro u i:is(:nth-child(2),:nth-child(3)){background-color:var(--a)}
+
+/* The colour cards: a stack, with the open one in front. Phones: it stays at the foot of the screen. */
 .cc-dock{position:sticky;bottom:0;z-index:5;margin:0 -20px;padding:12px 20px calc(12px + env(safe-area-inset-bottom));background:var(--ground)}
-.cc-row{display:flex;gap:5px;margin-bottom:10px}
-.cc-dot{flex:1;min-width:0;height:44px;padding:0;border:0;border-radius:12px;box-shadow:inset 0 0 0 1px rgb(20 20 22/.14)}
-.cc-dot[aria-pressed=true]{box-shadow:inset 0 0 0 3px var(--ink),inset 0 0 0 5px var(--white)}
-.cc .cc-add{flex:none;height:44px;padding:0 18px;border:0;border-radius:12px;background:var(--pill);color:#F3F3F1;font-weight:500;font-size:17px}
-.cc-add span{display:none}
-.cc-cards{list-style:none;margin:0;padding:0}
-.cc-cards .cc-card{position:relative;overflow:hidden;display:none;grid-template-columns:1fr auto;align-items:center;gap:4px 12px;min-height:158px;padding:14px 16px;border-radius:24px;box-shadow:inset 0 0 0 1px rgb(20 20 22/.08);align-content:start}
-.cc-cards .is-on{display:grid}
-.cc-cards .cc-card::after{content:attr(data-code)/"";position:absolute;left:12px;bottom:-.24em;font:600 clamp(60px,21vw,84px)/1 var(--display);letter-spacing:-.04em;white-space:nowrap;opacity:.14;pointer-events:none}
-.cc-hex{min-width:0;width:100%;height:44px;padding:0;border:0;background:none;color:inherit;font:600 clamp(22px,7.1vw,28px)/1 var(--display);letter-spacing:-.02em;text-transform:uppercase}
-.cc-step{display:flex;align-items:center}
-.cc-step output{width:58px;text-align:center;font-weight:600;font-size:21px;font-variant-numeric:tabular-nums}
+.cc-cards{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.cc-cards li{position:relative;margin:0 calc(var(--d)*min(8px,24px/var(--n))) -22px;padding-bottom:22px;border-radius:22px;box-shadow:0 -6px 20px rgb(11 11 12/.14)}
+.cc-cards :is(li:first-child:not(.is-on),.is-on:first-child+li){box-shadow:none}
+.cc-cards .is-on{order:1;z-index:1;/* Safari paints by page order, not by order */margin:0;padding:0 18px 14px;min-height:132px;overflow:hidden;display:grid;grid-template-columns:1fr auto;align-items:center}
+.cc .cc-tab{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;height:44px;padding:0 18px;border:0;border-radius:22px;background:none;font:600 20px/1 var(--display);letter-spacing:-.02em;text-align:left}
+.cc-tab b{font-weight:600;white-space:nowrap}
+.is-on .cc-tab{height:60px;padding:0;font-size:min(6.6vw,26px)}.is-on .cc-tab span{display:none}
+.cc-open{display:contents}
+.cc-step{display:flex;align-items:center;grid-area:1/2}
+.cc-step output{width:54px;text-align:center;font-weight:600;font-size:20px;font-variant-numeric:tabular-nums}
 .cc-step button{display:grid;place-items:center;width:44px;height:44px;padding:0;border:1px solid currentColor;border-radius:99px;background:none}
 .cc-step button[aria-disabled=true]{opacity:.4}
 .cc-step button::before{content:"";width:14px;height:14px;background:linear-gradient(currentColor,currentColor) 50%/100% 2px no-repeat}
 .cc-step button:last-child::before{background:linear-gradient(currentColor,currentColor) 50%/100% 2px no-repeat,linear-gradient(currentColor,currentColor) 50%/2px 100% no-repeat}
-.cc-say{margin:0;font-size:15px;line-height:20px}
-.cc-say b{display:block;font-weight:600}
-.cc-acts{display:flex;gap:16px;font-size:15px}
+.cc-say{grid-column:1/-1;order:3;margin:0;font-size:15px;line-height:20px}
+.cc-acts{grid-column:1/-1;order:2;display:flex;align-items:center;gap:16px;font-size:16px}
+.cc-hex{flex:1;min-width:0;height:32px;padding:0;border:0;border-radius:4px;background:none;color:inherit;font:600 16px/1 var(--body);text-transform:uppercase}
 .cc-acts button,.cc-pick{display:grid;place-items:center;min-height:32px;padding:0;border:0;background:none;text-decoration:underline;text-underline-offset:3px}
-.cc-pick{position:relative;cursor:pointer}
+.cc-pick{position:relative}
 .cc-pick input{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;opacity:0;cursor:pointer}
 .cc-pick:focus-within{outline:2px solid currentColor;outline-offset:2px;border-radius:4px}
+.cc .cc-more{display:none;height:56px;margin-top:20px;padding:0 28px;border:0;border-radius:99px;background:var(--pill);color:#F3F3F1;font-weight:500;font-size:17px}
+
+/* More than four colours on a phone: the closed cards become a row of swatches. */
+@media (max-width:1023px){
+  .is-many{flex-flow:row wrap;gap:10px 5px}
+  .is-many li:not(.is-on){flex:1;min-width:0;margin:0;padding:0;border-radius:12px;box-shadow:inset 0 0 0 1px rgb(20 20 22/.14)}
+  .is-many li:not(.is-on) .cc-tab{padding:0;font-size:0;border-radius:12px}
+  .is-many .is-on{flex:1 0 100%}
+}
 
 .cc-all{margin-top:24px;border-top:1px solid var(--rule)}
 .cc-all summary{padding:16px 0;font-weight:500;font-size:18px;cursor:pointer}
@@ -69,20 +85,25 @@
 .cc-sample::after{content:attr(data-t)/"";font:600 20px/1 var(--display)}
 
 @media (min-width:700px){.tool-mount{min-height:calc((100vw - 40px)*.9 + 320px)}}
-@media (max-width:1023px) and (max-height:740px){.cc-cards .cc-card{min-height:124px}.cc-cards .cc-card::after{bottom:-.52em}} /* short screens: leave room for the shop */
+@media (max-width:1023px) and (max-height:780px){ /* short screens: leave room for the shop */
+  .cc-cards .is-on{min-height:122px}
+  .cc-cards:not(.is-many) li:not(.is-on) .cc-tab{height:36px;font-size:18px}
+}
+@media (min-width:700px){.tool-mount{min-height:calc((100vw - 40px)*.91 + 350px)}}
 @media (min-width:1024px){
-  .tool-mount{min-height:max(960px,calc((100vw - 2*var(--gut) - 452px)*.9 + 80px))}
-  .cc{display:grid;grid-template-columns:420px 1fr;gap:0 32px;align-items:start}
-  .cc-dock{order:-1;position:static;margin:0;padding:0;display:flex;flex-direction:column}
-  .cc-shop{position:sticky;top:96px}
-  .cc-dot{display:none}
-  .cc-row{order:1;margin:12px 0 0}
-  .cc .cc-add{height:48px;padding:0 24px;border-radius:99px}
-  .cc-add span{display:inline}
-  .cc-cards{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-  .cc-cards .cc-card{display:flex;flex-direction:column;align-items:stretch;gap:6px;min-height:258px;padding:14px 16px}
-  .cc-cards .cc-card::after{font-size:46px}
-  .cc-hex{height:36px}
-  .cc-step{justify-content:space-between}
+  .tool-mount{min-height:max(760px,calc((100vw - 2*var(--gut) - 452px)*.91 + 130px))}
+  .cc{display:grid;grid-template-columns:420px minmax(0,1fr);gap:0 32px;align-items:start}
+  .cc-dock{order:-1;position:sticky;top:96px;bottom:auto;margin:0;padding:0;background:none}
+  .cc-web{box-shadow:0 30px 70px rgb(11 11 12/.14)}.cc-web::before{height:44px;font-size:15px}
+  .cc-cards li{margin:0 calc(var(--d)*min(15px,48px/var(--n))) -30px;padding-bottom:30px;border-radius:28px;box-shadow:0 -10px 30px rgb(11 11 12/.18)}
+  .cc .cc-tab{height:min(72px,calc(400px/var(--n)));padding:0 26px;border-radius:28px;font-size:min(30px,calc(200px/var(--n)))}
+  .cc-cards .is-on{display:block;min-height:350px;padding:26px 28px}
+  .cc .is-on .cc-tab{height:auto;padding:0;font-size:40px}.is-on .cc-tab b{white-space:normal}
+  .cc-say{margin-top:6px;font-size:17px;line-height:24px}
+  .cc-step{justify-content:space-between;margin:20px 0}.cc-step button{width:52px;height:52px}.cc-step output{width:auto;font:600 64px/1 var(--display);letter-spacing:-.03em}
+  .cc-acts{font-size:17px}.cc-hex{font-size:17px}.cc-acts .cc-add{display:none}
+  .cc-cards .is-on::after{content:attr(data-name)/"";position:absolute;left:22px;bottom:-.24em;font:600 92px/1 var(--display);letter-spacing:-.04em;white-space:nowrap;opacity:.14;pointer-events:none}
+  .cc .cc-more{display:block}
   .cc-all{margin-top:40px}
 }
+@media (prefers-reduced-motion:reduce){.cc-shop,.cc-shop>div,.cc-pro i{transition:none}}
