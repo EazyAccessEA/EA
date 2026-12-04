@@ -1,7 +1,7 @@
 // Wraps each page fragment in pages/ with the shared head, header, menu and footer, and writes public/.
 // A fragment starts with <!--{json}--> : title, description, nav (work|how|contact), main (class),
 // turnstile (bool), sticky (default true), draw (bool, home wordmark),
-// cta ({label, href}: the header pill and phone sticky bar; default "Let's talk" to /contact).
+// cta ({label, href}: the header pill and phone sticky bar; default "Let’s talk" to /contact).
 import { readdirSync, readFileSync, writeFileSync, mkdirSync, statSync } from "node:fs";
 import { join, dirname, relative } from "node:path";
 import { createHash } from "node:crypto";
@@ -27,7 +27,7 @@ const FOOT_MARK = `<div class="foot-mark" aria-hidden="true"><svg viewBox="0 -70
 
 const BAND = `<section class="band" aria-labelledby="band-title">
   <div class="band-inner">
-    <div><h2 id="band-title">Let's <em>talk.</em></h2><p>Tell us what you need. The person who'd build your site reads it and replies.</p></div>
+    <div><h2 id="band-title">Let’s <em>talk.</em></h2><p>Tell us what you need. The person who’d build your site reads it and replies.</p></div>
     <div class="band-actions"><a class="band-cta" href="/contact"><span class="roll">Start a project</span>${dot(9, 18)}</a><a class="band-email" href="mailto:info@eazyaccess.org">info@eazyaccess.org</a></div>
   </div>
 </section>`;
@@ -160,7 +160,7 @@ ${beacon}</head>
   <nav class="nav-pill" aria-label="Main">
     <span class="nav-ind" aria-hidden="true"></span><a class="roll" href="/work/"${cur(m, "work")}>Work</a><a class="roll" href="/services/shop-audit"${cur(m, "shops")}>Shops</a><a class="roll" href="/how-we-work"${cur(m, "how")}>How we work</a><a class="roll" href="/contact"${cur(m, "contact")}>Contact</a>
   </nav>
-  <a class="talk-pill" href="${m.cta?.href || "/contact"}"><span class="roll">${m.cta?.label || "Let's talk"}</span>${dot()}</a>
+  <a class="talk-pill" href="${m.cta?.href || "/contact"}"><span class="roll">${m.cta?.label || "Let’s talk"}</span>${dot()}</a>
   <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu<span class="burger" aria-hidden="true"><i></i><i></i></span></button>
 </header>
 
@@ -173,7 +173,7 @@ ${beacon}</head>
     <a href="/work/" style="--i:0"><span class="t">Work</span> <small>five sites</small></a>
     <a href="/services/shop-audit" style="--i:1"><span class="t">Shops</span> <small>free audit</small></a>
     <a href="/how-we-work" style="--i:2"><span class="t">How we work</span></a>
-    <a href="/contact" class="accent" style="--i:3"><span class="t">Let's talk</span></a>
+    <a href="/contact" class="accent" style="--i:3"><span class="t">Let’s talk</span></a>
   </nav>
   <div class="menu-foot">
     <p class="status" data-status style="--i:3">UK time</p>
@@ -184,7 +184,7 @@ ${beacon}</head>
 
 <main id="main"${m.main ? ` class="${m.main}"` : ""}>
 ${body.trim()}
-${m.sticky === false ? "" : `<a class="sticky-talk" href="${m.cta?.href || "/contact"}">${m.cta?.label || "Let's talk"}${dot(9, 18)}</a>\n`}</main>
+${m.sticky === false ? "" : `<a class="sticky-talk" href="${m.cta?.href || "/contact"}">${m.cta?.label || "Let’s talk"}${dot(9, 18)}</a>\n`}</main>
 
 <footer class="footer">
   <div class="foot-top">
