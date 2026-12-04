@@ -1,56 +1,77 @@
-# Directory profiles: draft, 27 Nov 2026
+# Directory listings, 4 December 2026
 
-For Clutch, DesignRush, GoodFirms, Sortlist and the Shopify Partner Directory. Every claim maps to CLAUDE.md or a live work page. No price is published (owner, 27 Nov 2026), no clients are claimed, no reviews are invented.
+Text to paste into Bing Places, Clutch, DesignRush, GoodFirms, Sortlist and the Shopify Partner Directory. FreeIndex has its own text in `inventory/freeindex/profile.md`, because it doesn't want copy repeated from elsewhere.
 
-## Shared facts
+Leave price fields blank. If a directory won't accept that, stop and decide before you publish. Leave reviews empty until a paying client writes one.
 
-| Field | Value |
+## Details
+
+| Field | What to enter |
 |---|---|
 | Name | eazy/access |
-| Legal name (where asked) | EAZY ACCESS LTD, registered in England and Wales, company number 13205428 |
+| Legal name, if asked | EAZY ACCESS LTD, company number 13205428, registered in England and Wales |
 | Website | https://eazyaccess.org |
 | Location | United Kingdom |
+| Address | Hide it if you can. Don't use Shelton Street: it's the registered office, not where you work |
+| Hours | Monday to Friday, 09:00 to 17:00 |
 | Team size | 1 |
-| Languages | English |
-| Hourly rate / minimum project | Leave blank or "Not listed". If a directory makes it required, ask the owner first |
-| Services | Web design, web development, ecommerce (Shopify), Shopify migration, custom web applications |
-| Industries | Small business, retail and ecommerce, food |
+| Language | English |
+| Services | Web design, web development, Shopify, moving shops to Shopify, web tools |
+| Industries | Small business, retail, food |
+| Logo and cover | `inventory/gbp/logo-1024.png` and `inventory/gbp/cover-1024x576.png` |
 
-## Tagline (under 60 characters)
+## Tagline
 
-> A one-person UK studio that designs and builds websites
+```text
+A one-person UK studio for websites, shops and web tools
+```
 
-## Short description (about 250 characters)
+## Short description
 
-> eazy/access is a one-person UK studio that designs and builds websites, online shops and web tools. The person who answers your email is the person who builds your site. You own the domain, hosting and logins from day one.
+```text
+eazy/access is a one-person UK studio that designs and builds websites, Shopify shops and web tools. The person who answers your email builds your site. If you already have a shop, start with a free audit of what's costing you orders.
+```
 
 ## Long description
 
-> eazy/access is a small UK studio that designs and builds websites, online shops and web tools. It is one person: whoever replies to your email is the person building your site.
->
-> Before work starts, the price for each stage and the launch date are agreed in writing, and nothing extra is added unless you agree to it first. Your domain, hosting and logins are in your name from day one.
->
-> We move shops from WooCommerce, Wix or Squarespace to Shopify, build sites on Cloudflare Workers, and make custom web tools for jobs a website can't do. Every page is checked on a small phone before it is called finished.
->
-> The portfolio is six of our own live products, each with its own page at eazyaccess.org/work.
+```text
+eazy/access is a UK web studio run by one person. Whoever answers your first email also builds your site.
 
-## Portfolio entries
+We make websites, Shopify shops and web tools for small businesses. If you already have a shop, you can start with a free audit. We go through the shop on a phone and send you a written list of problems, ranked by what we think each one is costing you. Every problem has a screenshot, and every fix has a fixed price. You can ask us to do the work or keep the list and do it yourself.
 
-| Project | Type | Live at | One line |
+On Shopify, the 5-Day Shop Fix deals with the three problems most likely to be costing you orders. Shop Care then reads your shop's numbers each month and fixes whatever is losing you the most. We also move shops to Shopify from WooCommerce, Wix or Squarespace.
+
+The price for each stage and the launch date are agreed in writing before work starts, and nothing extra is added unless you agree to it in writing. Your domain, hosting and logins are yours from day one. If we build your Shopify shop in our development store, we hand it over before launch, and your agreement says so.
+
+Our portfolio is five sites of our own, all live. You can read how each one was made at eazyaccess.org/work.
+```
+
+## Portfolio
+
+| Project | Type | Link | Description |
 |---|---|---|---|
-| Farm Companion | Website | https://www.farmcompanion.co.uk | A map of UK farm shops |
-| Sagheerah | Online shop | https://shop.sagheerah.com | Modest wear for girls and women, with a size-and-cloth picker and a Stripe checkout |
-| Flintmere | Shopify tool | https://flintmere.com | Checks a Shopify catalogue for UK food businesses, including barcode check digits |
-| deeper.tools | Web tool | https://deeper.tools | A free skill for AI coding tools that keeps a task the size it was given |
-| PagePerfect | Journal | https://pageperfect.studio | Essays on typography and book layout, every disputed claim graded against its sources |
-| Call and Consequence | Website | https://callandconsequence.com | A documentary film site with every figure linked to its source |
+| Farm Companion | Website | https://www.farmcompanion.co.uk | A map of UK farm shops and what's in season. |
+| Flintmere | Shopify tool | https://flintmere.com | Finds the wrong barcodes in Shopify food shops that get Google Shopping listings disapproved. |
+| deeper.tools | Web tool | https://deeper.tools | A free skill for AI coding tools that rewrites a task into the version an expert would ask for. |
+| PagePerfect | Journal | https://pageperfect.studio | Essays on typography and book layout, with sources for every claim that could be argued. |
+| Call and Consequence | Website | https://callandconsequence.com | Illustrated films about business decisions, with every figure linked to its source. |
 
-Case-study link for each: https://eazyaccess.org/work/<slug> (farmcompanion, sagheerah, flintmere, deeper, pageperfect, callandconsequence).
+Case studies, in the same order:
 
-## Per directory
+```text
+https://eazyaccess.org/work/farmcompanion
+https://eazyaccess.org/work/flintmere
+https://eazyaccess.org/work/deeper
+https://eazyaccess.org/work/pageperfect
+https://eazyaccess.org/work/callandconsequence
+```
 
-- **Clutch:** profiles rank on verified client reviews, which we don't have yet. List anyway so the profile exists, and leave the reviews section empty. Don't ask friends for reviews.
-- **DesignRush:** free basic listing. Pick "Website design" and "Ecommerce development".
-- **GoodFirms:** free listing. Category "Web design", plus "Shopify development".
-- **Sortlist:** free profile. Choose "Web design" and "E-commerce".
-- **Shopify Partner Directory:** use the existing partner account. Services: "Store build or redesign", "Store migration". Use the short description. Link the Moving your shop page: https://eazyaccess.org/services/moving-your-shop. The directory may require completed client stores before it lists you; check that rule when you open it.
+## Where to list, in order
+
+1. **Bing Places:** choose the option to import from Google Business Profile if it's offered. Otherwise use the details above and the short description, with "Web designer" as the category.
+2. **FreeIndex:** use `inventory/freeindex/profile.md`.
+3. **Sortlist:** you already have a profile. Replace its text and remove Sagheerah if it's there.
+4. **Clutch:** choose "Web design". Profiles rank on client reviews, so expect little from it until you have one.
+5. **DesignRush:** take the free listing. Choose "Website design" and "Ecommerce development".
+6. **GoodFirms:** take the free listing. Choose "Web design" and "Shopify development".
+7. **Shopify Partner Directory:** use your existing partner account and link to https://eazyaccess.org/services/moving-your-shop. It may want finished client shops first, so check its rules.
