@@ -1,5 +1,5 @@
 {
- "_": "Tools section on the home page. build.mjs renders it into <!--#tools-->. 'used' lists project slugs from the research notes in inventory/work/ ('site' = this site). Check a new entry against the project's repo before adding it. The fourth field is the brand colour (space-separated stops for a gradient), taken from each company's own logo file or brand page on 17 Nov 2026; Paper publishes none, so #EDEBE1 is a placeholder. Astro uses its dark mark, because no text colour passes 4.5:1 on its red-to-pink gradient.",
+ "_": "Tools section on the home page. build.mjs renders it into <!--#tools-->. 'used' lists project slugs from the research notes in inventory/work/ ('site' = this site). Check a new entry against the project’s repo before adding it. The fourth field is the brand colour (space-separated stops for a gradient), taken from each company’s own logo file or brand page on 17 Nov 2026; Paper publishes none, so #EDEBE1 is a placeholder. Astro uses its dark mark, because no text colour passes 4.5:1 on its red-to-pink gradient.",
  "groups": [
   [
    "Design",
@@ -72,7 +72,7 @@
     ],
     [
      "Tailwind",
-     "Styles kept next to the markup, so changing one page doesn't break another.",
+     "Styles kept next to the markup, so changing one page doesn’t break another.",
      [
       "farmcompanion",
       "flintmere",
@@ -95,7 +95,7 @@
    [
     [
      "Cloudflare Workers",
-     "Pages load from close to whoever's visiting, and one small server handles forms, payments and email.",
+     "Pages load from close to whoever’s visiting, and one small server handles forms, payments and email.",
      [
       "deeper",
       "pageperfect",
@@ -180,7 +180,7 @@
     ],
     [
      "MapLibre",
-     "Open-source maps, so a map page doesn't depend on someone else's pricing.",
+     "Open-source maps, so a map page doesn’t depend on someone else’s pricing.",
      [
       "farmcompanion"
      ],
@@ -220,7 +220,7 @@
     ],
     [
      "Turnstile",
-     "A spam check on forms that doesn't make people solve puzzles.",
+     "A spam check on forms that doesn’t make people solve puzzles.",
      [
       "farmcompanion",
       "flintmere",
@@ -256,7 +256,7 @@
     ],
     [
      "Sentry",
-     "Tells us when something breaks for a visitor, so they don't have to.",
+     "Tells us when something breaks for a visitor, so they don’t have to.",
      [
       "flintmere"
      ],

@@ -81,12 +81,11 @@ body:has(.menu:not([hidden])){background:var(--pill)}body:has(.menu:not([hidden]
 .status.open::before{background:#2FA36B}
 
 /* Hero */
-.hero{position:relative;overflow:clip;min-height:calc(100svh - 91px);padding:24px var(--gut) 16px;display:grid;grid-template-columns:minmax(0,470px) 1fr auto;grid-template-rows:auto 1fr auto;column-gap:24px}
-.intro{grid-column:1;grid-row:2;align-self:start;margin-top:22px;max-width:380px;font-size:18px;line-height:1.45;position:relative;z-index:2}
+.hero{position:relative;overflow:clip;padding:24px var(--gut) 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:clamp(32px,4vw,56px) 24px}
+.intro{align-self:end;margin-bottom:10px;font-size:clamp(18px,1.4vw,20px);line-height:1.5;position:relative;z-index:2}
 .intro strong{font-weight:500}
-.tag{grid-column:3;grid-row:1;font-size:18px}
-.hero h1{grid-column:1;grid-row:1;align-self:start;margin-top:40px;font-size:clamp(44px,4.6vw,66px);line-height:.98;position:relative;z-index:2}
-.giant{grid-column:1/-1;grid-row:3;width:100%;position:relative;z-index:1;overflow:visible} /* hero = first screen under the 91px header; 16px keeps the y's descender above the fold */
+.hero h1{font-size:clamp(44px,6.1vw,88px);line-height:1;position:relative;z-index:2}
+.giant{grid-column:1/-1;width:100%;height:auto;position:relative;z-index:1;overflow:visible} /* sized to its content, so the first panel is on the first phone screen (owner, 3 Dec 2026) */
 .hero>:not(.hero-grid){position:relative;z-index:1}
 /* Slash grid (main.js, after 21st.dev Grid Pulse): columns lean at the slash's 22.1°; lit cells fade by opacity only */
 .hero-grid{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;-webkit-mask-image:linear-gradient(#000 75%,transparent);mask-image:linear-gradient(#000 75%,transparent)}
@@ -496,11 +495,10 @@ div.call:last-child{border-bottom:1px solid var(--rule)}
   .menu-btn{display:flex}
   .site-header{padding:12px 12px 12px 20px}
   .wordmark img{width:117px}
-  .hero{grid-template-columns:1fr;grid-template-rows:auto auto 1fr;min-height:calc(100svh - 68px);padding:20px 20px 94px} /* 94px = the Let's talk bar (58 + 14) plus 22px of air: the wordmark sits just above it, toolbars or not (svh) */
-  .tag{display:none}
-  .hero h1{grid-row:1;margin-top:20px;font-size:46px}
-  .intro{grid-row:2;margin-top:14px;font-size:17px}
-  .giant{grid-row:3;align-self:end;height:auto;margin:32px 0 0}
+  .hero{grid-template-columns:minmax(0,1fr);gap:0;padding:8px 20px 20px}
+  .hero h1{font-size:46px}
+  .intro{margin:12px 0 0;font-size:17px;line-height:1.45}
+  .giant{margin:26px 0 0}
   .hero-grid{-webkit-mask-image:linear-gradient(#000 88%,transparent);mask-image:linear-gradient(#000 88%,transparent)}
   .section-head{flex-direction:column;align-items:flex-start;gap:12px;margin-bottom:28px}
   .band{padding:0 var(--gut) 8px}
@@ -619,7 +617,12 @@ div.call:last-child{border-bottom:1px solid var(--rule)}
   @view-transition{navigation:auto}
   .site-header{view-transition-name:header}
   .sticky-talk{view-transition-name:talk}
-  ::view-transition-old(root),::view-transition-new(root){animation-duration:.22s;animation-timing-function:var(--ease)}
+  /* One page goes, then the next comes: never both sets of words at once */
+  ::view-transition{background:var(--ground)}
+  ::view-transition-old(root){animation:page-out .16s ease-in both}
+  ::view-transition-new(root){animation:page-in .28s .16s cubic-bezier(.2,.6,.2,1) both}
+  ::view-transition-old(header),::view-transition-old(talk){display:none}
+  ::view-transition-new(header),::view-transition-new(talk){animation:none}
 }
 
 /* Guides (Paper: v7 guides, direction B "Sent folder") */
@@ -726,8 +729,9 @@ div.call:last-child{border-bottom:1px solid var(--rule)}
 .door:nth-child(4){--bg:var(--pill);--fg:var(--white);--sub:#C9C9CE}
 .door-top{display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:500;color:var(--sub)}
 .door:hover .dot path{animation:slash-through .55s var(--ease)}
-.door:focus-visible{position:relative;outline:3px solid var(--ink);outline-offset:-8px;border-radius:40px 0 0 0}
-.door:nth-child(4):focus-visible{outline-color:var(--white)}
+.door:focus-visible{outline:0}
+.door:focus-visible .door-go{outline:3px solid var(--ink);outline-offset:4px}
+.door:nth-child(4):focus-visible .door-go{outline-color:var(--white)}
 .door strong{margin-top:auto;font:600 clamp(60px,8.6vw,124px)/.9 var(--display);letter-spacing:-.04em}
 .door-line{margin-top:16px;min-height:4.4em;font-size:18px;line-height:1.45;color:var(--sub)}
 .steps{display:flex;justify-content:space-between;gap:64px;padding:clamp(72px,9vw,128px) var(--gut) clamp(96px,10vw,140px)}
@@ -995,21 +999,67 @@ body:has(.tm) .footer{border-top:1px solid #2A2A2E;border-radius:0}
   .door:nth-child(n+2):hover .door-go .dot{background:var(--pill)}.door:nth-child(n+2):hover .door-go .dot path{stroke:var(--orange)}
 }
 @media (min-width:1200px) and (prefers-reduced-motion:no-preference){
-  .door{transition:flex-grow .5s var(--ease)}
-  .door:is(:hover,:focus-visible){flex-grow:1.3}
+  .door{transition:flex-grow .7s cubic-bezier(.4,0,.2,1) .08s}
+  .door:hover{flex-grow:1.2}
+  .door-line{width:calc((100vw + 120px)/4.2 - 96px)} /* the width it has when another panel is open */
 }
-/* main.js names the chosen door and the old page ("scene") as the browser leaves. The door fills the screen,
-   then lifts away to show the next page. Browsers without this load the page as before. */
-@media (prefers-reduced-motion:no-preference){
-  ::view-transition-group(scene){background:var(--ground);animation:scene-out .01s .42s both}
-  ::view-transition-old(scene){animation:none}
-  ::view-transition-group(.door){z-index:5;overflow:hidden;border-radius:40px 0 0 0;animation:door-open .42s cubic-bezier(.6,0,.2,1) both,door-lift .42s .44s cubic-bezier(.5,0,.1,1) both}
-  ::view-transition-old(.door){inset:auto auto 0 0;width:auto;height:auto;animation:none}
-  ::view-transition-group(door-0){background:var(--orange)}
-  ::view-transition-group(door-1){background:var(--white)}
-  ::view-transition-group(door-2){background:var(--rule)}
-  ::view-transition-group(door-3){background:var(--pill)}
+/* main.js grows a sheet of the panel's colour over the page before it leaves, so nothing waits on the next page.
+   The sheet and the panel's words then lift away together to show it. */
+.door-sheet{position:fixed;inset:0;z-index:40;will-change:clip-path}
+.door.opening{position:relative;z-index:41;background:none;transition:none}
+::view-transition-group(.door-up){z-index:5;animation:door-lift .65s .16s cubic-bezier(.65,0,.25,1) both}
+::view-transition-old(.door-up){animation:none}
+@keyframes door-lift{to{translate:0 -110vh}}
+
+/* Home, shorter (Paper: v10). The free audit leads on a phone; the other three panels sit in two lines each. */
+.doors+.daily{padding-top:clamp(72px,9vw,128px)}
+.fan-section:has(+.tools-link){padding-bottom:32px}
+.tools-link{position:relative;display:flex;flex-direction:column;gap:4px;margin:0 var(--gut) clamp(64px,7vw,104px);padding:26px 40px 26px 0;border-top:1px solid #C9C9C5;text-decoration:none}
+.tools-link-t{font:600 clamp(22px,2.2vw,32px)/1.2 var(--display);letter-spacing:-.01em}
+.tools-link-s{font-size:clamp(16px,1.3vw,18px);color:var(--text-3)}
+.tools-link::after{content:"/";content:"/" / "";position:absolute;right:4px;top:50%;translate:0 -50%;font:600 32px/1 var(--display);color:var(--orange)}
+.tools-link:hover .tools-link-t{text-decoration:underline;text-decoration-thickness:2px}
+.try{display:flex;justify-content:space-between;align-items:center;gap:24px;margin:0 var(--gut) clamp(64px,7vw,104px);padding:40px 48px;border-radius:28px;background:var(--white)}
+.try h2{font-size:clamp(32px,2.8vw,40px)}
+.try p{margin-top:8px;font-size:clamp(17px,1.4vw,20px);color:var(--text-2)}
+.try .door-go{margin:0;align-self:center;text-decoration:none;flex-shrink:0}
+.try .door-go .dot{width:40px;height:40px}
+@media (max-width:820px){
+  .doors-head p{display:none}
+  .try{flex-direction:column;align-items:flex-start;padding:28px 24px;border-radius:24px}.try .door-go{align-self:flex-start}
+  .door strong{font-size:88px}
+  .door:nth-child(n+2){display:grid;grid-template:"top top" auto "word go" auto "line line" auto/1fr auto;align-items:center;gap:4px 8px;padding:20px 20px 46px}
+  .door:last-child{padding-bottom:32px}
+  .door:nth-child(n+2) .door-top{grid-area:top}
+  .door:nth-child(n+2) strong{grid-area:word;margin:0;font-size:56px;line-height:1}
+  .door:nth-child(n+2) .door-line{grid-area:line;margin-top:4px}
+  .door:nth-child(n+2) .door-go{grid-area:go;align-self:center;margin:0;gap:10px;padding:5px 5px 5px 18px;font-size:15px}
+  .door:nth-child(n+2) .door-go .dot{width:36px;height:36px}
 }
-@keyframes scene-out{to{opacity:0;visibility:hidden}}
-@keyframes door-open{to{transform:none;width:100vw;height:100vh;border-radius:0}}
-@keyframes door-lift{to{translate:0 -101%}}
+@media (max-width:374px){.door:nth-child(n+2) strong{font-size:44px}.door:nth-child(n+2) .door-go{padding:12px 16px}.door:nth-child(n+2) .door-go .dot{display:none}}
+/* The audit steps share the page's two columns */
+.service .steps-head h2{font-size:clamp(34px,3.1vw,44px);margin-bottom:28px}
+@media (min-width:1200px){.service .steps{justify-content:flex-start}.service .steps-head{width:420px;flex-shrink:0}}
+/* Phones: the heading keeps to one line, so the free audit button clears Safari's toolbar on the first screen */
+@media (max-width:820px){.hero{padding-bottom:12px}.doors{padding-top:16px}.doors-head{padding-bottom:16px}.doors-head h2{font-size:min(8.2vw,40px);white-space:nowrap}}
+@keyframes page-out{to{opacity:0}}
+@keyframes page-in{from{opacity:0}}
+
+/* Finish: wrapping, and the parts browsers draw */
+:is(h1,h2,h3):not(.bk *,.bk-strip *){text-wrap:balance}
+:is(p,li,dd){text-wrap:pretty}
+html{accent-color:var(--orange);scrollbar-color:#B9B9B4 transparent}
+:is(input,textarea){caret-color:var(--orange-text)}
+[data-status]{font-variant-numeric:tabular-nums}
+div.call{display:block} /* .call is the contact rows' flex line; promises always stack */
+@media (min-width:821px){.page-head h1+.lede{margin-top:clamp(18px,2.2vw,32px)}} /* clears the italic tail */
+.stages-note{max-width:70ch}
+
+/* Colour checker page head. Here, not in the checker's own app.css, which can arrive after the heading has painted. */
+@media (min-width:1024px){ /* one-line heading, so the cards and the shop start on the first screen */
+  .tool-page .page-head{padding:24px var(--gut) 40px}
+  .tool-page .page-head-text{display:grid;grid-template-columns:1fr minmax(0,380px);align-items:end;gap:12px 40px;max-width:none;width:100%}
+  .tool-page .crumb{grid-column:1/-1}
+  .tool-page .page-head h1{font-size:min(6.1vw,88px);white-space:nowrap}
+  .tool-page .page-head .lede{margin:0 0 10px;font-size:20px}
+}
