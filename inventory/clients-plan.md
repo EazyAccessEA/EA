@@ -25,7 +25,7 @@ Skeptic's warnings, which the plan accounts for:
 
 ## Offer
 
-1. **First email:** one finding from their own shop, plus a free audit if they reply "yes".
+1. **First email:** the free audit itself, three findings from their own shop, plus the free full audit if they reply (see "The free audit and the full audit" below).
 2. **Priced next step (approved by Abu Aaliyah, 28 Nov 2026, with the 10% partner fee):**
    - Shopify leads: fix up to three issues named in the audit for a fixed £600 (raised from £450 on 1 Dec 2026: the costing in inventory/strategy showed setup work and overruns made £450 too low), done within 5 working days of access, with nothing extra unless agreed in writing. Apps, theme rebuilds and checkout are quoted separately. Leads already offered £450 keep that price.
    - WooCommerce leads: a fixed-price migration plan of £240 (4 hours), taken off the build if they go ahead. The build is quoted by stage, with a benchmark of £800–£2,500.
@@ -72,14 +72,33 @@ Before quoting, ask how many orders they get a month and what they keep from eac
 
 The last column guesses that orders rise by 10% and that Shop Fix pays for itself in three months. Below the line, tell the owner it may not pay for itself and let them decide. Skip this check when they only want a named fault fixed.
 
-#### Line to test
+### The free audit and the full audit (decided 5 Dec 2026)
 
-> On a phone, your Add to basket button is [measured number] screens down. I'd put it on the first screen. That could mean more orders from the visitors you already have.
+Daily sending stopped on 5 Dec 2026 (`eazyaccess-outreach.timer` disabled on Hetzner). The 66 emails sent from 28 Nov to 5 Dec got no human reply: one auto-reply, and one accountant who pitched their own services to us. Sending starts again only with the free audit below, and only once the reading test has passed.
 
-Only send it to a shop where we've measured the button below the first screen. Otherwise, use that shop's own finding and what fixing it could change.
+Both audits are free (Abu Aaliyah, 5 Dec 2026). The first email gives the shop something useful straight away, and the full audit is what they ask for in reply.
 
-- Not run: show the line to five online shop owners and ask what they'd get. It fails if fewer than four name the right result.
-- Not run: use it, or the shop's own version, in the next 25 shop emails. It fails if fewer than 3 reply.
+| | Free audit (in the first email) | Full audit (when they reply) |
+|---|---|---|
+| Pages | One product page, on a phone (375×812) | Every page type on a phone and a laptop, cart and checkout, in the format of our earlier full audit for a honey shop (kept outside this repo) |
+| Findings | Three, the ones most likely to matter to a shopper | All of them, each a lettered ticket (A: do today, B: small code, C: needs a decision) |
+| Proof | Each finding shows a screenshot of their page, a number we measured, or their customers' own words from reviews or their FAQ | The same, plus the customer research |
+| How to fix | Not included | Steps for each ticket, and how they'll know it's done |
+| Ending | "The full audit covers the rest, with what I'd suggest for each. It's free. Reply and I'll send it." | Shop Fix, only if they ask what it would cost |
+
+What the free audit never says:
+- No price, and no mention of Shop Fix or Shop Care.
+- No claim that something is wrong, or that it costs them orders or sales. There's no proof that it does. State what we measured and allow that it may be on purpose.
+- No "we've audited N shops" or anything else about us beyond one line of sign-off.
+- Lighthouse numbers are labelled as a lab test, never as what their visitors get.
+
+Sample: one of the 25 shops measured on 5 Dec 2026, saved untracked next to the other audits (the repo is public, so audits and shop names stay out of it).
+
+#### Reading test (not run)
+
+Show the sample to five people who run an online shop. Ask two questions: "What's the main thing this found?" and "Would you reply to get the full audit?"
+- Pass: at least 4 of 5 name the main finding in their own words, and at least 2 would reply.
+- Fail: anything less. Change the format and test again before any email goes out.
 
 ## Weekly routine (about 5 hours, sending as a habit, not a decision)
 
