@@ -493,9 +493,10 @@ div.call:last-child{border-bottom:1px solid var(--rule)}
   .wordmark img{width:117px}
   /* The number sits in the empty corner under the short strips */
   .far{--h:clamp(250px,calc(100svh - 440px),390px);grid-template-columns:minmax(0,1fr);gap:0;padding:8px 20px 28px}
-  .far-say{display:contents}.far h1{margin-top:4px;font-size:min(13.4vw,56px)}
-  .far-say>p{margin-top:12px;font-size:20px}.far-go{margin-top:18px}.far-work{display:none}
-  .far-chart,.far .far-read{grid-row:4;grid-column:1;margin-top:28px}
+  /* Gaps from Paper "v14 — phone hero spacing": 28 header→headline, 16, 24, 40 before the chart */
+  .far-say{display:contents}.far h1{margin-top:20px;font-size:min(13.4vw,56px)}
+  .far-say>p{margin-top:16px;font-size:20px}.far-go{margin-top:24px}.far-work{display:none}
+  .far-chart,.far .far-read{grid-row:4;grid-column:1;margin-top:40px}
   .far .far-read{z-index:2;align-self:end;display:block;width:61%;padding:0;font-size:15px;line-height:1.3;pointer-events:none}
   .far-read b{display:block;margin-bottom:8px;font-size:clamp(56px,9svh,76px)}
   .far-strips{gap:2.8%}.far-strips i,.far-strips u{border-radius:4px}.far-strips u{padding:3px}.far-strips u::after{height:9px;border-radius:2px}.far-line{display:none}
