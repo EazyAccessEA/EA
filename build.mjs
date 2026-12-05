@@ -25,10 +25,12 @@ const FOOT_MARK = `<div class="foot-mark" aria-hidden="true"><svg viewBox="0 -70
   + `<use href="#fm-l" class="fm-line"/><use href="#fm-l" class="fm-bg"/><g class="fm-lit" mask="url(#fm-m)"><use href="#fm-l" class="fm-fill"/></g>`
   + `<use href="#fm-s" class="fm-slash"/><use href="#fm-s" class="fm-hot" mask="url(#fm-m)"/></svg></div>`;
 
-const BAND = `<section class="band" aria-labelledby="band-title">
+// One label per page for the main action: the page's cta (shop pages: "Get my free audit"), else "Let’s talk".
+const ctaLabel = (m) => m.cta?.label || "Let’s talk", ctaHref = (m) => m.cta?.href || "/contact";
+const BAND = (m) => `<section class="band" aria-labelledby="band-title">
   <div class="band-inner">
     <div><h2 id="band-title">Let’s <em>talk.</em></h2><p>Tell us what you need. The person who’d build your site reads it and replies.</p></div>
-    <div class="band-actions"><a class="band-cta" href="/contact"><span class="roll">Start a project</span>${dot(9, 18)}</a><a class="band-email" href="mailto:info@eazyaccess.org">info@eazyaccess.org</a></div>
+    <div class="band-actions"><a class="band-cta" href="${ctaHref(m)}"><span class="roll">${ctaLabel(m)}</span>${dot(9, 18)}</a><a class="band-email" href="mailto:info@eazyaccess.org">info@eazyaccess.org</a></div>
   </div>
 </section>`;
 
@@ -120,7 +122,7 @@ const CF_BEACON = "aa9c39b0b6ba4ba5aa95ee1c9288d844";
 const beacon = CF_BEACON ? `<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"${CF_BEACON}"}'></script>\n` : "";
 
 function page(m, body, path) {
-  body = body.replace("<!--#band-->", BAND).replace("<!--#tools-->", () => tools()).replace("<!--#sitemap-->", () => siteList());
+  body = body.replace("<!--#band-->", () => BAND(m)).replace("<!--#tools-->", () => tools()).replace("<!--#sitemap-->", () => siteList());
   return `<!doctype html>
 <html lang="en-GB">
 <head>
@@ -160,7 +162,7 @@ ${beacon}</head>
   <nav class="nav-pill" aria-label="Main">
     <span class="nav-ind" aria-hidden="true"></span><a class="roll" href="/work/"${cur(m, "work")}>Work</a><a class="roll" href="/services/shop-audit"${cur(m, "shops")}>Shops</a><a class="roll" href="/how-we-work"${cur(m, "how")}>How we work</a><a class="roll" href="/contact"${cur(m, "contact")}>Contact</a>
   </nav>
-  <a class="talk-pill" href="${m.cta?.href || "/contact"}"><span class="roll">${m.cta?.label || "Let’s talk"}</span>${dot()}</a>
+  <a class="talk-pill" href="${ctaHref(m)}"><span class="roll">${ctaLabel(m)}</span>${dot()}</a>
   <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu<span class="burger" aria-hidden="true"><i></i><i></i></span></button>
 </header>
 
@@ -178,13 +180,13 @@ ${beacon}</head>
   <div class="menu-foot">
     <p class="status" data-status style="--i:3">UK time</p>
     <a style="--i:4" class="menu-email" href="mailto:info@eazyaccess.org">info@eazyaccess.org</a>
-    <a class="cta-orange" style="--i:5" href="/contact">Start a project <span aria-hidden="true">/</span></a>
+    <a class="cta-orange" style="--i:5" href="${ctaHref(m)}">${ctaLabel(m)} <span aria-hidden="true">/</span></a>
   </div>
 </div>
 
 <main id="main"${m.main ? ` class="${m.main}"` : ""}>
 ${body.trim()}
-${m.sticky === false ? "" : `<a class="sticky-talk" href="${m.cta?.href || "/contact"}">${m.cta?.label || "Let’s talk"}${dot(9, 18)}</a>\n`}</main>
+${m.sticky === false ? "" : `<a class="sticky-talk" href="${ctaHref(m)}">${ctaLabel(m)}${dot(9, 18)}</a>\n`}</main>
 
 <footer class="footer">
   <div class="foot-top">
