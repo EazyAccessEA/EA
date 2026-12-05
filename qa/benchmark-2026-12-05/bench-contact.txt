@@ -1,0 +1,8 @@
+b01c_snellenberg https://dennissnellenberg.com/contact
+b04c_sennep https://www.sennep.com/contact
+b05c_studiosmall https://studiosmall.com/information/
+b06c_ecomstudio https://e-commerce.studio/contact
+b07c_hippiechick https://hippiechickdesign.com/pages/contact
+b08c_ethercycle https://www.ethercycle.com/pages/contact
+b09c_stuffandnonsense https://stuffandnonsense.co.uk/contact/
+b10c_superrb https://www.superrb.com/contact
