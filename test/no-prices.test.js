@@ -33,3 +33,9 @@ test('the free audit page names no fix prices and claims no lost sales', () => {
     assert.doesNotMatch(page, claim);
   }
 });
+
+test('the home page and the audit and fix pages never say a shop is costing itself orders', () => {
+  for (const page of ['index.html', 'services/shop-audit.html', 'services/shop-fix.html']) {
+    assert.doesNotMatch(read(page), /costing|cost(s)? you/i, page);
+  }
+});
