@@ -24,3 +24,12 @@ test('every door on the home page opens a page that exists', () => {
   assert.equal(doors.length, 4);
   for (const d of doors) assert.ok(existsSync(new URL(`../public/${d}.html`, import.meta.url)), d);
 });
+
+// Owner's rulings, 5 Dec 2026: both audits are free, and we never claim a shop's page costs it orders or sales,
+// because there's no proof. So the free audit page promises no prices for fixes and no lost-sales estimate.
+test('the free audit page names no fix prices and claims no lost sales', () => {
+  const page = read('services/shop-audit.html');
+  for (const claim of [/fixed price/i, /costing/i, /cost(s)? you/i, /sales we think/i]) {
+    assert.doesNotMatch(page, claim);
+  }
+});
