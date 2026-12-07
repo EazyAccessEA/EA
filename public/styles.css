@@ -1066,3 +1066,5 @@ div.call{display:block} /* .call is the contact rows' flex line; promises always
   .tool-page .page-head .lede{margin:0 0 10px;font-size:20px}
 }
 @media (max-width:820px){.tool-page .page-head{padding-block:2px var(--space-3)}.tool-page .page-head-text{gap:var(--space-2)}.tool-page .page-head h1{font-size:min(9.7vw,64px);white-space:nowrap}.tool-page .page-head .lede{display:none}} /* phones: the shop shows on the first screen; How it works says the same */
+
+div.call p a{font:inherit;display:inline;min-height:0} /* a link inside a card's sentence stays in the sentence; .call a is for the big phone and WhatsApp links */
